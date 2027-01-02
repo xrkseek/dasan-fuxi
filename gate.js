@@ -7,7 +7,7 @@
   'use strict';
   var SALT = 'xrk-gate-2027';
   var ITER = 100000;
-  var HASH = '00d01edc23448184e0f7b99944fdc53f303c176f07cef63a9ccfc5ac0d0e98f9';
+  var HASH = '31528b79ae210389cd5681f39194297fbf0eb5bde94bd43aed34b52b33337f03';
   var KEY = 'xrk_gate_v1';
 
   try {
