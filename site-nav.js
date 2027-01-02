@@ -1,4 +1,5 @@
-/* 全站统一「返回导航」入口：所有子页面底部左侧固定按钮 */
+/* 全站统一「返回导航」入口：所有子页面底部左侧固定按钮
+   - 页面底部有操作条 .pnav（上一题 / 下一题）时，自动抬到操作条上方，避免遮挡「上一题」 */
 (function () {
   if (window.__xrkSiteNav) return;
   window.__xrkSiteNav = 1;
@@ -20,4 +21,22 @@
     "@media(max-width:600px){#xrk-nav-pill{left:10px;bottom:calc(10px + env(safe-area-inset-bottom));padding:8px 13px;font-size:12px}}";
   (document.head || document.documentElement).appendChild(st);
   document.body.appendChild(a);
+
+  /* 有 .pnav 底部操作条时：默认位置如与它重叠，就抬到操作条上方 */
+  var pn = document.querySelector('.pnav');
+  if (pn) {
+    var place = function () {
+      a.style.bottom = '';
+      var r = pn.getBoundingClientRect();
+      if (r.height < 2) return;
+      var p = a.getBoundingClientRect();
+      var hit = r.left < p.right && r.right > p.left && r.top < p.bottom && r.bottom > p.top;
+      if (hit) a.style.bottom = (Math.ceil(window.innerHeight - r.top) + 10) + 'px';
+    };
+    place();
+    window.addEventListener('resize', place);
+    window.addEventListener('orientationchange', place);
+    if (window.ResizeObserver) { try { new ResizeObserver(place).observe(pn); } catch (e) {} }
+    setTimeout(place, 400);
+  }
 })();
