@@ -11,14 +11,15 @@
   (Q.xxt || []).forEach(x => { ALL[x.id] = x; });
   (Q.yktp || []).forEach(x => { ALL[x.id] = x; });
   (Q.yktl || []).forEach(x => { ALL[x.id] = x; });
+  (Q.xrk || []).forEach(x => { ALL[x.id] = x; });
   const cgOf = k => (Q.cg || []).filter(x => (x.s || 'crop') === k);
   const subOf = id => id.split('-')[0];
-  const subNameOf = id => { const k = subOf(id); return k === 'yktp' ? 'PPT习题' : k === 'yktl' ? '临时习题' : k === 'ncm' ? '焦雅' : k === 'cg' ? '超纲' : k === 'xrkh' ? 'xrkh押题' : k === 'xxt' ? '学习通原题' : ((Q.subjects[k] || {}).name || (k === 'xh' ? '徐航' : k)); };
+  const subNameOf = id => { const k = subOf(id); return k === 'yktp' ? 'PPT习题' : k === 'yktl' ? '临时习题' : k === 'xrk' ? '向日葵' : k === 'xrk' ? '向日葵' : k === 'ncm' ? '焦雅' : k === 'cg' ? '超纲' : k === 'xrkh' ? 'xrkh押题' : k === 'xxt' ? '学习通原题' : ((Q.subjects[k] || {}).name || (k === 'xh' ? '徐航' : k)); };
   // 原卷无官方答案：用 na 标记分类；现已补参考答案，可正常刷
   const isNoans = it => !!(it && (it.na || it.a === NOANS));
   const isAi = it => !!(it && it.ai);
   const NOANS_TOTAL = Q.order.reduce((n, k) => n + Q.subjects[k].items.filter(isNoans).length, 0);
-  const ANS_TOTAL = Q.order.reduce((n, k) => n + Q.subjects[k].items.length, 0) + (Q.xh || []).length + (Q.ncm || []).length + (Q.xrkh || []).length + (Q.xxt || []).length + (Q.cg || []).length + (Q.yktp || []).length + (Q.yktl || []).length;
+  const ANS_TOTAL = Q.order.reduce((n, k) => n + Q.subjects[k].items.length, 0) + (Q.xh || []).length + (Q.ncm || []).length + (Q.xrkh || []).length + (Q.xxt || []).length + (Q.cg || []).length + (Q.yktp || []).length + (Q.yktl || []).length + (Q.xrk || []).length;
   const refLabel = it => isAi(it) ? '参考答案（AI）' : (isNoans(it) ? '参考答案' : '答案');
 
   const loadSet = key => {
@@ -159,12 +160,13 @@
     if (S.scope === 'xxt') return arr.filter(x => subOf(x.id) === 'xxt');
     if (S.scope === 'yktp') return arr.filter(x => subOf(x.id) === 'yktp');
     if (S.scope === 'yktl') return arr.filter(x => subOf(x.id) === 'yktl');
+    if (S.scope === 'xrk') return arr.filter(x => subOf(x.id) === 'xrk');
     return arr;
   }
 
   function baseItems(){
     if (S.sub === '__ans') {
-      let arr = Q.order.flatMap(k => Q.subjects[k].items).concat(Q.xh || [], Q.ncm || [], Q.xrkh || [], Q.xxt || [], Q.cg || [], Q.yktp || [], Q.yktl || []);
+      let arr = Q.order.flatMap(k => Q.subjects[k].items).concat(Q.xh || [], Q.ncm || [], Q.xrkh || [], Q.xxt || [], Q.cg || [], Q.yktp || [], Q.yktl || [], Q.xrk || []);
       if (S.asub !== 'all') arr = arr.filter(x => subOf(x.id) === S.asub);
       if (hide.right) arr = arr.filter(x => !right.has(x.id));
       if (hide.ai) arr = arr.filter(x => !isAi(x));
@@ -180,7 +182,7 @@
     if (S.sub === '__wrong' || S.sub === '__right') {
       const set = S.sub === '__wrong' ? wrong : right;
       if (S.one) return S.one.map(id => ALL[id]).filter(Boolean);
-      return Q.order.flatMap(k => Q.subjects[k].items).concat(Q.xh || [], Q.ncm || [], Q.xrkh || [], Q.xxt || [], Q.cg || [], Q.yktp || [], Q.yktl || []).filter(x => set.has(x.id));
+      return Q.order.flatMap(k => Q.subjects[k].items).concat(Q.xh || [], Q.ncm || [], Q.xrkh || [], Q.xxt || [], Q.cg || [], Q.yktp || [], Q.yktl || [], Q.xrk || []).filter(x => set.has(x.id));
     }
     let arr = Q.subjects[S.sub].items;
     if (S.scope === 'xh') arr = Q.xh || [];
@@ -189,6 +191,7 @@
     else if (S.scope === 'xxt') arr = Q.xxt || [];
     else if (S.scope === 'yktp') arr = Q.yktp || [];
     else if (S.scope === 'yktl') arr = Q.yktl || [];
+    else if (S.scope === 'xrk') arr = Q.xrk || [];
     else if (S.scope === 'cg') arr = cgOf(S.sub);
     if (hide.noans) arr = arr.filter(x => !isNoans(x));
     if (hide.right) arr = arr.filter(x => !right.has(x.id));
@@ -205,7 +208,7 @@
       const prev = S.scope; S.scope = 'all';
       let arr;
       if (S.sub === '__ans') {
-        arr = Q.order.flatMap(k => Q.subjects[k].items).concat(Q.xh || [], Q.ncm || [], Q.xrkh || [], Q.xxt || [], Q.cg || [], Q.yktp || [], Q.yktl || []);
+        arr = Q.order.flatMap(k => Q.subjects[k].items).concat(Q.xh || [], Q.ncm || [], Q.xrkh || [], Q.xxt || [], Q.cg || [], Q.yktp || [], Q.yktl || [], Q.xrk || []);
         if (S.asub !== 'all') arr = arr.filter(x => subOf(x.id) === S.asub);
       } else if (S.sub === '__noans') {
         arr = Q.order.flatMap(k => Q.subjects[k].items).filter(isNoans);
@@ -216,6 +219,7 @@
       else if (prev === 'xxt') arr = (Q.xxt || []).slice();
       else if (prev === 'yktp') arr = (Q.yktp || []).slice();
       else if (prev === 'yktl') arr = (Q.yktl || []).slice();
+      else if (prev === 'xrk') arr = (Q.xrk || []).slice();
       else if (prev === 'cg') arr = cgOf(S.sub);
       else arr = (Q.subjects[S.sub] && Q.subjects[S.sub].items) || [];
       if (S.sub !== '__ans' && S.sub !== '__noans' && hide.noans) arr = arr.filter(x => !isNoans(x));
@@ -244,6 +248,7 @@
     if (S.sub === 'ent' && Q.xrkh && Q.xrkh.length) add('xrkh', 'xrkh押题');
     if (S.sub === 'nb' && Q.yktp && Q.yktp.length) add('yktp', 'PPT习题');
     if (S.sub === 'nb' && Q.yktl && Q.yktl.length) add('yktl', '临时习题');
+    if (S.sub === 'nb' && Q.xrk && Q.xrk.length) add('xrk', '向日葵');
     if ((S.sub === 'crop' || S.sub === 'ent') && cgOf(S.sub).length) add('cg', '超纲');
   }
 
@@ -251,7 +256,7 @@
     const box = $('asubs'); box.textContent = '';
     if (S.sub !== '__ans' && S.sub !== '__noans') return;
     const main = Q.order.flatMap(k => Q.subjects[k].items);
-    const all = S.sub === '__ans' ? main.concat(Q.xh || [], Q.ncm || [], Q.xrkh || [], Q.xxt || [], Q.cg || [], Q.yktp || [], Q.yktl || []) : main;
+    const all = S.sub === '__ans' ? main.concat(Q.xh || [], Q.ncm || [], Q.xrkh || [], Q.xxt || [], Q.cg || [], Q.yktp || [], Q.yktl || [], Q.xrk || []) : main;
     const pool = S.sub === '__ans' ? all : all.filter(isNoans);
     const by = {phys:0, crop:0, ent:0};
     pool.forEach(x => { const k = subOf(x.id); by[k] = (by[k] || 0) + 1; });
@@ -272,6 +277,7 @@
       if (Q.cg && Q.cg.length) add('cg', '超纲 ' + (by['cg'] || 0));
       if (Q.yktp && Q.yktp.length) add('yktp', 'PPT习题 ' + (by['yktp'] || 0));
       if (Q.yktl && Q.yktl.length) add('yktl', '临时习题 ' + (by['yktl'] || 0));
+      if (Q.xrk && Q.xrk.length) add('xrk', '向日葵 ' + (by['xrk'] || 0));
     }
   }
 
@@ -344,7 +350,7 @@
     $('qpos').textContent = '第 ' + (S.idx+1) + ' / ' + n + ' 题';
     const subTag = (S.sub === '__wrong' || S.sub === '__right' || S.sub === '__noans' || S.sub === '__ans')
       ? (' · ' + subNameOf(it.id))
-      : (subOf(it.id) === 'yktp' ? ' · PPT习题' : subOf(it.id) === 'yktl' ? ' · 临时习题' : subOf(it.id) === 'xh' ? ' · 徐航' : subOf(it.id) === 'ncm' ? ' · 焦雅' : subOf(it.id) === 'xrkh' ? ' · xrkh押题' : subOf(it.id) === 'xxt' ? ' · 学习通原题' : subOf(it.id) === 'cg' ? ' · 超纲' : '');
+      : (subOf(it.id) === 'yktp' ? ' · PPT习题' : subOf(it.id) === 'yktl' ? ' · 临时习题' : subOf(it.id) === 'xrk' ? ' · 向日葵' : subOf(it.id) === 'xh' ? ' · 徐航' : subOf(it.id) === 'ncm' ? ' · 焦雅' : subOf(it.id) === 'xrkh' ? ' · xrkh押题' : subOf(it.id) === 'xxt' ? ' · 学习通原题' : subOf(it.id) === 'cg' ? ' · 超纲' : '');
     $('qtags').textContent = KOF(it)
       + subTag
       + (na ? (isAi(it) ? ' · 原卷无·AI答' : ' · 原卷无·参考') : '')
@@ -552,7 +558,7 @@
     const set = isRight ? right : wrong;
     const ids = [...set].filter(id => ALL[id]);
     const by = {}; ids.forEach(id => { const k = subOf(id); by[k] = (by[k] || 0) + 1; });
-    const nameKey = k => k === 'yktp' ? 'PPT习题' : k === 'yktl' ? '临时习题' : k === 'xh' ? '徐航' : k === 'ncm' ? '焦雅' : k === 'cg' ? '超纲' : k === 'xrkh' ? 'xrkh押题' : k === 'xxt' ? '学习通原题' : ((Q.subjects[k] || {}).name || k);
+    const nameKey = k => k === 'yktp' ? 'PPT习题' : k === 'yktl' ? '临时习题' : k === 'xrk' ? '向日葵' : k === 'xrk' ? '向日葵' : k === 'xh' ? '徐航' : k === 'ncm' ? '焦雅' : k === 'cg' ? '超纲' : k === 'xrkh' ? 'xrkh押题' : k === 'xxt' ? '学习通原题' : ((Q.subjects[k] || {}).name || k);
     $('wtitle').textContent = isRight ? '对题本' : '错题本';
     $('wgo').textContent = isRight ? '开始对题自测' : '开始错题自测';
     $('wclear').textContent = isRight ? '清空对题本' : '清空错题本';
@@ -626,10 +632,10 @@
   function fsLabel(){
     const parts = [];
     if (S.sub === '__ans') {
-      parts.push(S.asub === 'all' ? '有答案' : (S.asub === 'yktp' ? 'PPT习题' : S.asub === 'yktl' ? '临时习题' : S.asub === 'xh' ? '徐航' : S.asub === 'ncm' ? '焦雅' : S.asub === 'xrkh' ? 'xrkh押题' : S.asub === 'xxt' ? '学习通原题' : S.asub === 'cg' ? '超纲' : ((Q.subjects[S.asub] || {}).name || S.asub)));
+      parts.push(S.asub === 'all' ? '有答案' : (S.asub === 'yktp' ? 'PPT习题' : S.asub === 'yktl' ? '临时习题' : S.asub === 'xrk' ? '向日葵' : S.asub === 'xh' ? '徐航' : S.asub === 'ncm' ? '焦雅' : S.asub === 'xrkh' ? 'xrkh押题' : S.asub === 'xxt' ? '学习通原题' : S.asub === 'cg' ? '超纲' : ((Q.subjects[S.asub] || {}).name || S.asub)));
     } else {
       parts.push((Q.subjects[S.sub] || {}).name || S.sub);
-      const sc = { obj: '客观题', card: '主观/填空', ai: 'AI待核', yktp: 'PPT习题', yktl: '临时习题', xh: '徐航', ncm: '焦雅', xrkh: 'xrkh押题', xxt: '学习通原题', cg: '超纲' }[S.scope];
+      const sc = { obj: '客观题', card: '主观/填空', ai: 'AI待核', yktp: 'PPT习题', yktl: '临时习题', xrk: '向日葵', xh: '徐航', ncm: '焦雅', xrkh: 'xrkh押题', xxt: '学习通原题', cg: '超纲' }[S.scope];
       if (sc) parts.push(sc);
       if (S.filter !== 'all') parts.push(S.filter);
     }
@@ -732,7 +738,7 @@
     const qs = rNorm(q);
     if (!qs) return [];
     const toks = qs.split(' ').filter(Boolean);
-    const arr = Q.order.flatMap(k => Q.subjects[k].items).concat(Q.xh || [], Q.ncm || [], Q.xrkh || [], Q.xxt || [], Q.cg || [], Q.yktp || [], Q.yktl || []);
+    const arr = Q.order.flatMap(k => Q.subjects[k].items).concat(Q.xh || [], Q.ncm || [], Q.xrkh || [], Q.xxt || [], Q.cg || [], Q.yktp || [], Q.yktl || [], Q.xrk || []);
     const scored = [];
     for (const it of arr) {
       const qt = String(it.q || '');
@@ -809,11 +815,12 @@
     const isCg = sub === 'cg';
     const isYktp = sub === 'yktp';
     const isYktl = sub === 'yktl';
-    S.sub = isCg ? (it.s === 'ent' ? 'ent' : 'crop') : isXh ? 'phys' : (isNcm || isXrkh || isXxt) ? 'ent' : (isYktp || isYktl) ? 'nb' : sub;
-    S.scope = isCg ? 'cg' : isXh ? 'xh' : isNcm ? 'ncm' : isXrkh ? 'xrkh' : isXxt ? 'xxt' : isYktp ? 'yktp' : isYktl ? 'yktl' : 'all';
+    const isXrk = sub === 'xrk';
+    S.sub = isCg ? (it.s === 'ent' ? 'ent' : 'crop') : isXh ? 'phys' : (isNcm || isXrkh || isXxt) ? 'ent' : (isYktp || isYktl || isXrk) ? 'nb' : sub;
+    S.scope = isCg ? 'cg' : isXh ? 'xh' : isNcm ? 'ncm' : isXrkh ? 'xrkh' : isXxt ? 'xxt' : isYktp ? 'yktp' : isYktl ? 'yktl' : isXrk ? 'xrk' : 'all';
     S.filter = 'all'; S.one = null; S.asub = 'all';
     let dirty = false;
-    if (!isXh && !isNcm && !isXrkh && !isXxt && !isYktp && !isYktl) {
+    if (!isXh && !isNcm && !isXrkh && !isXxt && !isYktp && !isYktl && !isXrk) {
       if (isNoans(it) && hide.noans) { hide.noans = false; dirty = true; }
       if (right.has(it.id) && hide.right) { hide.right = false; dirty = true; }
       if (isAi(it) && hide.ai) { hide.ai = false; dirty = true; }
