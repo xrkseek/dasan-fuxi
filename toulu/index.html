@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<script src="../gate.js"></script>
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="mobile-web-app-capable" content="yes">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1410">
+<title>分子生物学 · 老师透题（PPT 重点）</title>
+<style>
+:root{--bg:#0b1410;--card:#121e17;--card2:#16261c;--ink:#e9f1e9;--muted:#8fa292;--line:#22322a;--accent:#8fd06a;--accent2:#d7f0b4;--amber:#e8b553}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1100px 650px at 50% -15%,#1b2f22 0%,#0b1410 60%) no-repeat,#0b1410;color:var(--ink);font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+button,input{font:inherit}
+.top{position:sticky;top:0;z-index:30;background:rgba(11,20,16,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topin{max-width:1260px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:9px 18px}
+.brand .k{font-size:10.5px;letter-spacing:.14em;color:var(--muted)}
+.brand h1{margin:0;font-size:16px}
+.tools{margin-left:auto;display:flex;gap:8px;align-items:center}
+#q{width:230px;background:var(--card);border:1px solid var(--line);border-radius:999px;color:var(--ink);padding:7px 14px;font-size:12.5px;outline:none}
+#q:focus{border-color:var(--accent);width:270px}
+.tabs{display:flex;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px}
+.tabs button{background:none;border:0;color:var(--muted);border-radius:999px;padding:5px 13px;font-size:12.5px;cursor:pointer}
+.tabs button.on{background:var(--accent);color:#0b1410;font-weight:600}
+.meta{max-width:1260px;margin:0 auto;padding:8px 18px 0;color:var(--muted);font-size:12px;display:flex;flex-wrap:wrap;gap:6px 16px}
+.meta b{color:var(--ink);font-weight:600}
+
+/* 文字版：桌面双列（columns），手机单列 */
+.docwrap{max-width:1260px;margin:0 auto;padding:12px 18px 40px}
+.doccols{column-count:2;column-gap:14px}
+@media(max-width:920px){.doccols{column-count:1}}
+.ch{break-inside:avoid;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 15px 8px;margin:0 0 14px}
+.ch h2{font-size:14px;margin:0 0 6px;color:var(--accent2);font-weight:650;line-height:1.4}
+.ch .pre{color:var(--muted);font-size:11.5px;margin:2px 0}
+.ch h3{font-size:12.5px;margin:10px 0 4px;color:var(--accent);font-weight:600;letter-spacing:.01em}
+.items{margin:0;padding-left:1.15em}
+.items li{font-size:13px;line-height:1.6;margin:2px 0;color:#dbe6dc}
+.items li.hide{display:none}
+.ch.hide{display:none}
+
+/* 照片墙：桌面 5+ 列，手机 2 列 */
+.shots{max-width:1260px;margin:0 auto;padding:10px 18px 40px}
+.shg{margin:16px 0 0}
+.shg h2{font-size:13.5px;margin:0 0 8px;color:var(--accent2);font-weight:600}
+.shg h2 b{color:var(--muted);font-weight:500;font-size:11.5px;margin-left:4px}
+.shgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.shot{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;cursor:zoom-in;transition:.15s}
+.shot:hover{border-color:var(--accent);transform:translateY(-1px)}
+.shot img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#000}
+.shot figcaption{padding:6px 9px 7px;font-size:11.5px;line-height:1.45;color:#c6d4c7}
+.shot figcaption .n{color:var(--accent);font-weight:600;margin-right:5px}
+.shot.hide{display:none}
+@media(max-width:760px){
+  .topin{padding:6px 10px 8px;gap:6px;flex-wrap:wrap}
+  .brand{flex:1 1 100%}
+  .brand h1{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .brand .k{display:none}
+  .tools{flex:1 1 100%;margin-left:0;gap:6px}
+  #q{flex:1 1 auto;width:auto;min-width:0;padding:7px 12px;font-size:12px}
+  #q:focus{width:auto}
+  .tabs{flex:0 0 auto;white-space:nowrap}
+  .tabs button{padding:5px 10px;font-size:12px}
+  .meta{padding:6px 10px 0;font-size:11px}
+  .docwrap,.shots{padding:8px 10px 30px}
+  .shgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .shot img{aspect-ratio:4/3}
+  .ch{padding:10px 12px 6px}
+  .items li{font-size:12.5px}
+}
+/* 桌面：文字 tab 同时把 20 张缩略图塞在顶部？不加 —— 照片 tab 有 4-5 列已够密 */
+
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.95);display:none;align-items:center;justify-content:center;z-index:99;cursor:zoom-out;padding:12px}
+#lb.on{display:flex}
+#lb img{max-width:96vw;max-height:92vh;border-radius:6px}
+#lbhint{position:absolute;bottom:10px;color:#9aa;font-size:12px}
+footer{border-top:1px solid var(--line);padding:14px;text-align:center;color:var(--muted);font-size:12px}
+footer a{color:var(--accent);text-decoration:none}
+.cacheb{font-size:11px;color:var(--muted);margin-left:6px}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="topin">
+    <div class="brand">
+      <div class="k">分子生物学 · 老师透题</div>
+      <h1>课堂 PPT 重点 · 20 张拍屏照片 + 文字版</h1>
+    </div>
+    <div class="tools">
+      <input id="q" type="search" placeholder="搜重点：Sanger / 乳糖操纵子 / 冈崎片段…" autocomplete="off">
+      <div class="tabs">
+        <button data-t="doc" class="on">文字版</button>
+        <button data-t="img">照片 20</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="meta">
+  <span>覆盖 <b>5 章</b>：第2 / 3 / 4 / 7 / 8 章</span>
+  <span><b>14</b> 个小节</span>
+  <span><b>91</b> 条重点</span>
+  <span><b>20</b> 张课堂照片</span>
+  <span id="fb"></span>
+  <span class="cacheb" id="cacheb"></span>
+</div>
+
+<section id="v-doc" class="docwrap">
+  <div class="doccols">
+    <article class="ch"><h2>第 2 章　染色体与 DNA（图 1–图 8）</h2>
+<h3>一、DNA 的结构与组成｜图 1、图 5</h3><ul class="items">
+<li class="tt-item">1. DNA 的一级结构：4 种核苷酸的连接及其排列顺序；二级结构：两条多核苷酸链反向平行盘绕所生成的双螺旋结构；高级结构：DNA 双螺旋进一步扭曲盘绕所形成的更复杂的特定空间结构（超螺旋、纽结、多重螺旋等）。</li>
+<li class="tt-item">2. DNA 链：由很多脱氧单核苷酸通过磷酸二酯键相连形成的多核苷酸，5' 端是磷酸基团，3' 端是 -OH。在正常生理条件下，DNA 在细胞中的稳定构象是 B-DNA。负超螺旋是细胞内常见的 DNA 高级结构形式。</li>
+<li class="tt-item">3. 原核生物基因特点：基因组 DNA 虽然与蛋白质结合，但不形成真正的染色体结构；结构基因在基因组中所占比例高；没有内含子；没有细胞核。</li>
+<li class="tt-item">4. 一般来说，基因密度越高，生物的复杂性越低。</li>
+<li class="tt-item">5. B-DNA 双螺旋模型（图 5）：</li>
+<li class="tt-item">（1）两条多核苷酸链平行旋转，绕同一个公共轴形成右手双螺旋，螺旋直径 2.0 nm；</li>
+<li class="tt-item">（2）两条多核苷酸链反向平行，一条从 5'→3'，另一条从 3'→5'；</li>
+<li class="tt-item">（3）两条多核苷酸链的"糖-磷酸"骨架位于双螺旋外侧，碱基平面位于内侧；</li>
+<li class="tt-item">（4）相邻碱基对之间的轴向距离为 0.34 nm，每个螺旋的轴距为 3.4 nm；</li>
+<li class="tt-item">（5）围绕中心轴形成两个螺旋形凹槽（大小沟）。大沟、小沟都是由碱基对堆积和糖-磷酸骨架扭曲造成的。</li>
+</ul>
+<h3>二、DNA 的复制｜图 2、图 3、图 6</h3><ul class="items">
+<li class="tt-item">1. 用实验证实 DNA 半保留复制的学者是 Meselson 和 Stahl。</li>
+<li class="tt-item">2. 细菌、病毒和线粒体的 DNA 分子都是作为单个复制子完成复制的，而真核生物基因组可以同时在多个复制起点上进行双向复制。</li>
+<li class="tt-item">3. 一个复制子只含有一个复制起始点。</li>
+<li class="tt-item">4. 复制起始点的共同特点是含有丰富的 AT 序列，可能有利于 DNA 复制启动时双链的解开。</li>
+<li class="tt-item">5. 无论是原核生物还是真核生物，DNA 的复制主要是从固定的起始点以双向等速复制方式进行。</li>
+<li class="tt-item">6. 冈崎片段：在大肠杆菌中，后随链的合成可以在模板单链暴露到 1000-2000 核苷酸长度后，开始从 5'—3' 合成小片段，被称作冈崎片段，因为这个结论是由日本的科学家冈崎发现并用脉冲标记实验证明的。</li>
+<li class="tt-item">7. 细胞周期的时间控制是由蛋白激酶系统对细胞外信号做出反应，改变其活性而实现的。</li>
+<li class="tt-item">8. 转换：点突变中嘧啶到嘧啶和嘌呤到嘌呤的替换。颠换：点突变中嘌呤替代嘧啶或嘧啶替代嘌呤。</li>
+<li class="tt-item">9. DNA 聚合酶 III（Pol III）是延长反应的主导聚合酶，既有 5'-3' 聚合酶活性，也有 3'-5' 外切核酸酶活性，保证 DNA 复制的精确性主要依赖于所具有的 3'-5' 外切核酸酶活性。DNA 聚合酶 I（Pol I）负责后随链中 RNA 引物的去除和缺口填充。</li>
+<li class="tt-item">10. 参与 DNA 复制的酶和蛋白（图 6）：</li>
+<li class="tt-item">（1）DNA 聚合酶（DNA polymerase, Pol）—— Pol I、II and III，合成 DNA 链，修复 DNA</li>
+<li class="tt-item">（2）DNA 解链酶 —— 解开双链，ATPase</li>
+<li class="tt-item">（3）单链结合蛋白（SSB） —— 防止单链退火，保持单链存在</li>
+<li class="tt-item">（4）DNA 旋转酶 —— 断裂双链，引入负超螺旋</li>
+<li class="tt-item">（5）引发酶 —— 引发体</li>
+<li class="tt-item">（6）DNA 连接酶 —— 连接冈崎片段形成完整后随链</li>
+</ul>
+<h3>三、DNA 的变性与复性｜图 4</h3><ul class="items">
+<li class="tt-item">1. DNA 变性：当 DNA 溶液温度接近沸点或者 pH 较高时，互补的两条链就可能分开，称为 DNA 的变性。变性伴随着氢键的断裂，过程是可逆的。</li>
+<li class="tt-item">2. DNA 的复性或退火：变性 DNA 在适当条件下，又可使两条彼此分离的链重新缔合而形成双螺旋结构，这一过程称为复性或退火。</li>
+<li class="tt-item">3. 若想保证变性的 DNA 双链准确复性，需要缓慢地降低温度。</li>
+<li class="tt-item">4. 增色效应：DNA 在 260 nm 处吸光度最大，并且双螺旋 DNA 的光吸收比单链 DNA 低 40%。当 DNA 溶液温度升高到接近水的沸点时，260 nm 的吸光度明显增加，这种现象称为增色效应。</li>
+<li class="tt-item">5. DNA 的均一性越高，融解温度范围较小，而异质 DNA 融解温度范围较宽，因此 Tm 值也可作为衡量 DNA 样品均一性的标准。</li>
+</ul>
+<h3>四、Sanger 测序｜图 7</h3><ul class="items">
+<li class="tt-item">1. 阐述 Sanger 测序（DNA 链末端终止法测序）的原理：</li>
+<li class="tt-item">Sanger 测序反应体系中包括目标 DNA 片断、脱氧核苷酸（dNTP）、双脱氧核苷酸（ddNTP）、测序引物及 DNA 聚合酶等。测序反应的核心就是其使用的 ddNTP 用于中止 DNA 链的延伸。由于合成反应体系中 DNA 分子"同质纯一"模板的数目巨大，而加入的 ddNTP 相比较于 dNTP 只占很小比例（通常 ddNTP∶dNTP=1∶10），模板 DNA 分子群体中只有一部分 DNA 分子的新链延伸由于该种 ddNTP 掺入而特异性地终止，因而合成反应仍能继续下去，并且逐一终止在一部分模板的相应位置，这样就会得到一系列长度不同的新链分子群体。ddNTP 上连接有放射性同位素或荧光标记基团，可以被自动化的仪器或凝胶成像系统所检测到。</li>
+</ul>
+<h3>五、DNA 损伤修复｜图 8</h3><ul class="items">
+<li class="tt-item">1. DNA 损伤修复的主要方式：</li>
+<li class="tt-item">（1）直接修复（direct repair）</li>
+<li class="tt-item">（2）切除修复（excision repair）</li>
+<li class="tt-item">（3）错配修复（mismatch repair）</li>
+<li class="tt-item">（4）同源重组修复（homologous recombination repair, HR）和非同源末端连接（non-homologous endjoining, NHEJ）</li>
+<li class="tt-item">（5）跨损伤合成（translesion synthesis, TLS）</li>
+<li class="tt-item">（6）SOS 修复（SOS repair）</li>
+</ul>
+</article>
+<article class="ch"><h2>第 3 章　生物信息的传递（上）——从 DNA 到 RNA（图 9–图 12）</h2>
+<h3>一、转录的基本概念｜图 9、图 10</h3><ul class="items">
+<li class="tt-item">1. 有义链：与 mRNA 序列相同的那条 DNA 链称为编码链或有义链。</li>
+<li class="tt-item">2. 反义链：根据碱基互补原则指导 mRNA 合成的 DNA 链称为模板链或反义链。</li>
+<li class="tt-item">3. 启动子：位于转录起始点附近，且为转录起始所必需，可被 RNA 聚合酶特异性识别、结合，并起始转录的一段保守 DNA 序列，其本身不被转录。</li>
+<li class="tt-item">4. 真核生物核心启动子：是指保证 RNA 聚合酶 II 转录正常起始所必需的、最少的 DNA 序列，只能确定转录起始位点并产生基础水平的转录。</li>
+<li class="tt-item">5. 真核生物三种 RNA 聚合酶：RNA 聚合酶 I 转录核糖体 rRNA；RNA 聚合酶 II 转录核不均一 RNA（hnRNA）；RNA 聚合酶 III 转录 tRNA 和 5S rRNA。</li>
+<li class="tt-item">6. SD 序列：原核生物起始密码子上游 7-12 个核苷酸处，与 16S rRNA 3' 端富含嘧啶的序列反向互补，在核糖体与 mRNA 结合过程中起作用。</li>
+<li class="tt-item">7. 真核细胞中的 RNA 聚合酶不仅在细胞核中有活性。</li>
+<li class="tt-item">8. 核不均一 RNA（hnRNA）是 mRNA 的前体。</li>
+<li class="tt-item">9. 组蛋白乙酰化作用能阻止核小体装配，使染色质处于比较松弛状态。</li>
+<li class="tt-item">10. 可变剪接：高等真核生物中，在个体发育或细胞分化时可以有选择性地越过某些外显子或某个剪接点进行变位剪接，产生出组织或发育阶段特异性 mRNA，称为内含子的可变剪接或选择性剪接。</li>
+</ul>
+<h3>二、σ 因子的作用｜图 11</h3><ul class="items">
+<li class="tt-item">1. σ 因子的作用：</li>
+<li class="tt-item">（1）σ 因子与核心酶一起构成了原核生物转录起始需要的全酶，σ 因子辨认起始点，延长过程仅需要核心酶的催化。转录的准确性取决于特异的转录起始位点，σ 因子的作用是负责模板链的选择和转录的起始，它是酶的别构效应物，使酶专一性识别模板上的启动子，极大地提高 RNA 聚合酶对启动子区 DNA 序列的亲和力。</li>
+<li class="tt-item">（2）在某些细菌细胞内含有能识别不同启动子的 σ 因子，以适应不同生长发育阶段的要求，调控不同基因转录的起始。</li>
+</ul>
+<h3>三、原核生物与真核生物 mRNA 的比较｜图 12</h3><ul class="items">
+<li class="tt-item">1. 原核生物 mRNA 半衰期很短，一般为几分钟，最长只有数小时；真核生物 mRNA 的半衰期较长，如胚胎中的 mRNA 可达数日。</li>
+<li class="tt-item">2. 原核生物 mRNA 常以多顺反子的形式存在；真核生物 mRNA 一般以单顺反子的形式存在。</li>
+<li class="tt-item">3. 原核生物 mRNA 的 5' 端无帽子结构，3' 端没有或只有较短的多(A)结构；真核生物 mRNA 结构上的最大特征是 5' 端的帽子及 3' 的多(A)结构。</li>
+<li class="tt-item">4. 原核生物 mRNA 的转录与翻译一般是偶联的，不需要加工即开始翻译；真核生物转录的 mRNA 前体则需经转录后加工为成熟的 mRNA。</li>
+</ul>
+</article>
+<article class="ch"><h2>第 4 章　生物信息的传递（下）——从 mRNA 到蛋白质（图 13–图 16）</h2>
+<h3>一、遗传密码｜图 13</h3><ul class="items">
+<li class="tt-item">1. 遗传密码的主要破译者是 Nirenberg。</li>
+<li class="tt-item">2. 遗传密码的特征：连续性、简并性、通用性与特殊性。密码子与氨基酸的数量不相同。</li>
+<li class="tt-item">3. 起始密码子：AUG；终止密码子：UAG、UGA、UAA。原核生物中还存在其它的起始密码子（如 GUG、UUG、AUU）。</li>
+<li class="tt-item">4. 同义密码子：对应于同一种氨基酸的不同密码子称为同义密码子。</li>
+<li class="tt-item">5. 色氨酸和甲硫氨酸都只有一个密码子。</li>
+<li class="tt-item">6. 摇摆碱基位于密码子的第三位和反密码子的第一位。</li>
+</ul>
+<h3>二、核糖体｜图 14、图 16</h3><ul class="items">
+<li class="tt-item">1. 核糖体小亚基最基本的功能是连接 mRNA 与 tRNA，大亚基则催化肽键的形成。</li>
+<li class="tt-item">2. 新生的多肽大多数是没有功能的，必须经过加工修饰才能转变为有活性的蛋白质。</li>
+<li class="tt-item">3. 分子伴侣：可以防止或消除肽链的错误折叠；可以增加功能性蛋白质折叠产率；本身并不参与最终产物的形成。</li>
+<li class="tt-item">4. 核糖体的 3 个 tRNA 结合位点（图 16）：</li>
+<li class="tt-item">A 位点：是新到来的氨酰 tRNA 的结合位点；</li>
+<li class="tt-item">P 位点：是肽酰 tRNA 结合位点，即肽键形成的部位；</li>
+<li class="tt-item">E 位点：是延伸过程中的多肽链转移到氨酰 tRNA 上释放 tRNA 的位点，即去氨酰 tRNA 通过 E 位点脱出，被释放到核糖体外的细胞质中去。</li>
+<li class="tt-item">tRNA 的移动顺序是从 A 位到 P 位再到 E 位，通过密码子与反密码子之间的相互作用保证反应正向进行而不会倒转。</li>
+</ul>
+<h3>三、蛋白质合成涉及的 RNA｜图 15</h3><ul class="items">
+<li class="tt-item">1. mRNA 的功能是把 DNA 上的遗传信息精确无误地转录下来，然后再由 mRNA 的碱基顺序决定蛋白质的氨基酸顺序，完成基因表达过程中的遗传信息传递过程。</li>
+<li class="tt-item">2. tRNA 能根据 mRNA 的遗传密码依次准确地将它携带的氨基酸连结起来形成多肽链。每种氨基酸可与 1-4 种 tRNA 相结合。</li>
+<li class="tt-item">3. rRNA 是组成核糖体的主要成分。核糖体是合成蛋白质的工厂，rRNA 一般与核糖体蛋白质结合在一起，形成核糖体。</li>
+</ul>
+</article>
+<article class="ch"><h2>第 7 章　原核基因表达调控（图 17–图 19）</h2>
+<h3>一、基本概念｜图 17</h3><ul class="items">
+<li class="tt-item">1. 提出乳糖操纵子学说并首次提出 mRNA 概念的是 Jacob 和 Monod。</li>
+<li class="tt-item">2. 操纵子：原核生物在分子水平上基因表达调控的单位，由启动子、操纵基因及其所控制的一组功能上相关的结构基因所组成。操纵基因受调节基因产物的控制。</li>
+<li class="tt-item">3. 原核生物基因表达调控主要发生在转录水平。</li>
+<li class="tt-item">4. 葡萄糖效应：是指当葡萄糖和其它糖类一起作为细菌的碳源时，葡萄糖总是优先被利用，葡萄糖的存在阻止了其它糖类利用的现象。</li>
+<li class="tt-item">5. 安慰诱导物结构上类似乳糖，但不是 β-半乳糖苷酶的底物。</li>
+<li class="tt-item">注：PPT 原页编号为 1、2、3、5、6（无第 4 条），此处按原页照录、顺排。</li>
+</ul>
+<h3>二、乳糖操纵子的负控诱导模型｜图 18</h3><ul class="items">
+<li class="tt-item">大肠杆菌乳糖操纵子包括 3 个结构基因：lacZ、lacY 和 lacA，以及启动子（P）、操纵区（O）和阻遏基因（lacI）等。</li>
+<li class="tt-item">lacZ、lacY 和 lacA 基因的产物由同一条多顺反子的 mRNA 基因所编码。</li>
+<li class="tt-item">操纵基因区（O）是 DNA 上的一小段序列（仅为 26 bp），是阻遏物的结合位点。</li>
+<li class="tt-item">细胞中不存在诱导物时，阻遏物以二聚体形式特异性地结合在 lac 操纵区中一段 26 bp 的 DNA 序列上，阻止 RNA 聚合酶与 lac 操纵子启动子区的结合，抑制 lac mRNA 的转录。</li>
+<li class="tt-item">一旦细胞中乳糖水平提高，诱导物数量增加，有效结合到阻遏蛋白的核心结构域，引起阻遏蛋白的构象改变，与 DNA 结合的特异性降低。lac 操纵子的转录起始区暴露并被 RNA 聚合酶结合，激活 lac mRNA 的转录。</li>
+<li class="tt-item">当乳糖耗尽，诱导物减少，失去诱导物的阻遏蛋白会重新特异性结合 lac 操纵区，阻止基因转录。</li>
+</ul>
+<h3>三、色氨酸操纵子的弱化系统模型｜图 19</h3><ul class="items">
+<li class="tt-item">弱化系统作为一个细微调控，是通过转录达到第一个结构基因之前的过早终止来实现的，细胞中色氨酸的浓度是实现过早终止的根本原因。</li>
+<li class="tt-item">弱化子对基因表达活性的影响普遍存在于大肠杆菌氨基酸生物合成操纵子中；</li>
+<li class="tt-item">前导肽中含有该操纵子所要调控的重复密码子；</li>
+<li class="tt-item">弱化作用控制 RNA 聚合酶通读弱化子的能力；</li>
+<li class="tt-item">弱化子对 RNA 聚合酶的终止取决于前导肽翻译时核糖体的位置。</li>
+</ul>
+</article>
+<article class="ch"><h2>第 8 章　真核基因表达调控（图 20）</h2>
+<p class="pre">1. 真核生物的顺式作用元件：TATA 盒、CAAT 盒、GC 盒</p>
+<p class="pre">2. 原核生物的顺式作用元件：Pribnow 盒（-10 box）、-35 box</p>
+<p class="pre">3. 反式作用因子的结构：一般包含 DNA 结合域和转录活化结构域。</p>
+<p class="pre">•  DNA 结合域：螺旋-转角-螺旋（Helix-turn-helix, H-T-H）；锌指结构（Zinc finger）；亮氨酸拉链（Leucine zippers）；螺旋-环-螺旋（helix-loop-helix）等。</p>
+<p class="pre">•  转录活化结构域：酸性 α-螺旋结构域（acidic α-helix domain）、富含谷氨酰胺结构域（glutamine-rich domain）、富含脯氨酸结构域（proline-rich domain）。</p>
+</article>
+<article class="ch"><h2>附：与《1分子生物重点.docx》对照 —— 本 PPT 有、文档没写的条目</h2>
+<p class="pre">•  第 2 章：DNA 一 / 二 / 高级结构的定义；「基因密度越高，生物复杂性越低」；参与 DNA 复制的酶和蛋白（6 项）；Sanger 测序原理</p>
+<p class="pre">•  第 3 章：真核核心启动子；SD 序列的定义（文档只在翻译过程里提过这个名字）；σ 因子的作用；可变剪接</p>
+<p class="pre">•  第 4 章：Nirenberg；原核另有的起始密码子（GUG、UUG、AUU）；色氨酸、甲硫氨酸只有一个密码子；摇摆碱基；分子伴侣；核糖体 A / P / E 三个位点</p>
+<p class="pre">•  第 7 章：操纵子的定义；安慰诱导物；乳糖操纵子负控诱导模型</p>
+<p class="pre">•  第 8 章：PPT 3 条与文档一致</p>
+<p class="pre">（反过来：文档里有、这次 PPT 没出现的，仍以文档为准 —— 转录终止两种机制、原核蛋白质合成过程、蛋白质运转机制、葡萄糖+乳糖共存时的机制等）</p>
+</article>
+  </div>
+</section>
+
+<section id="v-img" class="shots hidden">
+  <section class="shg"><h2>第2章 <b>7 张</b></h2><div class="shgrid">
+<figure class="shot" data-cap="第2章 · DNA 的结构与组成"><img loading="lazy" src="img/t01.jpg" alt="第2章 · DNA 的结构与组成"><figcaption><span class="n">01</span>DNA 的结构与组成</figcaption></figure>
+<figure class="shot" data-cap="第2章 · DNA 的复制（半保留复制 / 复制起点）"><img loading="lazy" src="img/t02.jpg" alt="第2章 · DNA 的复制（半保留复制 / 复制起点）"><figcaption><span class="n">02</span>DNA 的复制（半保留复制 / 复制起点）</figcaption></figure>
+<figure class="shot" data-cap="第2章 · DNA 的复制（冈崎片段 / 转换·颠换 / Pol III）"><img loading="lazy" src="img/t03.jpg" alt="第2章 · DNA 的复制（冈崎片段 / 转换·颠换 / Pol III）"><figcaption><span class="n">03</span>DNA 的复制（冈崎片段 / 转换·颠换 / Pol III）</figcaption></figure>
+<figure class="shot" data-cap="第2章 · DNA 的变性与复性"><img loading="lazy" src="img/t04.jpg" alt="第2章 · DNA 的变性与复性"><figcaption><span class="n">04</span>DNA 的变性与复性</figcaption></figure>
+<figure class="shot" data-cap="第2章 · B-DNA 双螺旋模型"><img loading="lazy" src="img/t05.jpg" alt="第2章 · B-DNA 双螺旋模型"><figcaption><span class="n">05</span>B-DNA 双螺旋模型</figcaption></figure>
+<figure class="shot" data-cap="第2章 · 参与 DNA 复制的酶和蛋白"><img loading="lazy" src="img/t06.jpg" alt="第2章 · 参与 DNA 复制的酶和蛋白"><figcaption><span class="n">06</span>参与 DNA 复制的酶和蛋白</figcaption></figure>
+<figure class="shot" data-cap="第2章 · Sanger 测序 / DNA 损伤修复"><img loading="lazy" src="img/t07.jpg" alt="第2章 · Sanger 测序 / DNA 损伤修复"><figcaption><span class="n">07</span>Sanger 测序 / DNA 损伤修复</figcaption></figure>
+</div></section>
+<section class="shg"><h2>第3章 <b>5 张</b></h2><div class="shgrid">
+<figure class="shot" data-cap="第3章 · 转录基本概念（有义链 / 反义链 / 启动子 / RNA 聚合酶）"><img loading="lazy" src="img/t08.jpg" alt="第3章 · 转录基本概念（有义链 / 反义链 / 启动子 / RNA 聚合酶）"><figcaption><span class="n">08</span>转录基本概念（有义链 / 反义链 / 启动子 / RNA 聚合酶）</figcaption></figure>
+<figure class="shot" data-cap="第3章 · SD 序列 / 组蛋白乙酰化 / 可变剪接"><img loading="lazy" src="img/t09.jpg" alt="第3章 · SD 序列 / 组蛋白乙酰化 / 可变剪接"><figcaption><span class="n">09</span>SD 序列 / 组蛋白乙酰化 / 可变剪接</figcaption></figure>
+<figure class="shot" data-cap="第3章 · σ 因子的作用"><img loading="lazy" src="img/t10.jpg" alt="第3章 · σ 因子的作用"><figcaption><span class="n">10</span>σ 因子的作用</figcaption></figure>
+<figure class="shot" data-cap="第3章 · 原核与真核 mRNA 的比较"><img loading="lazy" src="img/t11.jpg" alt="第3章 · 原核与真核 mRNA 的比较"><figcaption><span class="n">11</span>原核与真核 mRNA 的比较</figcaption></figure>
+<figure class="shot" data-cap="第3章 · 课堂重点页"><img loading="lazy" src="img/t12.jpg" alt="第3章 · 课堂重点页"><figcaption><span class="n">12</span>课堂重点页</figcaption></figure>
+</div></section>
+<section class="shg"><h2>第4章 <b>4 张</b></h2><div class="shgrid">
+<figure class="shot" data-cap="第4章 · 遗传密码"><img loading="lazy" src="img/t13.jpg" alt="第4章 · 遗传密码"><figcaption><span class="n">13</span>遗传密码</figcaption></figure>
+<figure class="shot" data-cap="第4章 · 核糖体（小亚基 / 分子伴侣）"><img loading="lazy" src="img/t14.jpg" alt="第4章 · 核糖体（小亚基 / 分子伴侣）"><figcaption><span class="n">14</span>核糖体（小亚基 / 分子伴侣）</figcaption></figure>
+<figure class="shot" data-cap="第4章 · 蛋白质合成涉及的 RNA"><img loading="lazy" src="img/t15.jpg" alt="第4章 · 蛋白质合成涉及的 RNA"><figcaption><span class="n">15</span>蛋白质合成涉及的 RNA</figcaption></figure>
+<figure class="shot" data-cap="第4章 · 核糖体的 3 个 tRNA 结合位点"><img loading="lazy" src="img/t16.jpg" alt="第4章 · 核糖体的 3 个 tRNA 结合位点"><figcaption><span class="n">16</span>核糖体的 3 个 tRNA 结合位点</figcaption></figure>
+</div></section>
+<section class="shg"><h2>第7章 <b>3 张</b></h2><div class="shgrid">
+<figure class="shot" data-cap="第7章 · 乳糖操纵子 / 葡萄糖效应"><img loading="lazy" src="img/t17.jpg" alt="第7章 · 乳糖操纵子 / 葡萄糖效应"><figcaption><span class="n">17</span>乳糖操纵子 / 葡萄糖效应</figcaption></figure>
+<figure class="shot" data-cap="第7章 · 乳糖操纵子负调控模型"><img loading="lazy" src="img/t18.jpg" alt="第7章 · 乳糖操纵子负调控模型"><figcaption><span class="n">18</span>乳糖操纵子负调控模型</figcaption></figure>
+<figure class="shot" data-cap="第7章 · 色氨酸操纵子弱化系统"><img loading="lazy" src="img/t19.jpg" alt="第7章 · 色氨酸操纵子弱化系统"><figcaption><span class="n">19</span>色氨酸操纵子弱化系统</figcaption></figure>
+</div></section>
+<section class="shg"><h2>第8章 <b>1 张</b></h2><div class="shgrid">
+<figure class="shot" data-cap="第8章 · 真核基因表达调控（顺式元件 / 反式因子）"><img loading="lazy" src="img/t20.jpg" alt="第8章 · 真核基因表达调控（顺式元件 / 反式因子）"><figcaption><span class="n">20</span>真核基因表达调控（顺式元件 / 反式因子）</figcaption></figure>
+</div></section>
+</section>
+
+<div id="lb"><img alt=""><div id="lbhint">点击任意处关闭</div></div>
+
+<footer>分子生物学 · 老师透题 · <a href="../sandao/index.html">← 回「三科刷题 · 下」</a> · <a href="../index.html">总导航</a></footer>
+
+<script>
+var TABS = document.querySelectorAll('.tabs button');
+var VDOC = document.getElementById('v-doc'), VIMG = document.getElementById('v-img');
+function setTab(t){
+  TABS.forEach(function(b){ b.classList.toggle('on', b.dataset.t === t); });
+  VDOC.classList.toggle('hidden', t !== 'doc');
+  VIMG.classList.toggle('hidden', t !== 'img');
+}
+TABS.forEach(function(b){ b.onclick = function(){ setTab(b.dataset.t); }; });
+
+/* 搜索：同时过滤文字条目 + 照片 */
+var q = document.getElementById('q'), fb = document.getElementById('fb');
+q.addEventListener('input', function(){
+  var v = q.value.trim().toLowerCase();
+  var nh = 0;
+  document.querySelectorAll('#v-doc .tt-item').forEach(function(li){
+    var show = !v || li.textContent.toLowerCase().indexOf(v) >= 0;
+    li.classList.toggle('hide', !show); if(show) nh++;
+  });
+  document.querySelectorAll('#v-doc .ch').forEach(function(ch){
+    ch.classList.toggle('hide', !ch.querySelector('.tt-item:not(.hide)'));
+  });
+  document.querySelectorAll('#v-img .shot').forEach(function(s){
+    var show = !v || (s.dataset.cap || '').toLowerCase().indexOf(v) >= 0;
+    s.classList.toggle('hide', !show);
+  });
+  document.querySelectorAll('#v-img .shg').forEach(function(g){
+    g.classList.toggle('hide', !g.querySelector('.shot:not(.hide)'));
+  });
+  fb.textContent = v ? ('命中 ' + nh + ' 条重点') : '';
+});
+
+/* 相册放大 */
+var lb = document.getElementById('lb'), lbi = lb.querySelector('img');
+document.querySelectorAll('.shot img').forEach(function(im){
+  im.onclick = function(){ lbi.src = im.src; lb.classList.add('on'); };
+});
+lb.onclick = function(){ lb.classList.remove('on'); };
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape') lb.classList.remove('on');
+});
+
+/* 离线缓存 */
+if('serviceWorker' in navigator){
+  navigator.serviceWorker.addEventListener('controllerchange', function(){ location.reload(); });
+  navigator.serviceWorker.register('sw.js').then(function(){
+    navigator.serviceWorker.ready.then(function(){ document.getElementById('cacheb').textContent = '已缓存 · 可离线'; });
+  }).catch(function(){});
+}
+</script>
+<script src="../site-nav.js"></script>
+</body>
+</html>
