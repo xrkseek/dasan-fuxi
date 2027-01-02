@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<script src="gate.js"></script>
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="mobile-web-app-capable" content="yes">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0e1311">
+<title>大三上 · 复习网页导航</title>
+<style>
+:root{--bg:#0e1311;--card:#171f1b;--card2:#1b2620;--ink:#e7eee8;--muted:#94a69a;--line:#26322b;--accent:#7fbf6a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1100px 600px at 50% -10%,#1a2a20 0%,#0e1311 60%) no-repeat,#0e1311;color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+header{padding:46px 20px 8px;text-align:center}
+header .k{font-size:12px;letter-spacing:.2em;color:var(--accent)}
+h1{margin:6px 0 0;font-size:30px;letter-spacing:.4px;font-weight:650}
+.lede{margin:8px 0 0;color:var(--muted);font-size:14px}
+.search{max-width:520px;margin:18px auto 0;padding:0 16px}
+.search input{width:100%;padding:11px 16px;border:1px solid var(--line);border-radius:999px;background:#121a16;color:var(--ink);font-size:14px;outline:none;transition:.15s}
+.search input:focus{border-color:var(--accent)}
+.search input::placeholder{color:#63776a}
+.group{max-width:1060px;margin:30px auto 0;padding:0 18px}
+.gh{display:flex;align-items:center;gap:10px;margin:0 0 12px}
+.gh .no{font-size:11px;letter-spacing:.12em;color:var(--accent);font-weight:700}
+.gh h2{margin:0;font-size:18px;font-weight:600}
+.gh b{font-size:12px;color:var(--muted);font-weight:500}
+.gh .line{flex:1;height:1px;background:var(--line)}
+.subgh{display:flex;align-items:center;gap:8px;margin:20px 0 10px}
+.subgh h3{margin:0;font-size:13px;color:var(--muted);font-weight:500;letter-spacing:.05em}
+.subgh .line{flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.card{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:17px 19px;transition:.15s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card .tag{font-size:11.5px;color:var(--accent);letter-spacing:.06em}
+.card h3{margin:4px 0 5px;font-size:16.5px;font-weight:600}
+.card p{margin:0;color:var(--muted);font-size:13px}
+.card.skel .tag{color:#c9ee67}
+.card.ppt .tag{color:#7fb2e5}
+footer{max-width:1060px;margin:44px auto 0;padding:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;text-align:center}
+footer a{color:var(--accent);text-decoration:none}
+@media(max-width:600px){
+  header{padding-top:34px}
+  h1{font-size:23px}
+  .group{margin-top:24px}
+  .card{padding:15px 16px}
+  .card h3{font-size:15.5px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="k">XRKSEEK · 大三上复习</div>
+  <h1>复习网页导航</h1>
+  <p class="lede">刷题 · 实验图鉴 · 附属页（骨架 / 透题 / 课件）· 每页底部浮动「返回导航」</p>
+  <div class="search">
+    <input id="q" type="search" placeholder="筛一下：稻瘟病 / 蓟马 / 除草剂 / 骨架 / 透题…" autocomplete="off">
+  </div>
+</header>
+
+<section class="group">
+  <div class="gh"><span class="no">01</span><h2>刷题</h2><b>2</b><span class="line"></span></div>
+  <div class="grid">
+    <a class="card" href="sankao/index.html" data-k="三科刷题 植物生理学 作物栽培学 农业昆虫学 刷题">
+      <span class="tag">主刷题</span><h3>三科刷题</h3>
+      <p>植物生理学 · 作物栽培学 · 农业昆虫学</p>
+    </a>
+    <a class="card" href="sandao/index.html" data-k="三科刷题 下 分子生物学 农业植物病理学 农田杂草学 刷题">
+      <span class="tag">主刷题</span><h3>三科刷题 · 下</h3>
+      <p>分子生物学 · 农业植物病理学 · 农田杂草学（847 题 + 雨课堂习题 101）</p>
+    </a>
+  </div>
+</section>
+
+<section class="group">
+  <div class="gh"><span class="no">02</span><h2>实验 · 认虫 / 认病</h2><b>2</b><span class="line"></span></div>
+  <div class="grid">
+    <a class="card" href="nongchong/index.html" data-k="农虫实验 认虫 农业昆虫学 图鉴 复习">
+      <span class="tag">实验</span><h3>农虫实验 · 认虫复习</h3>
+      <p>农业昆虫学实验 · 认虫图鉴 + 复习卡</p>
+    </a>
+    <a class="card" href="nongbing/index.html" data-k="农病实验 认病 农业植物病理学 图鉴 复习">
+      <span class="tag">实验</span><h3>农病实验 · 认病复习</h3>
+      <p>农业植物病理学实验 · 认病图鉴 + 复习卡</p>
+    </a>
+  </div>
+</section>
+
+<section class="group">
+  <div class="gh"><span class="no">03</span><h2>附属页</h2><b>8</b><span class="line"></span></div>
+
+  <div class="subgh"><h3>主观题骨架 · 背诵</h3><span class="line"></span></div>
+  <div class="grid">
+    <a class="card skel" href="sankao/skeleton.html" data-k="主观题骨架 作物栽培学 背诵 骨架">
+      <span class="tag">骨架</span><h3>作物栽培学 · 主观题骨架</h3>
+      <p>三科刷题配套 · 274 张（简答 113 + 论述 24 + 填空 137）</p>
+    </a>
+    <a class="card skel" href="sankao/skeleton_ent.html" data-k="主观题骨架 农业昆虫学 背诵 骨架">
+      <span class="tag">骨架</span><h3>农业昆虫学 · 主观题骨架</h3>
+      <p>三科刷题配套 · 131 张</p>
+    </a>
+    <a class="card skel" href="sandao/skeleton_mol.html" data-k="主观题骨架 分子生物学 背诵 骨架">
+      <span class="tag">骨架</span><h3>分子生物学 · 主观题骨架</h3>
+      <p>完整版 · 73 张 = 名词解释 22 + 简答 18 + 论述 2 + 填空 31</p>
+    </a>
+    <a class="card skel" href="sandao/skeleton_nb.html" data-k="主观题骨架 农业植物病理学 农病 背诵 骨架">
+      <span class="tag">骨架</span><h3>农业植物病理学 · 主观题骨架</h3>
+      <p>完整版 · 55 张 = 简答 9 + 论述 1 + 考点问答 12 + 重点梳理 26 + 填空 7</p>
+    </a>
+    <a class="card skel" href="sandao/skeleton_weed.html" data-k="主观题骨架 农田杂草学 杂草 背诵 骨架">
+      <span class="tag">骨架</span><h3>农田杂草学 · 主观题骨架</h3>
+      <p>完整版 · 228 张 = 名词解释 119 + 简答 49 + 论述 7 + 填空 53</p>
+    </a>
+  </div>
+
+  <div class="subgh"><h3>课件 / 透题</h3><span class="line"></span></div>
+  <div class="grid">
+    <a class="card ppt" href="toulu/index.html" data-k="分子生物学 老师透题 PPT 重点 拍屏 照片">
+      <span class="tag">透题</span><h3>分子生物学 · 老师透题</h3>
+      <p>课堂 PPT 重点 · 20 张拍屏照片 + 文字版（第2/3/4/7/8章）</p>
+    </a>
+    <a class="card ppt" href="zaocao/index.html" data-k="农田杂草学 课件PPT 全6章 绪论 生物学生态学 杂草分类 防治方法 化学除草剂 作物田杂草防治 561 页">
+      <span class="tag">课件 PPT</span><h3>农田杂草学 · 课件 PPT（全 6 章）</h3>
+      <p>561 页 · 全 6 章课堂 PPT 网页版 · 章节切换 / 翻页 / 搜索 / 缩略图 / 离线缓存</p>
+    </a>
+    <a class="card ppt" href="nongbingppt/index.html" data-k="农业植物病理学 农病 课堂PPT 课件 水稻病害 小麦病害 玉米病害 蔬菜病害 636 页">
+      <span class="tag">课件 PPT</span><h3>农业植物病理学 · 课堂 PPT（6 套主课件）</h3>
+      <p>636 页 · 每章最新版（去重）· 12 次课堂老师主课件网页版 · 章节切换 / 翻页 / 搜索 / 缩略图 / 离线缓存</p>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <a href="https://github.com/xrkseek/dasanfuxi" target="_blank" rel="noopener">GitHub · xrkseek/dasanfuxi</a>
+  · 每个子页面底部左侧都有「返回导航」
+</footer>
+
+<script>
+var q = document.getElementById('q');
+q.addEventListener('input', function(){
+  var v = this.value.trim().toLowerCase();
+  document.querySelectorAll('.grid .card').forEach(function(c){
+    var hay = (c.dataset.k || '') + ' ' + c.textContent;
+    c.style.display = (!v || hay.toLowerCase().indexOf(v) >= 0) ? '' : 'none';
+  });
+});
+</script>
+</body>
+</html>
