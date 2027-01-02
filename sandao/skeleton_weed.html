@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<script src="../gate.js"></script>
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="mobile-web-app-capable" content="yes">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#123b2d">
+<title>农田杂草学 · 主观题骨架（228 张）</title>
+<style>/* 农田杂草学 · 骨架背诵 — UI */
+:root{
+  --paper:#f3efe3;
+  --paper2:#fbf9f1;
+  --card:#fffdf7;
+  --ink:#16241c;
+  --ink2:#3e4c42;
+  --muted:#7c867a;
+  --line:#ded8c6;
+  --line2:#c9c1aa;
+  --green:#123b2d;
+  --green2:#1c533b;
+  --deep:#0c2a20;
+  --lime:#c9ee67;
+  --lime2:#a9d349;
+  --amber:#e8b553;
+  --coral:#e3775c;
+  --serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  --maxw:980px;
+  --shadow:0 1px 2px rgba(22,36,28,.03),0 14px 34px -22px rgba(22,36,28,.32);
+}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+button{font:inherit;color:inherit}
+kbd{font-family:var(--mono);font-size:11px;padding:2px 6px;border:1px solid currentColor;border-bottom-width:2px;border-radius:5px;opacity:.72}
+::selection{background:#d7ed9b;color:#16301a}
+
+/* ── Hero ─────────────────────────────── */
+.hero{position:relative;overflow:hidden;padding:46px 22px 34px;color:#f2f0e3;background:radial-gradient(900px 440px at 88% -20%,rgba(201,238,103,.22),transparent 65%),linear-gradient(155deg,#0b2a20 0%,#14402e 58%,#103526 100%)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1.2px);background-size:22px 22px}
+.hero-in{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto}
+.kicker{margin:0 0 12px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#9fd3a7}
+.kicker span{color:var(--lime);font-weight:800;letter-spacing:.12em}
+.hero h1{margin:0 0 12px;font-family:var(--serif);font-weight:800;font-size:clamp(34px,6vw,54px);line-height:1.06;letter-spacing:.02em}
+.lede{margin:0;max-width:640px;font-size:14.5px;line-height:1.85;color:rgba(242,240,227,.82)}
+.stats{display:flex;flex-wrap:wrap;gap:22px;margin:26px 0 12px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font:700 26px/1 var(--serif);font-variant-numeric:tabular-nums;color:#fff}
+.stat span{font-size:12px;color:#a9b8a7}
+.pbar{height:6px;max-width:520px;border-radius:99px;overflow:hidden;background:rgba(255,255,255,.14)}
+.pbar i{display:block;width:0;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--lime),#eaf99a);transition:width .35s ease}
+.hero-act{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+
+.btn{cursor:pointer;border:0;border-radius:999px;padding:11px 20px;font-weight:700;letter-spacing:.01em;transition:transform .12s,background .15s,box-shadow .15s;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.98)}
+.btn.cta{background:var(--lime);color:#16301a;box-shadow:0 6px 22px -8px rgba(201,238,103,.55)}
+.btn.cta:hover{background:#d8f57f}
+.btn.gline{background:rgba(255,255,255,.06);color:#f2f0e2;border:1px solid rgba(255,255,255,.28)}
+.btn.gline:hover{background:rgba(255,255,255,.15)}
+.btn.sm{padding:8px 14px;font-size:12.5px}
+
+/* ── Block chips (sticky) ─────────────── */
+.blockbar{position:sticky;top:0;z-index:60;border-bottom:1px solid var(--line);background:rgba(243,239,227,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.blockbar-in{display:flex;gap:8px;max-width:var(--maxw);margin:0 auto;padding:9px 22px;overflow-x:auto;scrollbar-width:none}
+.blockbar-in::-webkit-scrollbar{display:none}
+.bchip{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink2);font-size:12.5px;font-weight:650;white-space:nowrap;cursor:pointer;transition:border-color .15s,background .15s,color .15s;-webkit-tap-highlight-color:transparent}
+.bchip:hover{border-color:#b7ad92}
+.bchip b{font-weight:800;opacity:.55;font-variant-numeric:tabular-nums}
+.bchip.on{background:var(--green);border-color:var(--green);color:#f1f0e2}
+.bchip.on b{opacity:.82}
+.bchip .dot{flex:none;width:6px;height:6px;border-radius:50%;background:var(--line2)}
+.bchip .dot.full{background:var(--lime2);box-shadow:0 0 0 3px rgba(169,211,73,.18)}
+.bchip.on .dot{background:rgba(255,255,255,.35)}
+.bchip.on .dot.full{background:var(--lime)}
+
+/* ── Layout & toolbar ─────────────────── */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px 56px}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:16px}
+.search{flex:1 1 260px;display:flex;align-items:center;gap:8px;min-width:220px;height:40px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.search:focus-within{border-color:var(--green2);box-shadow:0 0 0 3px rgba(28,83,59,.12)}
+.search .ico{color:var(--muted);font-size:16px}
+.search input{flex:1;min-width:0;padding:0;border:0;outline:0;background:transparent;font:inherit;font-size:13.5px;color:var(--ink)}
+.search input::placeholder{color:#9aa392}
+.seg{display:inline-flex;gap:2px;padding:3px;border-radius:999px;background:#e9e3d2}
+.seg button{border:0;background:transparent;border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:600;color:var(--ink2);white-space:nowrap;cursor:pointer}
+.seg button.on{background:var(--card);color:var(--green);box-shadow:0 1px 3px rgba(0,0,0,.09)}
+.seg button em{font-style:normal;opacity:.55;margin-left:4px;font-variant-numeric:tabular-nums}
+.tbtn{padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink2);font-size:12.5px;font-weight:600;white-space:nowrap;cursor:pointer}
+.tbtn:hover{border-color:#b7ad92}
+.tbtn.on{background:var(--green);border-color:var(--green);color:#fff}
+.tgroup{display:flex;gap:8px}
+.tgroup .tbtn{flex:1}
+.toolhint{margin:10px 0 0;min-height:18px;font-size:12.5px;color:var(--muted)}
+.defnote{margin:8px 0 0;padding:6px 10px;border:1px solid #e5d6a8;border-radius:8px;background:#fbf5e1;color:#7a5a13;font-size:12px;line-height:1.65}
+.defnote.on{background:#eef3e3;border-color:#d7e0c3;color:#3c5132}
+
+/* ── Sections ─────────────────────────── */
+.block{padding-top:32px;scroll-margin-top:72px}
+.sechead{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px}
+.sno{flex:none;font-family:var(--serif);font-size:32px;line-height:1;color:#b9b096;font-variant-numeric:tabular-nums}
+.stit{margin:0;font-size:21px;font-weight:800;letter-spacing:.01em}
+.smeta{font-size:12.5px;color:var(--muted)}
+.sfocus{margin-left:auto;padding:6px 14px;border:1px solid #b7c5a8;border-radius:999px;background:#eef4e2;color:#27523a;font-size:12.5px;font-weight:700;white-space:nowrap;cursor:pointer;transition:.15s}
+.sfocus:hover{background:var(--green);border-color:var(--green);color:#fff}
+.sintro{max-width:860px;margin:10px 0 16px;padding-left:12px;border-left:2px solid var(--line2);color:var(--ink2);font-size:13.5px;line-height:1.75}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+
+/* ── Card ─────────────────────────────── */
+.card{position:relative;padding:16px 18px 12px;border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:var(--shadow);cursor:pointer;transition:border-color .15s,box-shadow .15s;scroll-margin-top:80px;-webkit-tap-highlight-color:transparent}
+.card:hover{border-color:#c8bea3}
+.card:focus-visible{outline:3px solid rgba(28,83,59,.3);outline-offset:2px}
+.card.revealed{border-color:#cdc6b2}
+.card.is-done{border-color:#b8d489;background:linear-gradient(0deg,rgba(201,238,103,.10),rgba(201,238,103,.10)),var(--card)}
+.card.is-done::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:3px;border-radius:0 3px 3px 0;background:var(--lime2)}
+.qrow{display:flex;align-items:flex-start;gap:10px}
+.k{flex:none;margin-top:3px;padding:3px 8px;border-radius:6px;font-size:11.5px;font-weight:800;letter-spacing:.03em;white-space:nowrap}
+.k-def{background:#e2efe4;border:1px solid #c7e0ce;color:#1d5b3a}
+.k-qa{background:#faecd2;border:1px solid #efd6a6;color:#7a5410}
+.k-essay{background:#ece4fb;border:1px solid #d8c9f0;color:#4c2f7a}
+.k-fill{background:#e1ecf8;border:1px solid #c3d8ee;color:#1b4a72}
+.qcol{flex:1;min-width:0}
+.qtext{margin:0;font-size:16.5px;font-weight:650;line-height:1.5;letter-spacing:.005em}
+.qid{display:inline-block;margin-top:3px;font-family:var(--mono);font-size:11px;color:#a0a999}
+.peek{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);color:var(--muted);font-size:12.5px}
+.peek em{font-style:normal;color:#a7a18f}
+.card.revealed .peek{display:none}
+.card:not(.revealed) .skel{display:none}
+.skel{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.core{margin:0;padding-left:12px;border-left:3px solid var(--lime2);font-size:16px;font-weight:600;line-height:1.7}
+.card.fill .core{font-size:17px;font-weight:700;letter-spacing:.01em}
+.card.fill .core::before{content:"答案";display:inline-block;margin-right:9px;padding:1px 7px;border-radius:5px;background:#e1ecf8;border:1px solid #c3d8ee;color:#1b4a72;font-size:11.5px;font-weight:800;letter-spacing:.04em;vertical-align:2px}
+.kw{display:flex;flex-wrap:wrap;gap:6px;margin:11px 0 9px;padding:0;list-style:none}
+.kw li{padding:4px 9px;border:1px solid #d9e3c0;border-radius:8px;background:#f0f5e4;color:#30421f;font-size:12.5px;line-height:1.5}
+.why{margin:6px 0 0;color:#5a6a5f;font-size:13px;line-height:1.7}
+.why b,.note b{display:inline-block;margin-right:6px;padding:1px 6px;border-radius:4px;background:#e8f0d8;color:#3d5a24;font-size:11px;vertical-align:1px}
+.note{margin:8px 0 0;padding:5px 9px;border:1px solid #eddca9;border-radius:8px;background:#fbf1d9;color:#7a5a13;font-size:12.5px;line-height:1.65}
+.note b{background:#f3e2b5;color:#7a5a13}
+.cact{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px}
+.cact .st{font-size:11.5px;color:#a3ab9b}
+.gotbtn{padding:5px 12px;border:1px solid var(--line2);border-radius:999px;background:#fff;color:var(--ink2);font-size:12px;font-weight:700;cursor:pointer;transition:.15s}
+.gotbtn:hover{border-color:#9db874;background:#f2f8e2}
+.gotbtn.on{background:var(--lime);border-color:var(--lime2);color:#16301a}
+.origwrap{margin-top:10px}
+.origbtn{padding:4px 11px;border:1px solid var(--line2);border-radius:999px;background:#fff;color:var(--ink2);font-size:11.5px;font-weight:700;white-space:nowrap;cursor:pointer;transition:.15s}
+.origbtn:hover{border-color:#9aa37e;background:#f6f8ec}
+.orig{display:none;margin-top:10px;padding:11px 13px;border:1px dashed #c8bfa4;border-radius:10px;background:#f7f3e6}
+.card.show-orig .orig{display:block}
+.orighead{margin-bottom:5px;color:var(--muted);font-size:11.5px;letter-spacing:.02em}
+.origbody{white-space:pre-wrap;word-break:break-word;font-size:13.5px;line-height:1.8;color:#33443a}
+
+/* ── Footer ───────────────────────────── */
+.foot{margin-top:52px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;line-height:1.8}
+.foot p{margin:0 0 4px}
+.foot code{padding:1px 5px;border-radius:4px;background:#e9e3d3;font-family:var(--mono);font-size:11.5px}
+.linkbtn{padding:0;border:0;background:none;color:#4d6b54;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
+/* ── Focus（专注模式） ──────────────────── */
+.focus{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;overflow-y:auto;color:#f2f0e4;background:radial-gradient(900px 480px at 82% -10%,rgba(201,238,103,.16),transparent 60%),linear-gradient(165deg,#0b261d 0%,#123b2d 55%,#0e2c22 100%)}
+.fhead{display:flex;align-items:center;gap:12px;width:100%;max-width:980px;margin:0 auto;padding:14px 20px 10px}
+.ftitle{font-size:13.5px;font-weight:700;letter-spacing:.02em;color:#cfe0c7}
+.fcount{margin-left:auto;font-family:var(--mono);font-size:12.5px;color:#96b09a}
+.fprogress{width:100%;max-width:980px;height:3px;margin:0 auto;background:rgba(255,255,255,.12)}
+.fprogress i{display:block;width:0;height:100%;background:var(--lime);transition:width .25s}
+.fbody{flex:1;display:flex;flex-direction:column;align-items:center;padding:26px 18px 34px}
+.fcard{width:min(880px,100%);padding:26px 28px 24px;border-radius:22px;background:var(--card);color:var(--ink);box-shadow:0 24px 70px -26px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.08)}
+.fmeta{display:flex;align-items:center;gap:10px}
+.fmeta .k{margin-top:0}
+.fid{margin-left:auto;font-family:var(--mono);font-size:11.5px;color:#a0a999}
+.fmeta .origbtn{display:none;margin-left:8px;padding:3px 10px;font-size:11px}
+.focus.revealed .fmeta .origbtn{display:inline-block}
+.fpeekbtn{display:block;width:100%;margin-top:14px;padding:11px 14px;border:1px solid #cdc4a9;border-radius:12px;background:#f7f3e6;color:#5a655a;font:inherit;font-size:13px;font-weight:600;text-align:center;cursor:pointer;transition:.15s}
+.fpeekbtn:hover{background:#fbf8ec;border-color:#9aa37e}
+.focus.revealed .fpeekbtn{display:none}
+.fkwpeek{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0;padding:0;list-style:none}
+.fkwpeek li{padding:5px 10px;border:1px solid #d9e3c0;border-radius:8px;background:#f0f5e4;color:#30421f;font-size:13px;line-height:1.5}
+.forig{margin-top:16px;padding:13px 15px;border:1px dashed #c8bfa4;border-radius:12px;background:#f8f4e7}
+.fq{margin:14px 0 0;font-family:var(--serif);font-size:clamp(22px,3.4vw,31px);font-weight:700;line-height:1.45;letter-spacing:.01em}
+.freveal{display:block;width:100%;margin-top:18px;padding:13px 16px;border:1.5px dashed #bdb397;border-radius:12px;background:#f4f0e1;color:#5a655a;font:inherit;font-size:13.5px;font-weight:600;text-align:center;cursor:pointer;transition:.15s}
+.freveal:hover{background:#f9f6ea;border-color:#9aa37e}
+.freveal kbd{opacity:.6}
+.fskel{display:none;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.focus.revealed .fskel{display:block}
+.focus.revealed .freveal{display:none}
+.fcore{margin:0;padding-left:14px;border-left:3px solid var(--lime2);font-size:17px;font-weight:600;line-height:1.75}
+.focus.is-fill .fcore{font-size:19px;font-weight:700}
+.focus.is-fill .fcore::before{content:"答案";display:inline-block;margin-right:10px;padding:1px 8px;border-radius:5px;background:#e1ecf8;border:1px solid #c3d8ee;color:#1b4a72;font-size:12px;font-weight:800;letter-spacing:.04em;vertical-align:2px}
+.fkw{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 10px;padding:0;list-style:none}
+.fkw li{padding:5px 10px;border:1px solid #d9e3c0;border-radius:8px;background:#f0f5e4;color:#30421f;font-size:13px;line-height:1.5}
+.fwhy{margin:8px 0 0;color:#5a6a5f;font-size:13.5px;line-height:1.7}
+.fnote{margin:10px 0 0;padding:6px 10px;border:1px solid #eddca9;border-radius:8px;background:#fbf1d9;color:#7a5a13;font-size:12.5px;line-height:1.65}
+.factions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;width:min(880px,100%);margin-top:18px}
+.factions .btn{flex:1 1 200px;max-width:330px;padding:12px 22px;font-size:14.5px}
+.btn.good{background:var(--lime);color:#16301a}
+.btn.good:hover{background:#d6f57d}
+.btn.bad{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.3);color:#f1efe2}
+.btn.bad:hover{background:rgba(255,255,255,.1)}
+.fhint{margin:16px 0 0;font-size:12px;letter-spacing:.01em;color:#8fa691}
+.fdone{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 22px;text-align:center}
+.fcheck{display:flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:50%;background:var(--lime);color:#16301a;font-size:34px;font-weight:800}
+.fdone h2{margin:18px 0 8px;font-family:var(--serif);font-size:30px}
+.fdone p{margin:0 0 20px;color:#c3d4c1;font-size:14px;line-height:1.8}
+.fdonerow{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+
+/* ── Dialog ───────────────────────────── */
+dialog.dlg{width:min(620px,calc(100vw - 28px));max-height:86vh;overflow:auto;padding:22px 24px 20px;border:0;border-radius:20px;background:var(--paper2);color:var(--ink);box-shadow:0 40px 90px -30px rgba(0,0,0,.55)}
+dialog.dlg::backdrop{background:rgba(8,22,16,.6);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.dlg h3{margin:0 0 6px;font-family:var(--serif);font-size:22px;font-weight:800}
+.dlgsub{margin:0 0 14px;color:var(--ink2);font-size:13px;line-height:1.7}
+.xclose{position:absolute;right:12px;top:10px;border:0;background:transparent;color:var(--muted);font-size:24px;line-height:1;cursor:pointer}
+.xclose:hover{color:var(--ink)}
+.route-list{list-style:none;margin:0 0 14px;padding:0}
+.route-list li{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.route-list li>b{flex:none;width:38px;padding-top:3px;font-family:var(--mono);font-size:12px;color:var(--green2)}
+.route-list li>div{flex:1;min-width:0;font-size:13.5px;line-height:1.55}
+.route-list small{display:block;margin-top:2px;color:var(--muted);font-size:12px}
+.jump{flex:none;padding:5px 13px;border:1px solid var(--line2);border-radius:999px;background:var(--card);color:var(--green);font-size:12px;font-weight:700;cursor:pointer}
+.jump:hover{background:var(--green);border-color:var(--green);color:#fff}
+.jump[data-filter]{background:var(--green);border-color:var(--green);color:#fff}
+.sci{list-style:none;margin:0 0 14px;padding:0}
+.sci li{position:relative;padding:9px 0 9px 22px;border-top:1px solid var(--line);color:var(--ink2);font-size:13px;line-height:1.75}
+.sci li:first-child{border-top:0}
+.sci li::before{content:"✓";position:absolute;left:0;top:9px;color:#5c9a44;font-size:12px;font-weight:800}
+.sci li b{color:var(--ink);font-size:13.5px}
+.dlgsub2{margin:18px 0 4px;font-size:14px;font-weight:800;letter-spacing:.01em}
+.exam{margin:6px 0 8px;padding-left:20px;color:var(--ink2);font-size:13px;line-height:1.8}
+.exam li{margin:3px 0}
+.exam b{color:var(--ink)}
+.scinote{margin:0 0 14px;padding:9px 11px;border:1px solid #d7e0c3;border-radius:9px;background:#eef3e3;color:#3c5132;font-size:12.5px;line-height:1.75}
+.scinote b{color:#213b20}
+.btn.wide{display:block;width:100%}
+
+.toast{position:fixed;left:50%;bottom:26px;z-index:300;padding:10px 18px;border-radius:999px;background:#122a20;color:#f4f1e4;font-size:13px;font-weight:600;box-shadow:0 14px 40px -16px rgba(0,0,0,.5);opacity:0;pointer-events:none;transform:translate(-50%,16px);transition:opacity .2s,transform .2s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:640px){
+  .hero{padding:22px 16px 18px}
+  .kicker{margin-bottom:6px;font-size:11px}
+  .hero h1{font-size:29px;margin-bottom:8px}
+  .lede{font-size:12.5px;line-height:1.7}
+  .stats{gap:14px;margin:13px 0 8px}
+  .stat{gap:5px}
+  .stat b{font-size:21px}
+  .stat span{font-size:11px}
+  .pbar{height:5px}
+  .hero-act{gap:7px;margin-top:14px}
+  .hero-act .btn{padding:8px 12px;font-size:12.5px;flex:0 0 auto}
+  .blockbar-in{gap:6px;padding:6px 14px}
+  .bchip{gap:6px;padding:6px 10px;font-size:12px}
+  .wrap{padding:0 14px 36px}
+  .toolbar{gap:6px;padding-top:10px}
+  .search{flex:1 1 100%;height:36px;padding:0 10px;border-radius:10px}
+  .search input{font-size:13px}
+  .seg{padding:2px}
+  .seg button{padding:6px 9px;font-size:12px}
+  .tbtn{padding:6px 10px;font-size:12px;border-radius:9px}
+  .toolhint{margin-top:6px;font-size:11.5px;min-height:16px}
+  .defnote{margin-top:6px;padding:5px 8px;font-size:11px}
+  .block{padding-top:20px;scroll-margin-top:58px}
+  .sechead{gap:8px}
+  .sno{font-size:25px}
+  .stit{font-size:17.5px}
+  .smeta{font-size:11.5px}
+  .sfocus{margin-left:0;order:5;padding:4px 11px;font-size:11.5px}
+  .sintro{margin:8px 0 10px;padding-left:9px;font-size:12.5px;line-height:1.65}
+  .cards{gap:8px}
+  .card{padding:12px 12px 8px;border-radius:13px;scroll-margin-top:62px}
+  .qrow{gap:8px}
+  .k{margin-top:2px;padding:2px 6px;font-size:10.5px}
+  .qtext{font-size:15px;line-height:1.45}
+  .qid{margin-top:1px;font-size:10px}
+  .peek{margin-top:8px;padding-top:8px;font-size:11.5px}
+  .peek kbd{display:none}
+  .peek em{font-size:11.5px}
+  .skel{margin-top:8px;padding-top:8px}
+  .core{padding-left:10px;font-size:15px;line-height:1.65}
+  .card.fill .core{font-size:16px}
+  .card.fill .core::before{margin-right:7px;padding:0 6px;font-size:10.5px}
+  .focus.is-fill .fcore{font-size:17.5px}
+  .kw{gap:5px;margin:8px 0 6px}
+  .kw li{padding:3px 7px;font-size:11.5px}
+  .why{margin-top:4px;font-size:12.5px;line-height:1.65}
+  .note{margin-top:6px;padding:4px 8px;font-size:12px}
+  .cact{margin-top:8px}
+  .gotbtn{padding:4px 10px;font-size:11.5px}
+  .origbody{font-size:12.5px;line-height:1.75}
+  .orig{padding:9px 11px}
+  .origbtn{padding:3px 9px;font-size:11px}
+  .foot{margin-top:30px;padding-top:14px;font-size:11.5px}
+  .fhead{padding:10px 14px}
+  .ftitle{font-size:12px}
+  .fcard{padding:20px 18px;border-radius:18px}
+  .fpeekbtn{padding:10px 12px;font-size:12.5px}
+  .fkwpeek li{font-size:12px;padding:4px 8px}
+  .fhint{font-size:11px}
+  .factions .btn{flex:1 1 100%;max-width:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important}}
+
+/* ── 主观题骨架 · 五科互链导航条 ── */
+.skbar{position:sticky;top:0;z-index:32;background:#0e2a20;border-bottom:1px solid rgba(201,238,103,.18)}
+.skbar-in{max-width:var(--maxw);margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.skbar-in::-webkit-scrollbar{display:none}
+.skbar a{white-space:nowrap;text-decoration:none;font-size:12.5px;line-height:1;padding:7px 10px;border-radius:999px;color:#b9cdb9;border:1px solid transparent;flex:none}
+.skbar a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.skbar a.on{background:var(--lime);color:#16301a;font-weight:700}
+.skbar .sp{flex:1 0 6px}
+.skbar a.goquiz{color:var(--lime);border-color:rgba(201,238,103,.42)}
+.skbar a.goquiz:hover{background:rgba(201,238,103,.12)}
+@media (max-width:600px){.skbar-in{padding:6px 12px}.skbar a{font-size:12px;padding:6px 8px}}
+
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-in">
+    <p class="kicker"><span>农田杂草学</span> · 期末冲刺 · 主观题骨架 228 张</p>
+    <h1>主观题 + 填空 骨架背诵</h1>
+    <p class="lede">要背 <b>228</b> 张：名词解释 119 + 简答 49 + 论述 7 + 填空 53。<br>完整版：主观题全部收录 —— 骨架 + 关键词 + 原文对照；同考点排在一起，背完可看原文。</p>
+    <div class="stats">
+      <div class="stat"><b id="statDone">0</b><span>已背</span></div>
+      <div class="stat"><b id="statLeft">228</b><span>还剩</span></div>
+      <div class="stat"><b id="statPct">0%</b><span>进度</span></div>
+      <div class="stat"><b id="statBlocks">6</b><span>组块</span></div>
+    </div>
+    <div class="pbar" role="progressbar" aria-label="总进度" aria-valuemin="0" aria-valuemax="100"><i id="progressFill"></i></div>
+    <div class="hero-act">
+      <button class="btn cta" id="btnStart">▶ 专注背题</button>
+      <button class="btn gline" id="btnRoute"> 今晚路线</button>
+      <button class="btn gline" id="btnScience"> 科学记忆法</button>
+    </div>
+  </div>
+</header>
+
+<nav class="skbar" aria-label="主观题骨架 · 五科互链"><div class="skbar-in"><a href="../sankao/skeleton.html">作物栽培学</a><a href="../sankao/skeleton_ent.html">农业昆虫学</a><a href="../sandao/skeleton_mol.html">分子生物学</a><a href="../sandao/skeleton_nb.html">农业植物病理学</a><a href="../sandao/skeleton_weed.html" class="on" aria-current="page">农田杂草学</a><span class="sp"></span><a class="goquiz" href="index.html">本科目刷题 →</a></div></nav>
+
+<nav class="blockbar" aria-label="组块导航"><div class="blockbar-in" id="blockChips"></div></nav>
+
+<main class="wrap">
+  <div class="toolbar">
+    <div class="search"><span class="ico">⌕</span><input id="search" type="search" placeholder="搜题干 / 答案 / 关键词 / 题号（按 / 聚焦）" autocomplete="off" spellcheck="false" aria-label="搜索"></div>
+    <div class="seg" id="filterSeg" role="group" aria-label="筛选">
+      <button class="on" data-f="all">全部</button>
+      <button data-f="todo">未背</button>
+      <button data-f="done">已背</button>
+    </div>
+    <div class="tgroup">
+      <button class="tbtn" id="btnExpand">展开全部</button>
+      <button class="tbtn" id="btnShuffle"> 打乱</button>
+      <button class="tbtn" id="btnDef" hidden>隐藏名词解释</button>
+    </div>
+  </div>
+  <p class="defnote" id="defNote" hidden></p>
+  <p class="toolhint" id="toolhint"></p>
+  <div id="sections"></div>
+  <footer class="foot">
+    <p>数据来自 <code>10_三科刷题_下</code>：农田杂草学 主观题 <b>228</b> 张 —— 名词解释 119 + 简答 49 + 论述 7 + 填空 53。原题来自课件/复习题整理；主观题挂原答案（<b>原文对照</b>），填空点开就是答案；进度存在本机浏览器里，断网也能用。</p>
+    <p><a class="linkbtn" href="index.html">← 回三科刷题（原题库）</a> · <button class="linkbtn" id="btnReset">清空背诵进度</button> · 键盘：<kbd>/</kbd> 搜索 · 点击卡片翻面 · <kbd>O</kbd> 原文</p>
+  </footer>
+</main>
+
+<!-- 专注模式 -->
+<div class="focus" id="focus" hidden>
+  <div class="fhead">
+    <button class="btn gline sm" id="fExit">← 退出</button>
+    <div class="ftitle" id="fTitle"></div>
+    <span class="fcount" id="fCount"></span>
+  </div>
+  <div class="fprogress"><i id="fProg"></i></div>
+  <div class="fbody">
+    <div class="fcard">
+      <div class="fmeta"><span class="k" id="fType"></span><span class="fid" id="fId"></span><button class="origbtn" id="fOrigBtn" type="button" aria-expanded="false">原文对照 ▾</button></div>
+      <div class="fq" id="fQ"></div>
+      <button class="fpeekbtn" id="fKwBtn" type="button">想不起来？给点提示 · 只看关键词 <kbd>H</kbd></button>
+      <ul class="fkwpeek" id="fKwPeek" hidden></ul>
+      <button class="freveal" id="fReveal">先自己回忆，再看答案 <kbd>空格</kbd></button>
+      <div class="fskel" id="fSkel">
+        <p class="fcore" id="fCore"></p>
+        <ul class="fkw" id="fKw"></ul>
+        <p class="fwhy" id="fWhy"></p>
+        <p class="fnote" id="fNote"></p>
+      </div>
+      <div class="forig" id="fOrig" hidden>
+        <div class="orighead">原答案 · <span id="fOrigLen"></span> 字（题库原文）</div>
+        <div class="origbody" id="fOrigBody"></div>
+      </div>
+    </div>
+    <div class="factions" id="fActions" hidden>
+      <button class="btn bad" id="fMiss"><kbd>1</kbd> 还没记住，再来</button>
+      <button class="btn good" id="fGot"><kbd>2</kbd> 记住了 ✓</button>
+    </div>
+    <p class="fhint" id="fHint">空格 看骨架 · 1 忘了 · 2 记住了 · Esc 退出</p>
+  </div>
+  <div class="fdone" id="fDone" hidden>
+    <div class="fcheck">✓</div>
+    <h2>这一轮过完了</h2>
+    <p id="fSummary"></p>
+    <div class="fdonerow">
+      <button class="btn cta" id="fAgainWrong" hidden></button>
+      <button class="btn gline" id="fExit2">返回列表</button>
+    </div>
+  </div>
+</div>
+
+<dialog id="dlgRoute" class="dlg">
+  <button class="xclose" data-close aria-label="关闭">×</button>
+  <h3> 今晚路线 · 按组块过一遍</h3>
+  <p class="dlgsub">按「先回忆、再看」的节奏走：主观题说关键词，填空直接填（53 道填空）。点「专注背题」一次只看一题；一轮过完把「还没记住」的再过一遍。</p>
+  <ol class="route-list"><li><b>01</b><div><strong>第一章 绪论</strong><small>19 题 · 约 11 分钟</small></div><button class="jump" data-jump="w1">去</button></li><li><b>02</b><div><strong>第二章 杂草的生物学和生态学</strong><small>63 题 · 约 38 分钟</small></div><button class="jump" data-jump="w2">去</button></li><li><b>03</b><div><strong>第三章 杂草分类及主要种类</strong><small>13 题 · 约 8 分钟</small></div><button class="jump" data-jump="w3">去</button></li><li><b>04</b><div><strong>第四章 杂草防治方法</strong><small>32 题 · 约 19 分钟</small></div><button class="jump" data-jump="w4">去</button></li><li><b>05</b><div><strong>第五章 化学除草剂</strong><small>79 题 · 约 47 分钟</small></div><button class="jump" data-jump="w5">去</button></li><li><b>06</b><div><strong>第六章 主要农作物田杂草防治技术</strong><small>22 题 · 约 13 分钟</small></div><button class="jump" data-jump="w6">去</button></li><li><b>↺</b><div><strong>睡前回扫</strong> · 只看「未背」的<small>睡觉本身就在帮你巩固</small></div><button class="jump" data-jump="all" data-filter="todo">去</button></li></ol>
+  <form method="dialog"><button class="btn cta wide">开始</button></form>
+</dialog>
+
+<dialog id="dlgScience" class="dlg">
+  <button class="xclose" data-close aria-label="关闭">×</button>
+  <h3> 科学记忆法 · 这张网页为什么这样设计</h3>
+  <ul class="sci">
+    <li><b>先检索，再看答案</b>（Active Recall）<br>看题干 → 闭卷说出 3 个关键词（填空就直接写出那个词）→ 再点卡片核对。研究反复证明：自己「掏」出来的记忆比再读一遍牢得多。所以卡片默认遮住答案。</li>
+    <li><b>组块化</b>（Chunking）<br>工作记忆一次只装 4±1 个块。你要背的不是 130 个字，而是 3~5 个关键词 —— 考场上再用它们连成句子。每张卡的核心句只有一句，其余是枝；填空更直接：一个空就是 1~2 个词。</li>
+    <li><b>追问为什么</b>（Elaborative interrogation）<br>每张卡那行  是钩子：有因果、有画面、有口诀的答案才记得住。看骨架前先问自己「为什么会这样」。</li>
+    <li><b>间隔重复</b>（Spaced Repetition）<br>今晚过完 → 明早只筛「未背」→ 第 3 天把「已背」随机抽 20 道 → 第 7 天再来一次。间隔拉长，遗忘就慢；别今晚一个劲儿背十遍。</li>
+    <li><b>交错练习</b>（Interleaving）<br>别按「名词解释→简答→论述」一路刷同型；点「 打乱」混着来。每次切换都在逼大脑先判断「这题用哪套模板」—— 这正是考场要做的。</li>
+    <li><b>睡眠巩固</b><br>睡觉时大脑在重放和加固白天的记忆。背到点就睡，比熬夜多背两小时划算；睡前最后一眼看过的东西，第二天最容易想起来。</li>
+  </ul>
+  <h3 class="dlgsub2"> 骨架 → 分数：考场三步</h3>
+  <ol class="exam">
+    <li><b>先写核心句</b> —— 名词解释题直接加冒号；简答、论述先总起一句。</li>
+    <li><b>分点踩关键词</b> —— ①②③ 每条「关键词 + 半句解释」，至少 3 条，宁多勿少。</li>
+    <li><b>收尾回扣</b> —— 「所以生产上要…」；只回答题干问的，不跑题。</li>
+  </ol>
+  <p class="scinote"><b>填空</b>：一个空就是 1~2 个词，填对就得分。　<b>主观题</b>判卷找的是关键词：<b>关键词</b> 是得分点，<b>核心句</b> 是段首，<b>为什么</b> 那行是把词连成句子的线索。忘了词就先写「为什么」——先有逻辑，词就回来了。不确定要点时点<b>原文对照</b>核对原答案。</p>
+  <form method="dialog"><button class="btn cta wide">懂了，去背</button></form>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>window.SK_DATA = [{"id":"w1","no":"01","title":"第一章 绪论","sub":"19 题 · 约 11 分钟","intro":"第一章 绪论：共 19 题","cards":[{"id":"weed-s1","k":"名词解释","q":"杂草","core":"杂草：种植目的作物以外、在田间滋生的非目的植物。经典定义有三—— Bakel；（1965）：\"在任何特定的地理 区，假如某一种群完全或主要生长在被人明显干扰了的…；（2001）：\"能够在人类试图维持某 种植被状态的生境中不断自然延续其种族，并影响…；（1998）：\"除 田园种植的'目的作物'之外，所有其他受到人为栽培条件影响，但本…","kw":["杂草","（1965）","（2001）","（1998）"],"why":"","orig":"杂草：种植目的作物以外、在田间滋生的非目的植物。经典定义有三—— Bakel（1965）：\"在任何特定的地理\n区，假如某一种群完全或主要生长在被人明显干扰了的环境下的植物\"； 强胜（2001）：\"能够在人类试图维持某\n种植被状态的生境中不断自然延续其种族，并影响到这种人工植被状态维持的一类植物\"； 李扬汉（1998）：\"除\n田园种植的'目的作物'之外，所有其他受到人为栽培条件影响，但本身又不是栽培对象而在田间滋生带有野生特征\n的植物\"。 口头定义还包括：\"不想要的植物\"\"长错了地方的植物\"\"无应用与观赏价值的植物\"\"干扰人类对土地利用\n的植物\"。","origLen":276},{"id":"weed-s2","k":"名词解释","q":"杂草学（Herbology）","core":"杂草学：研究杂草的生物学特性、生长发育规律、生理与生态、发生分布和危害，分类与鉴别、种群生态、群落\n结构与演替，以及杂草的利用和防治方法及原理的一门学科。","kw":["杂草学"],"why":"","orig":"杂草学：研究杂草的生物学特性、生长发育规律、生理与生态、发生分布和危害，分类与鉴别、种群生态、群落\n结构与演替，以及杂草的利用和防治方法及原理的一门学科。","origLen":77},{"id":"weed-s3","k":"名词解释","q":"杂草学的研究范畴","core":"杂草学的研究范畴：生物学特性（生长发育规律、生理与生态、发生、分布和危害）＋ 分类与鉴别、种群生态、\n群落结构与演替＋ 防治方法及原理＋ 杂草的利用。不包括\"驯化与深加工\"。","kw":["杂草学的研究范畴","不包括\"驯化与深加工\""],"why":"","orig":"杂草学的研究范畴：生物学特性（生长发育规律、生理与生态、发生、分布和危害）＋ 分类与鉴别、种群生态、\n群落结构与演替＋ 防治方法及原理＋ 杂草的利用。不包括\"驯化与深加工\"。","origLen":87},{"id":"weed-s4","k":"名词解释","q":"杂草的分类体系（按发生与生境）","core":"杂草的分类体系：按发生时期分早春杂草、晚春杂草和冬生杂草；按形态特征分禾本科杂草、莎草科杂草和阔叶\n类杂草；按生境生态学分水田杂草、夏季作物田杂草和秋季作物田杂草。","kw":["杂草的分类体系","按形态特征分禾本科杂草、莎…","按生境生态学分水田杂草、夏…"],"why":"","orig":"杂草的分类体系：按发生时期分早春杂草、晚春杂草和冬生杂草；按形态特征分禾本科杂草、莎草科杂草和阔叶\n类杂草；按生境生态学分水田杂草、夏季作物田杂草和秋季作物田杂草。","origLen":82},{"id":"weed-s5","k":"名词解释","q":"化学除草的发展阶段（四个时代）","core":"化学除草的发展阶段：；① 无机时代（1932 年前，用硫酸铜等无机物，化学除草思想形成期）；② 有机时代 （1932 年二硝酚和地乐酚发现使除草剂开始进入时代，1942 年…；③ 超高效时代（1980 年代磺酰脲类和咪唑啉酮类开发成功）；④ 抗性治理时代（长期使用导致抗性杂草肆虐）","kw":["化学除草的发展阶段","① 无机时代（1932 年…","② 有机时代 （1932…","③ 超高效时代（1980…","④ 抗性治理时代（长期使用…"],"why":"","orig":"化学除草的发展阶段：① 无机时代（1932 年前，用硫酸铜等无机物，化学除草思想形成期）；② 有机时代\n（1932 年二硝酚和地乐酚发现使除草剂开始进入时代，1942 年 2,4-D 的发现和应用开创化学除草新纪元）；③\n超高效时代（1980 年代磺酰脲类和咪唑啉酮类开发成功）；④ 抗性治理时代（长期使用导致抗性杂草肆虐）。","origLen":163},{"id":"weed-s14","k":"简答","q":"什么是杂草？","core":"1. 种植目的作物以外、在田间滋生的非目的植物统称杂草，包括作物自生苗；2. Bakel；（1965）：在任何特定 的地理区，假如某一种群完全或主要生长在被人明显干扰了的环…；3. 强胜；（2001）：能在人类试图维持 某种植被状态的生境中不断自然延续其种族、并影响这种…","kw":["1. 种植目的作物以外、在…","2. Bakel","（1965）","3. 强胜","（2001）","4. 李扬汉"],"why":"","orig":"1. 种植目的作物以外、在田间滋生的非目的植物统称杂草，包括作物自生苗。 2. Bakel（1965）：在任何特定\n的地理区，假如某一种群完全或主要生长在被人明显干扰了的环境下的植物。 3. 强胜（2001）：能在人类试图维持\n某种植被状态的生境中不断自然延续其种族、并影响这种人工植被状态维持的一类植物。 4. 李扬汉（1998）：除田\n园种植的\"目的作物\"之外，受人为栽培条件影响、但本身又不是栽培对象而在田间滋生、带野生特征的植物。 5. \"杂\n草的历史，就是人类的历史\"（Anderson）——杂草是与人类活动紧密联系在一起的。","origLen":268},{"id":"weed-s15","k":"简答","q":"简述杂草的危害。","core":"1. 严重危害作物、造成减产；2. 与作物竞争光、水、肥和空间；3. 产生抑制物质（化感物质），阻碍作物生 长；4. 降低农畜产品质量；5. 妨碍农事操作","kw":["1. 严重危害作物、造成减产","2. 与作物竞争光、水、肥…","3. 产生抑制物质（化感物…","4. 降低农畜产品质量","5. 妨碍农事操作","6. 传播病虫害（如作为病…"],"why":"","orig":"1. 严重危害作物、造成减产。 2. 与作物竞争光、水、肥和空间。 3. 产生抑制物质（化感物质），阻碍作物生\n长。 4. 降低农畜产品质量。 5. 妨碍农事操作。 6. 传播病虫害（如作为病菌、害虫、线虫的中间寄主）。","origLen":110},{"id":"weed-s16","k":"简答","q":"简述杂草的经济价值。","core":"1. 改善环境：富集污水中的重金属元素、清洁污水；防风固沙、保护水土；固定二氧化碳…；2. 作为中草药：茅根、菟丝子、列当、芦根等；3. 种质资源库：C₄ 植物光合能力强，可用于育种；4. 作为 蔬菜和饲料：马唐、萹蓄等饲用；荠菜、苋菜等食用；马齿苋、狗尾草、凤眼莲等","kw":["1. 改善环境","2. 作为中草药","3. 种质资源库","4. 作为 蔬菜和饲料"],"why":"","orig":"1. 改善环境：富集污水中的重金属元素、清洁污水；防风固沙、保护水土；固定二氧化碳、释放氧气、生产有\n机物。 2. 作为中草药：茅根、菟丝子、列当、芦根等。 3. 种质资源库：C₄ 植物光合能力强，可用于育种。 4. 作为\n蔬菜和饲料：马唐、萹蓄等饲用；荠菜、苋菜等食用；马齿苋、狗尾草、凤眼莲等。","origLen":149},{"id":"weed-s17","k":"简答","q":"简述化学除草剂的发展史及其发展趋势。","core":"1. 无机时代（1932 年前）：利用硫酸铜等无机物防治杂草，化学除草思想形成期；2. 有机时代：1932 年二硝 酚、地乐酚发现使除草剂开始进入时代；1942 年…；3. 超高效时代：1980 年代磺酰脲类、咪唑啉酮类除草剂开发成功；4. 抗性治理时代：化学除草剂长期使用导致抗性杂草肆虐，需合理有 效的抗性治理方案","kw":["1. 无机时代（1932…","2. 有机时代","3. 超高效时代","4. 抗性治理时代"],"why":"","orig":"1. 无机时代（1932 年前）：利用硫酸铜等无机物防治杂草，化学除草思想形成期。 2. 有机时代：1932 年二硝\n酚、地乐酚发现使除草剂开始进入时代；1942 年 2,4-D 的发现和应用开创化学除草新纪元。 3. 超高效时代：1980\n年代磺酰脲类、咪唑啉酮类除草剂开发成功。 4. 抗性治理时代：化学除草剂长期使用导致抗性杂草肆虐，需合理有\n效的抗性治理方案。","origLen":184},{"id":"weed-s18","k":"简答","q":"如何看待\"杂草并不是天然存在的，而是随着人类的产生而出现的\"这一观点？","core":"1. 现在被视为杂草的植物在人类出现以前就有了，只不过当时还没有受到人类的干扰而已；2. 人类出现并有意 识地改变环境后杂草才\"出现\"：洪水、山崩、冰川、地震等自然力…；3. 垦荒、定居生活的发展为植物 提供了大量新场所，人类从中驯化了农作物，杂草也随…；4. 现代农业文明的发展导致杂草进一步进 化，产生抗性杂草，农作物野化也产生新的杂…；5. 因此：杂草是\"伴随人类活动而产生和演化的类群\"，不是 人类出现之前就以\"杂草…","kw":["1. 现在被视为杂草的植物…","2. 人类出现并有意 识地…","3. 垦荒、定居生活的发展…","4. 现代农业文明的发展导…","5. 因此"],"why":"","orig":"1. 现在被视为杂草的植物在人类出现以前就有了，只不过当时还没有受到人类的干扰而已。 2. 人类出现并有意\n识地改变环境后杂草才\"出现\"：洪水、山崩、冰川、地震等自然力为酸模、车前、繁缕、萹蓄等提供了生存环境；原\n始人的垃圾堆成为某些植物定居的理想场所，人类无意识地\"选择\"了第一批植物。 3. 垦荒、定居生活的发展为植物\n提供了大量新场所，人类从中驯化了农作物，杂草也随之登上农田舞台。 4. 现代农业文明的发展导致杂草进一步进\n化，产生抗性杂草，农作物野化也产生新的杂草种类。 5. 因此：杂草是\"伴随人类活动而产生和演化的类群\"，不是\n人类出现之前就以\"杂草\"身份存在。","origLen":288},{"id":"weed-s19","k":"论述","q":"试论述杂草与人类的关系及杂草学学科的形成。","core":"1. 杂草的历史就是人类的历史，杂草学的发展史是人类与杂草危害作斗争的历史（And…；2. 人类出现 前的自然环境中，植物按自然规律演替，无\"杂草\"概念；人类干扰（砍伐…；3. 除草方式随之演进：农具出现前靠手工 → 石器/青铜犁 → 刀耕火种 → 化学…；4. 杂草学正是在这种长期对抗中形成的学科，其研究范畴包括生物学特性、分类与鉴 别…","kw":["1. 杂草的历史就是人类的…","2. 人类出现 前的自然环…","3. 除草方式随之演进","4. 杂草学正是在这种长期…"],"why":"","orig":"1. 杂草的历史就是人类的历史，杂草学的发展史是人类与杂草危害作斗争的历史（Anderson）。 2. 人类出现\n前的自然环境中，植物按自然规律演替，无\"杂草\"概念；人类干扰（砍伐、开垦、垃圾堆积）创造了新的生境，使原\n有植物成为\"非目的植物\"，杂草由此产生。 3. 除草方式随之演进：农具出现前靠手工 → 石器/青铜犁 → 刀耕火种 →\n化学除草 → 现代综合防治。 4. 杂草学正是在这种长期对抗中形成的学科，其研究范畴包括生物学特性、分类与鉴\n别、种群与群落生态、防治方法及原理、杂草的利用。","origLen":249},{"id":"weed-s6","k":"填空","q":"杂草学是植物保护专业的__课，学分_，学时___。","core":"专业限（限修）· 2 · 32","kw":[],"why":"","orig":"专业限（限修）· 2 · 32","origLen":15},{"id":"weed-s7","k":"填空","q":"期末闭卷考试时长__分钟，满分_分；命题方式为___。","core":"100 · 100 · 题库生成命题","kw":[],"why":"","orig":"100 · 100 · 题库生成命题","origLen":18},{"id":"weed-s8","k":"填空","q":"试卷难易度占比为难__%、中_%、易___%。","core":"20 · 50 · 30","kw":[],"why":"","orig":"20 · 50 · 30","origLen":12},{"id":"weed-s9","k":"填空","q":"平时考核成绩占比__%（平时测验 25% 雨课堂＋翻转课堂 15% ppt），期末考核成绩占比____%。","core":"40 · 60","kw":[],"why":"","orig":"40 · 60","origLen":7},{"id":"weed-s10","k":"填空","q":"我国化学除草的__年是_年；年代为大面积推广及创制阶段；___年代至今为新型除草剂引进阶段。","core":"元年 · 1956 · 1970 · 1990","kw":[],"why":"","orig":"元年 · 1956 · 1970 · 1990","origLen":23},{"id":"weed-s11","k":"填空","q":"1932 年__和_的发现使除草剂开始进入时代；___年 2,4-D 的发现和应用开创化学除草新纪元。","core":"二硝酚 · 地乐酚 · 1942","kw":[],"why":"","orig":"二硝酚 · 地乐酚 · 1942","origLen":16},{"id":"weed-s12","k":"填空","q":"杂草的危害可概括为六条：严重危害作物造成减产、与作物竞争光水肥和空间、产生抑制物质阻碍作物 生长、降低农畜产品质量、妨碍农事操作、______。","core":"传播病虫害","kw":[],"why":"","orig":"传播病虫害","origLen":5},{"id":"weed-s13","k":"填空","q":"杂草的经济价值包括改善环境（__）、作为中草药（茅根、菟丝子、列当、芦根等）、____（C₄ 植物可用 于育种）、作为蔬菜和饲料（马唐、萹蓄饲用；荠菜、苋菜食用）。","core":"富集污水中的重金属元素、清洁污水 · 种质资源库","kw":[],"why":"","orig":"富集污水中的重金属元素、清洁污水 · 种质资源库","origLen":24}]},{"id":"w2","no":"02","title":"第二章 杂草的生物学和生态学","sub":"63 题 · 约 38 分钟","intro":"第二章 杂草的生物学和生态学：共 63 题","cards":[{"id":"weed-s20","k":"名词解释","q":"杂草的生物学特性","core":"生物学特性：杂草对人类生产和生活活动所致的环境条件（人工环境）长期适应，形成的具有…；主要包括五项：形态结构多型性、生活史多型性、营养方式多样性、适应环境能力强、繁衍滋…","kw":["生物学特性","主要包括五项"],"why":"","orig":"生物学特性：杂草对人类生产和生活活动所致的环境条件（人工环境）长期适应，形成的具有不断延续能力的表\n现。主要包括五项：形态结构多型性、生活史多型性、营养方式多样性、适应环境能力强、繁衍滋生的复杂性与\n强势性。","origLen":104},{"id":"weed-s21","k":"名词解释","q":"形态结构的多型性","core":"形态结构多型性：；① 杂草个体大小变化大（苘麻可长至 2 m 左右，萹蓄一般；0.5 m 左右）；② 根、茎、叶形态 特征多变化（三裂叶豚草也有非三裂形叶，抱茎苦荬菜上中下部叶形不…；③ 组织结构随生态环境变化（陆生 环境杂草机械组织强、通气组织不发达，水生环境杂草…","kw":["形态结构多型性","① 杂草个体大小变化大（苘…","0.5 m 左右）","② 根、茎、叶形态 特征多…","③ 组织结构随生态环境变化…"],"why":"","orig":"形态结构多型性：① 杂草个体大小变化大（苘麻可长至 2 m 左右，萹蓄一般 0.5 m 左右）；② 根、茎、叶形态\n特征多变化（三裂叶豚草也有非三裂形叶，抱茎苦荬菜上中下部叶形不同）；③ 组织结构随生态环境变化（陆生\n环境杂草机械组织强、通气组织不发达，水生环境杂草通气组织发达、机械组织薄弱，如牛筋草与野慈姑）。","origLen":157},{"id":"weed-s22","k":"名词解释","q":"生活史的多型性","core":"生活史多型性：按杂草开花、结实所经历的年份划分，一年、二（越）年和多年生三类；不同类型的杂草在一定\n条件下可相互转变。","kw":["生活史多型性","不同类型的杂草在一定 条件…"],"why":"","orig":"生活史多型性：按杂草开花、结实所经历的年份划分，一年、二（越）年和多年生三类；不同类型的杂草在一定\n条件下可相互转变。","origLen":59},{"id":"weed-s23","k":"名词解释","q":"一年生杂草","core":"一年生杂草：在一年中完成从种子萌发到产生种子直至死亡的生活史全过程；可分为春季一年生（繁缕、夏枯草 等）和夏季一年生（狗尾草、牛筋草等）；个体小、生长快、周期短、繁殖快、结实率高，群落不稳定、一年一 更新（代表：反枝苋）","kw":["一年生杂草","可分为春季一年生（繁缕、夏…","个体小、生长快、周期短、繁…"],"why":"","orig":"一年生杂草：在一年中完成从种子萌发到产生种子直至死亡的生活史全过程。可分为春季一年生（繁缕、夏枯草\n等）和夏季一年生（狗尾草、牛筋草等）。个体小、生长快、周期短、繁殖快、结实率高，群落不稳定、一年一\n更新（代表：反枝苋）。","origLen":111},{"id":"weed-s24","k":"名词解释","q":"二年生杂草（越年生杂草）","core":"二年生杂草：生活史跨年度完成（又称越年生杂草），第一年秋季萌发生长产生莲座叶丛，耐…；其生活史跨越两个年份；教材将\"跨越两个日历年 度\"的说法判为 ❌，因为生活史应按\"完成生活史所跨年份\"计","kw":["二年生杂草","其生活史跨越两个年份","教材将\"跨越两个日历年 度…"],"why":"","orig":"二年生杂草：生活史跨年度完成（又称越年生杂草），第一年秋季萌发生长产生莲座叶丛，耐寒能力强、对除草\n剂敏感，第二年抽茎、开花、结实、死亡（代表：野胡萝卜）。其生活史跨越两个年份；教材将\"跨越两个日历年\n度\"的说法判为 ❌，因为生活史应按\"完成生活史所跨年份\"计。","origLen":131},{"id":"weed-s25","k":"名词解释","q":"多年生杂草","core":"多年生杂草：可存活两年以上的杂草，不但能结子传代，而且能通过地下变态器官生存繁衍（…；这类杂草个体大、竞争力强、生命周期长、群落饱和且相对稳定（代表：田旋花、芦苇）；一次出苗可在 多个生长季节内生长开花结实","kw":["多年生杂草","这类杂草个体大、竞争力强、…","一次出苗可在 多个生长季节…"],"why":"","orig":"多年生杂草：可存活两年以上的杂草，不但能结子传代，而且能通过地下变态器官生存繁衍（代表：车前、蒲公\n英）。这类杂草个体大、竞争力强、生命周期长、群落饱和且相对稳定（代表：田旋花、芦苇）。一次出苗可在\n多个生长季节内生长开花结实。","origLen":114},{"id":"weed-s26","k":"名词解释","q":"营养方式的多样性","core":"营养方式的多样性：杂草有光合自养、半寄生（向日葵列当）、全寄生（大豆菟丝子）三种营养方式。","kw":["营养方式的多样性"],"why":"","orig":"营养方式的多样性：杂草有光合自养、半寄生（向日葵列当）、全寄生（大豆菟丝子）三种营养方式。","origLen":45},{"id":"weed-s27","k":"名词解释","q":"抗逆性强","core":"抗逆性强：杂草具强的生态适应性和抗逆性，对盐碱、人工干扰、旱涝、极端高低温等有强耐…；如藜、扁 秆藨草、眼子菜耐盐碱；黄花蒿（臭蒿）散发气味、曼陀罗含毒素、刺苋有刺毛，可趋避动物啃食","kw":["抗逆性强","如藜、扁 秆藨草、眼子菜耐…","黄花蒿（臭蒿）散发气味、曼…"],"why":"","orig":"抗逆性强：杂草具强的生态适应性和抗逆性，对盐碱、人工干扰、旱涝、极端高低温等有强耐受能力。如藜、扁\n秆藨草、眼子菜耐盐碱；黄花蒿（臭蒿）散发气味、曼陀罗含毒素、刺苋有刺毛，可趋避动物啃食。","origLen":94},{"id":"weed-s28","k":"名词解释","q":"可塑性","core":"可塑性：植物在不同环境下对其个体大小、数量和生长量的自我调节能力（因长期对自然条件…；作用：保证种子形成、延续后代；提高结实数量、扩大种群；极端例：反枝苋在良好条件下株高 5 cm、结 实 5 粒，恶劣条件下株高 300…","kw":["可塑性","作用","提高结实数量、扩大种群","极端例"],"why":"","orig":"可塑性：植物在不同环境下对其个体大小、数量和生长量的自我调节能力（因长期对自然条件的适应和进化形\n成）。作用：保证种子形成、延续后代；提高结实数量、扩大种群。极端例：反枝苋在良好条件下株高 5 cm、结\n实 5 粒，恶劣条件下株高 300 cm、结实达百万粒。","origLen":130},{"id":"weed-s29","k":"名词解释","q":"生长势强","core":"生长势强：杂草中 C₄ 植物占比高——全世界 18 种恶性杂草中 14 种是 C₄…；而 16 种主要作物中 只有玉米、谷子、高粱是 C₄ 植物，占比低于 20%；C₄ 植物光能利用率高、CO₂ 和光补偿点低、蒸腾系数低、净 光合速率高，竞争能力…","kw":["生长势强","而 16 种主要作物中 只…","C₄ 植物光能利用率高、C…"],"why":"","orig":"生长势强：杂草中 C₄ 植物占比高——全世界 18 种恶性杂草中 14 种是 C₄ 植物，占比 78%；而 16 种主要作物中\n只有玉米、谷子、高粱是 C₄ 植物，占比低于 20%。C₄ 植物光能利用率高、CO₂ 和光补偿点低、蒸腾系数低、净\n光合速率高，竞争能力强，故 C₃ 作物田中 C₄ 杂草容易疯长（代表：稗草、马唐、狗尾草）。","origLen":168},{"id":"weed-s30","k":"名词解释","q":"杂合性","core":"杂合性：由于杂草群落混杂性、种内异花受粉、基因重组、基因突变和染色体数目变异性，一般杂草基因型都具\n有杂合性。带来变异性、抗逆性，并使杂草易产生抗药性。","kw":["杂合性","带来变异性、抗逆性，并使杂…"],"why":"","orig":"杂合性：由于杂草群落混杂性、种内异花受粉、基因重组、基因突变和染色体数目变异性，一般杂草基因型都具\n有杂合性。带来变异性、抗逆性，并使杂草易产生抗药性。","origLen":76},{"id":"weed-s31","k":"名词解释","q":"拟态性","core":"拟态性：杂草在形态、生长发育规律以及对生态因子的需求等方面与作物高度相似的特性，很…；后果：作物养分被竞争、品质变差、人类除草难度增加、粮食精选困难；典型：稗草与水 稻伴生、野燕麦/旱雀麦与青稞伴生、狗尾草与谷子伴生","kw":["拟态性","后果","典型"],"why":"","orig":"拟态性：杂草在形态、生长发育规律以及对生态因子的需求等方面与作物高度相似的特性，很难将杂草与其伴生\n作物分开或从中清除。后果：作物养分被竞争、品质变差、人类除草难度增加、粮食精选困难。典型：稗草与水\n稻伴生、野燕麦/旱雀麦与青稞伴生、狗尾草与谷子伴生。","origLen":126},{"id":"weed-s32","k":"名词解释","q":"多实性","core":"多实性（惊人的多实性）：杂草单株结实量极大。水稻约 120 粒、稗草约 1200 粒、玉米约 900 粒、荠菜约\n20000 粒、野燕麦约 1000 粒、小麦约 130 粒。","kw":["多实性（惊人的多实性）","水稻约 120 粒、稗草约…"],"why":"","orig":"多实性（惊人的多实性）：杂草单株结实量极大。水稻约 120 粒、稗草约 1200 粒、玉米约 900 粒、荠菜约\n20000 粒、野燕麦约 1000 粒、小麦约 130 粒。","origLen":87},{"id":"weed-s33","k":"名词解释","q":"杂草种子的寿命","core":"杂草种子的寿命长：车前 10 年、狗尾草 9 年、野燕麦 7 年，而作物仅 3–6 年（土壤耕作层中）。","kw":["杂草种子的寿命长"],"why":"","orig":"杂草种子的寿命长：车前 10 年、狗尾草 9 年、野燕麦 7 年，而作物仅 3–6 年（土壤耕作层中）。","origLen":52},{"id":"weed-s34","k":"名词解释","q":"成熟度与萌发时期参差不齐","core":"成熟度与萌发时期参差不齐：杂草种子成熟呈梯递性、序列性且具脱落性，能躲避不良环境、…；作物则成熟时期一致、同时开花成熟、不具脱落性，且品种越好一致性越好、成熟时期越相近；杂草群落组成的\"不稳定性\"主要源于此","kw":["成熟度与萌发时期参差不齐","作物则成熟时期一致、同时开…","杂草群落组成的\"不稳定性\"…"],"why":"","orig":"成熟度与萌发时期参差不齐：杂草种子成熟呈梯递性、序列性且具脱落性，能躲避不良环境、有利于种群繁衍、\n增加防除难度；作物则成熟时期一致、同时开花成熟、不具脱落性，且品种越好一致性越好、成熟时期越相近。\n杂草群落组成的\"不稳定性\"主要源于此。","origLen":119},{"id":"weed-s35","k":"名词解释","q":"繁殖方式多样","core":"繁殖方式多样：包括营养繁殖（以根、茎、叶等营养器官传播繁衍，代表：马唐、刺儿菜、打…；杂草一般有性与无性共存；无 性繁殖易产生抗性，有性生殖可使抗性垂直遗传，两者兼具使杂草难以防治","kw":["繁殖方式多样","杂草一般有性与无性共存","无 性繁殖易产生抗性，有性…"],"why":"","orig":"繁殖方式多样：包括营养繁殖（以根、茎、叶等营养器官传播繁衍，代表：马唐、刺儿菜、打碗花、苣荬菜）与\n有性生殖（经一定时期营养生长后花芽分化进入生殖生长产生种子，代表同上）。杂草一般有性与无性共存；无\n性繁殖易产生抗性，有性生殖可使抗性垂直遗传，两者兼具使杂草难以防治。","origLen":134},{"id":"weed-s36","k":"名词解释","q":"杂草种子的传播","core":"杂草籽实的传播结构与途径：；① 借风力（蒲公英等菊科种子上有冠毛）；② 借他物（苍耳、鬼针草果实表面有刺 毛）；③ 随水流（独行菜等果实有翅或囊状结构）；④ 随粪便（稗草、反枝苋、繁缕被飞禽走兽取食后随粪便排 出，或混在农家肥中运输）","kw":["杂草籽实的传播结构与途径","① 借风力（蒲公英等菊科种…","② 借他物（苍耳、鬼针草果…","③ 随水流（独行菜等果实有…","④ 随粪便（稗草、反枝苋、…","⑤ 借工具"],"why":"","orig":"杂草籽实的传播结构与途径：① 借风力（蒲公英等菊科种子上有冠毛）；② 借他物（苍耳、鬼针草果实表面有刺\n毛）；③ 随水流（独行菜等果实有翅或囊状结构）；④ 随粪便（稗草、反枝苋、繁缕被飞禽走兽取食后随粪便排\n出，或混在农家肥中运输）；⑤ 借工具；⑥ 人为传播——杂草种子混在作物中随种子调运或混在牧草饲料中随饲\n料运输，是影响最大、危害最广的一种传播方式。","origLen":178},{"id":"weed-s37","k":"名词解释","q":"杂草种子休眠","core":"休眠：有活力的种子及地下营养繁殖器官暂时处于停止萌动和生长状态；可保证种子在一年中固有的时期萌发；遇不利生态因素可使萌发推迟，确保种族繁衍；分原生休眠（内因）与诱导休眠（外因，即强迫休眠）","kw":["休眠","可保证种子在一年中固有的时…","遇不利生态因素可使萌发推迟…","分原生休眠（内因）与诱导休…"],"why":"","orig":"休眠：有活力的种子及地下营养繁殖器官暂时处于停止萌动和生长状态。可保证种子在一年中固有的时期萌发；\n遇不利生态因素可使萌发推迟，确保种族繁衍。分原生休眠（内因）与诱导休眠（外因，即强迫休眠）。","origLen":96},{"id":"weed-s38","k":"名词解释","q":"原生休眠（内在因素）","core":"原生休眠（内在因素）：；① 种子或腋芽或不定芽中含有生长抑制剂（如野燕麦）；② 果皮或种皮不透水和不透 气，或机械强度很高（如菟丝子、荠菜）；③ 胚未发育成熟（如蓼、菵草属和石竹科中的许多杂草）。\"外界环 境不适于萌发\"\"光…","kw":["原生休眠（内在因素）","① 种子或腋芽或不定芽中含…","② 果皮或种皮不透水和不透…","③ 胚未发育成熟（如蓼、菵…"],"why":"","orig":"原生休眠（内在因素）：① 种子或腋芽或不定芽中含有生长抑制剂（如野燕麦）；② 果皮或种皮不透水和不透\n气，或机械强度很高（如菟丝子、荠菜）；③ 胚未发育成熟（如蓼、菵草属和石竹科中的许多杂草）。\"外界环\n境不适于萌发\"\"光照不足\"属外因，不选。","origLen":122},{"id":"weed-s39","k":"名词解释","q":"诱导休眠（强迫休眠）","core":"诱导休眠（强迫休眠）：适宜条件下能发芽的杂草种子遇不良环境（如缺水、低温）后进入休…；主要由高低温、干旱、涝渍、除草剂、黑暗和高 CO₂ 比例等外在因素导致","kw":["诱导休眠（强迫休眠）","主要由高低温、干旱、涝渍、…"],"why":"","orig":"诱导休眠（强迫休眠）：适宜条件下能发芽的杂草种子遇不良环境（如缺水、低温）后进入休眠，限制因素取消\n后可继续发芽生长。主要由高低温、干旱、涝渍、除草剂、黑暗和高 CO₂ 比例等外在因素导致。","origLen":95},{"id":"weed-s40","k":"名词解释","q":"杂草种子的萌发","core":"萌发：杂草种子胚由休眠转变为生理生化代谢活跃、胚胎体积增大并突出子实皮、长成幼苗的…；需要适宜环 境条件，尤其是水分和氧气：水分（吸水膨胀→溶胶状态→代谢活动）、温度（…","kw":["萌发","需要适宜环 境条件，尤其是…"],"why":"","orig":"萌发：杂草种子胚由休眠转变为生理生化代谢活跃、胚胎体积增大并突出子实皮、长成幼苗的过程。需要适宜环\n境条件，尤其是水分和氧气：水分（吸水膨胀→溶胶状态→代谢活动）、温度（低于下限或高于上限都不萌\n发）、光（光照下马齿苋、黑暗下曼佗罗）、氧气（看麦娘在氧含量 20% 时发芽率最高）、季节（龙葵仅夏季萌\n发）、生长调节物质（赤霉素类促进、脱落酸抑制、细胞分裂素类）。","origLen":182},{"id":"weed-s41","k":"名词解释","q":"杂草种子库","core":"杂草种子库（weed seed bank）：存留于土壤中的杂草种子或营养繁殖体的总体；土壤可提供储存场所、防止动 物觅食、提供休眠或萌发条件；种子库是一个动态系统，时刻都在输入和输出（输入＝结实、输出＝萌发成苗、 被动物取食…","kw":["杂草种子库（weed se…","土壤可提供储存场所、防止动…","种子库是一个动态系统，时刻…"],"why":"","orig":"杂草种子库（weed seed bank）：存留于土壤中的杂草种子或营养繁殖体的总体。土壤可提供储存场所、防止动\n物觅食、提供休眠或萌发条件。种子库是一个动态系统，时刻都在输入和输出（输入＝结实、输出＝萌发成苗、\n被动物取食、被传播、死亡）。","origLen":121},{"id":"weed-s42","k":"名词解释","q":"杂草种群动态","core":"杂草种群动态：在有限资源环境下，杂草种群的增长符合 Logistic 曲线：dN/dt = rN(1 − N/k)。N 为种群个体\n数，k 为环境载有量，r 为增长率。","kw":["杂草种群动态","N 为种群个体 数，k 为…"],"why":"","orig":"杂草种群动态：在有限资源环境下，杂草种群的增长符合 Logistic 曲线：dN/dt = rN(1 − N/k)。N 为种群个体\n数，k 为环境载有量，r 为增长率。","origLen":84},{"id":"weed-s43","k":"名词解释","q":"竞争（competition）","core":"竞争：植物在生存资源（光、水、二氧化碳、养分）有限的情形下，为争夺较多生存资源产生的斗争；竞争的结\n果对竞争者均不利。","kw":["竞争","竞争的结 果对竞争者均不利"],"why":"","orig":"竞争：植物在生存资源（光、水、二氧化碳、养分）有限的情形下，为争夺较多生存资源产生的斗争；竞争的结\n果对竞争者均不利。","origLen":59},{"id":"weed-s44","k":"名词解释","q":"地上竞争","core":"地上竞争：杂草与作物间的地上竞争主要指对光的竞争，受地上空间优先占有能力、株高、叶面积及着生方式影\n响；一定条件下也对二氧化碳竞争，C₄ 植物强于 C₃ 植物。","kw":["地上竞争","一定条件下也对二氧化碳竞争…"],"why":"","orig":"地上竞争：杂草与作物间的地上竞争主要指对光的竞争，受地上空间优先占有能力、株高、叶面积及着生方式影\n响；一定条件下也对二氧化碳竞争，C₄ 植物强于 C₃ 植物。","origLen":80},{"id":"weed-s45","k":"名词解释","q":"地下竞争","core":"地下竞争：主要指对营养和水分的竞争，受植物根的长度、密度、分布、吸收水肥能力的影响。地下竞争的激烈\n程度强于地上，尤其在对氮、磷、钾的争夺上。","kw":["地下竞争","地下竞争的激烈 程度强于地…"],"why":"","orig":"地下竞争：主要指对营养和水分的竞争，受植物根的长度、密度、分布、吸收水肥能力的影响。地下竞争的激烈\n程度强于地上，尤其在对氮、磷、钾的争夺上。","origLen":71},{"id":"weed-s46","k":"名词解释","q":"化感作用（allelopathy）","core":"化感作用：一种植株向环境释放某些化学物质，影响周围其他植株生理生化代谢及生长过程的现象。细分：毒害\n同种为自毒作用；毒害它种且含促生为他感作用；毒害它种不含促生为异株克生。","kw":["化感作用","细分","毒害它种且含促生为他感作用","毒害它种不含促生为异株克生"],"why":"","orig":"化感作用：一种植株向环境释放某些化学物质，影响周围其他植株生理生化代谢及生长过程的现象。细分：毒害\n同种为自毒作用；毒害它种且含促生为他感作用；毒害它种不含促生为异株克生。","origLen":86},{"id":"weed-s47","k":"名词解释","q":"异株克生","core":"异株克生：一种植株向环境中释放某些化学物质，对周围其他植株生理生化及生理过程产生有害影响（不含促\n进）。","kw":["异株克生"],"why":"","orig":"异株克生：一种植株向环境中释放某些化学物质，对周围其他植株生理生化及生理过程产生有害影响（不含促\n进）。","origLen":52},{"id":"weed-s48","k":"名词解释","q":"自毒作用","core":"自毒作用：植株释放的化感物质毒害同种植物自身或其后代的现象。","kw":["自毒作用"],"why":"","orig":"自毒作用：植株释放的化感物质毒害同种植物自身或其后代的现象。","origLen":30},{"id":"weed-s49","k":"名词解释","q":"他感作用","core":"他感作用：一种植物释放的化学物质对另一种（他种）植物产生毒害并同时包含促进作用的现象。","kw":["他感作用"],"why":"","orig":"他感作用：一种植物释放的化学物质对另一种（他种）植物产生毒害并同时包含促进作用的现象。","origLen":43},{"id":"weed-s50","k":"名词解释","q":"化感作用机理","core":"化感作用机理：① 抑制种子萌发和幼苗生长；② 抑制蛋白质合成及细胞分裂；③ 抑制光合和呼吸作用；④ 抑制\n酶活性；⑤ 影响水分代谢和营养吸收。","kw":["化感作用机理","① 抑制种子萌发和幼苗生长","② 抑制蛋白质合成及细胞分裂","③ 抑制光合和呼吸作用","④ 抑制 酶活性","⑤ 影响水分代谢和营养吸收"],"why":"","orig":"化感作用机理：① 抑制种子萌发和幼苗生长；② 抑制蛋白质合成及细胞分裂；③ 抑制光合和呼吸作用；④ 抑制\n酶活性；⑤ 影响水分代谢和营养吸收。","origLen":71},{"id":"weed-s51","k":"名词解释","q":"化感化合物进入环境的途径","core":"化感化合物进入环境的途径：挥发、淋溶、根系分泌、残体分解。（\"进入土壤\"的说法中，\"挥发\"不属土壤中行\n为，原题库单选题即以\"挥发\"为答案。）","kw":["化感化合物进入环境的途径","（\"进入土壤\"的说法中，\"…"],"why":"","orig":"化感化合物进入环境的途径：挥发、淋溶、根系分泌、残体分解。（\"进入土壤\"的说法中，\"挥发\"不属土壤中行\n为，原题库单选题即以\"挥发\"为答案。）","origLen":71},{"id":"weed-s52","k":"名词解释","q":"杂草生态学","core":"杂草生态学：研究杂草与其环境之间关系的一门科学，主要揭示杂草群体消长、杂草与杂草、杂草与作物及其他\n环境因子等的内在规律。分个体生态、种群生态和群落生态学。","kw":["杂草生态学","分个体生态、种群生态和群落…"],"why":"","orig":"杂草生态学：研究杂草与其环境之间关系的一门科学，主要揭示杂草群体消长、杂草与杂草、杂草与作物及其他\n环境因子等的内在规律。分个体生态、种群生态和群落生态学。","origLen":78},{"id":"weed-s53","k":"名词解释","q":"杂草群落","core":"杂草群落：在特定环境条件下重复出现的杂草种群组合；顶级杂草群落的\"稳定\"是靠外部干扰维持的，一旦人为 干扰停止，演替会继续向前发展；即使在相对稳定阶段也始终处于变化之中，变化由气候波动、种间竞争、物种 进化、新物种…","kw":["杂草群落","顶级杂草群落的\"稳定\"是靠…","即使在相对稳定阶段也始终处…"],"why":"","orig":"杂草群落：在特定环境条件下重复出现的杂草种群组合。顶级杂草群落的\"稳定\"是靠外部干扰维持的，一旦人为\n干扰停止，演替会继续向前发展；即使在相对稳定阶段也始终处于变化之中，变化由气候波动、种间竞争、物种\n进化、新物种入侵以及人为干扰方式的改变等多种因素驱动。","origLen":128},{"id":"weed-s54","k":"名词解释","q":"顶级杂草群落","core":"顶级杂草群落（climax of community）：杂草群落演替的结果，总是达…；同一农田耕作不同，顶极杂草群落也不同（稻田以稗草为优势种、秋熟旱田以马唐为优势种、…","kw":["顶级杂草群落（climax…","同一农田耕作不同，顶极杂草…"],"why":"","orig":"顶级杂草群落（climax of community）：杂草群落演替的结果，总是达到一种可以适应某种农业措施作用总和的\n动态稳定状态。同一农田耕作不同，顶极杂草群落也不同（稻田以稗草为优势种、秋熟旱田以马唐为优势种、稻\n茬麦田以看麦娘为优势种）。","origLen":123},{"id":"weed-s69","k":"简答","q":"杂草种子库对杂草防治有何意义？","core":"1. 土壤为杂草种子提供储存场所、防止动物觅食、提供休眠或萌发条件，因此土壤是种子…；2. 研究种子库的目的：；① 了解其构成（存有哪些杂草种子）；② 了解种子库密度（各种杂草种子的数量）；③ 了解在土壤中的分布（水平与垂直分布）","kw":["1. 土壤为杂草种子提供储…","2. 研究种子库的目的","① 了解其构成（存有哪些杂…","② 了解种子库密度（各种杂…","③ 了解在土壤中的分布（水…","④ 研究消长动态（每年输入…"],"why":"","orig":"1. 土壤为杂草种子提供储存场所、防止动物觅食、提供休眠或萌发条件，因此土壤是种子库最理想的保存场\n所。 2. 研究种子库的目的：① 了解其构成（存有哪些杂草种子）；② 了解种子库密度（各种杂草种子的数量）；③\n了解在土壤中的分布（水平与垂直分布）；④ 研究消长动态（每年输入量与输出量）。 3. 在作物生长季节采取有效\n防除措施能大幅减少杂草种子繁殖量，从而减少种子库输入量。用数学模拟推算：若每年有 75% 的种子萌发出苗、\n防除水平在 99.5% 以上，需 30 年耗尽种子库；若防除水平 100%，仅需 14 年；若每年 95% 萌发且不产生新种子，\n仅需 6 年。","origLen":287},{"id":"weed-s70","k":"简答","q":"杂草的休眠类型有哪些？如何打破不同类型的休眠？","core":"1. 类型：；① 原生休眠（内在因素）——种胚未发育成熟；种皮/果皮不透水不透气或机械强度高；种…；② 诱导休眠（强迫休眠，外在因素）——由高低温、干旱、涝渍、除草剂、黑暗和高 CO…；2. 打破休眠（物理/化学方法）：；① 摘去野燕麦含萌发抑制剂的 稃片","kw":["1. 类型","① 原生休眠（内在因素）—…","② 诱导休眠（强迫休眠，外…","2. 打破休眠（物理/化学…","① 摘去野燕麦含萌发抑制剂…","② 用针、刀或砂纸划破种皮…"],"why":"","orig":"1. 类型：① 原生休眠（内在因素）——种胚未发育成熟；种皮/果皮不透水不透气或机械强度高；种子或腋\n芽、不定芽含生长抑制剂。② 诱导休眠（强迫休眠，外在因素）——由高低温、干旱、涝渍、除草剂、黑暗和高\nCO₂ 比例等环境条件引起，条件改善后可恢复萌发。 2. 打破休眠（物理/化学方法）：① 摘去野燕麦含萌发抑制剂的\n稃片；② 用针、刀或砂纸划破种皮，如苍耳果实切去顶端后很快发芽；③ 硫酸消除菟丝子等种子的种皮机械障碍；\n④ 硝酸钾刺激藜、大狗尾草、苘麻、苋属杂草种子萌发；⑤ 赤霉酸、脱落酸刺激金狗尾种子萌发。 3. 应用：延长休\n眠可使作物出苗期与杂草萌发期错开，减少竞争；打破休眠可使杂草集中萌发一次灭除，或使杂草先于作物出苗、扩\n大时差选择性。","origLen":328},{"id":"weed-s71","k":"简答","q":"杂草与作物的竞争主要表现在哪些方面？","core":"1. 地上竞争：主要指对光的竞争，受地上空间优先占有能力、株高、叶面积及着生方式影…；2. 地下竞争：主要指对养分（尤其 N、P、K）和水分的竞争，受根的长度、密 度、…；3. 竞争的结果对双方均不利；4. 影响因素：环境条件、水 肥管理、作物品种和密度、杂草种类和密度、杂草与作物的…；5. 生产上可通过选品种、合理密植、水 肥调控、早发促生（延长杂草敏感期）等手段\"…","kw":["1. 地上竞争","2. 地下竞争","3. 竞争的结果对双方均不利","4. 影响因素","5. 生产上可通过选品种、…"],"why":"","orig":"1. 地上竞争：主要指对光的竞争，受地上空间优先占有能力、株高、叶面积及着生方式影响；一定条件下也对\nCO₂ 竞争，C₄ 植物强于 C₃ 植物。 2. 地下竞争：主要指对养分（尤其 N、P、K）和水分的竞争，受根的长度、密\n度、分布和吸收水肥能力影响；激烈程度强于地上竞争。 3. 竞争的结果对双方均不利。 4. 影响因素：环境条件、水\n肥管理、作物品种和密度、杂草种类和密度、杂草与作物的相对出苗时间。 5. 生产上可通过选品种、合理密植、水\n肥调控、早发促生（延长杂草敏感期）等手段\"扶正压邪\"，减弱竞争。","origLen":255},{"id":"weed-s72","k":"简答","q":"化感作用可细分为哪几种？如何利用其防治杂草？","core":"1. 细分：毒害同种为自毒作用；毒害他种且含促生为他感作用；毒害他种不含促生为异株…；2. 化感作用 机理：抑制种子萌发和幼苗生长；抑制蛋白质合成及细胞分裂；抑制光合和…；3. 化感化合物进入环境的途径：挥发、淋溶、根系分泌、残体分解（\"进入土壤\"的行为…；4. 防治应用（按实用价值排序）：；① 以化感化合物为模板研发新除草剂（最具实用价值）","kw":["1. 细分","2. 化感作用 机理","3. 化感化合物进入环境的…","4. 防治应用（按实用价值…","① 以化感化合物为模板研发…","② 利用具有化感作用的植…"],"why":"","orig":"1. 细分：毒害同种为自毒作用；毒害他种且含促生为他感作用；毒害他种不含促生为异株克生。 2. 化感作用\n机理：抑制种子萌发和幼苗生长；抑制蛋白质合成及细胞分裂；抑制光合和呼吸作用；抑制酶活性；影响水分代谢和\n营养吸收。 3. 化感化合物进入环境的途径：挥发、淋溶、根系分泌、残体分解（\"进入土壤\"的行为不含挥发）。 4.\n防治应用（按实用价值排序）：① 以化感化合物为模板研发新除草剂（最具实用价值）；② 利用具有化感作用的植\n物作为覆盖物；③ 在作物行间种植其它化感植物；④ 直接种植对杂草有化感作用的作物（如小麦—白茅、藜抑制玉\n米）。","origLen":271},{"id":"weed-s73","k":"简答","q":"名词辨析：化感作用与异株克生","core":"- 化感作用：一种植株向环境中释放某些化学物质，影响周围其他植株生理生化及生长过程…；- 异株克 生：一种植株向环境中释放某些化学物质，对周围其他植株生理生化及生理过程…；- 关系：异株克生 是化感作用中\"有害\"的一支（不含促进）；化感作用中含促进且毒害他种的称\"他感作用\"","kw":["- 化感作用","- 异株克 生","- 关系","化感作用中含促进且毒害他种…"],"why":"","orig":"- 化感作用：一种植株向环境中释放某些化学物质，影响周围其他植株生理生化及生长过程的现象。 - 异株克\n生：一种植株向环境中释放某些化学物质，对周围其他植株生理生化及生理过程产生有害影响。 - 关系：异株克生\n是化感作用中\"有害\"的一支（不含促进）；化感作用中含促进且毒害他种的称\"他感作用\"。","origLen":147},{"id":"weed-s74","k":"简答","q":"名词辨析：地上竞争与地下竞争","core":"- 地上竞争：杂草与作物间的地上竞争主要指对光的竞争。 - 地下竞争：包括营养竞争和水分竞争。","kw":["- 地上竞争","- 地下竞争"],"why":"","orig":"- 地上竞争：杂草与作物间的地上竞争主要指对光的竞争。 - 地下竞争：包括营养竞争和水分竞争。","origLen":47},{"id":"weed-s75","k":"简答","q":"名词辨析：休眠与诱导休眠","core":"- 休眠：有活力的种子及地下营养繁殖器官暂时处于停止萌动和生长状态。 - 诱导休眠（强迫休眠）：外界环\n境因素（不良条件）诱导产生的休眠。","kw":["- 休眠","- 诱导休眠（强迫休眠）"],"why":"","orig":"- 休眠：有活力的种子及地下营养繁殖器官暂时处于停止萌动和生长状态。 - 诱导休眠（强迫休眠）：外界环\n境因素（不良条件）诱导产生的休眠。","origLen":69},{"id":"weed-s76","k":"简答","q":"名词辨析：多年生杂草与越年生杂草","core":"- 多年生杂草：可存活两年以上，一次出苗可在多个生长季节内生长开花结实的杂草；- 越年生杂草：在两个 生长季节内或跨两个日历年度完成从出苗、生长到开花结实生命周…","kw":["- 多年生杂草","- 越年生杂草"],"why":"","orig":"- 多年生杂草：可存活两年以上，一次出苗可在多个生长季节内生长开花结实的杂草。 - 越年生杂草：在两个\n生长季节内或跨两个日历年度完成从出苗、生长到开花结实生命周期的杂草，生活史在两年中完成。","origLen":96},{"id":"weed-s77","k":"简答","q":"名词辨析：杂草群落与顶级杂草群落","core":"- 杂草群落：在特定环境条件下重复出现的杂草种群组合；- 顶级杂草群落：杂草群落演替的结果，总是达到 一种可以适应某种农业措施作用总和的…；- 关系：顶级杂草群落只是达到了一个相对稳定的状态，所 谓\"稳定\"是干扰情况下不稳…；一旦人为干扰停止，演替就会继续向前发展","kw":["- 杂草群落","- 顶级杂草群落","- 关系","一旦人为干扰停止，演替就会…"],"why":"","orig":"- 杂草群落：在特定环境条件下重复出现的杂草种群组合。 - 顶级杂草群落：杂草群落演替的结果，总是达到\n一种可以适应某种农业措施作用总和的动态稳定状态。 - 关系：顶级杂草群落只是达到了一个相对稳定的状态，所\n谓\"稳定\"是干扰情况下不稳定中的相对稳定阶段；一旦人为干扰停止，演替就会继续向前发展。","origLen":148},{"id":"weed-s78","k":"简答","q":"名词辨析：可塑性与拟态性","core":"- 可塑性：由于长期对自然条件的适应和进化，植物在不同生境下对其个体大小、数量和生…；- 拟态性：杂草在形态、生长发育规律以及对生态因子的需求等方面与作物高度相似的特性…","kw":["- 可塑性","- 拟态性"],"why":"","orig":"- 可塑性：由于长期对自然条件的适应和进化，植物在不同生境下对其个体大小、数量和生长量的自我调节能\n力。 - 拟态性：杂草在形态、生长发育规律以及对生态因子的需求等方面与作物高度相似的特性，很难将这些杂草\n与其伴生的作物分开或从中清除的特性。","origLen":121},{"id":"weed-s79","k":"简答","q":"什么是杂草群落？其演变为顶级杂草群落后是否还会变化？","core":"1. 在特定环境条件下重复出现的杂草种群组合，就是杂草群落；2. 演变为顶级杂草群落后仍然还会变化。杂草 群落的\"稳定\"是靠外部干扰来维持的，…；3. 顶级杂草群落只是达到了一 个相对稳定的状态，所谓的\"稳定\"是干扰情况下不稳定…；4. 变化由气候波动、种间竞争、物种进化、新物种入侵以及人为干扰方式的改变等多种因…","kw":["1. 在特定环境条件下重复…","2. 演变为顶级杂草群落后…","3. 顶级杂草群落只是达到…","4. 变化由气候波动、种间…"],"why":"","orig":"1. 在特定环境条件下重复出现的杂草种群组合，就是杂草群落。 2. 演变为顶级杂草群落后仍然还会变化。杂草\n群落的\"稳定\"是靠外部干扰来维持的，一旦人为干扰停止，演替就会继续向前发展。 3. 顶级杂草群落只是达到了一\n个相对稳定的状态，所谓的\"稳定\"是干扰情况下不稳定中的相对稳定阶段；即使在这个相对稳定阶段，杂草群落也始\n终处于变化之中。 4. 变化由气候波动、种间竞争、物种进化、新物种入侵以及人为干扰方式的改变等多种因素驱\n动。","origLen":217},{"id":"weed-s80","k":"简答","q":"如何利用杂草休眠特性指导防治？","core":"1. 延长休眠：利用杂草种子的休眠特性使杂草萌发推迟，使其与作物出苗期错开，从而减…；2. 打破休眠：使杂草集中萌发，一次灭除；或使杂草先于作物出苗，扩大时差选择性，提…；3. 物理化学手段：摘稃片、划破种皮、硫酸处理、施用硝酸钾/赤霉酸/脱落酸等","kw":["1. 延长休眠","2. 打破休眠","3. 物理化学手段"],"why":"","orig":"1. 延长休眠：利用杂草种子的休眠特性使杂草萌发推迟，使其与作物出苗期错开，从而减少杂草与作物的竞争\n（如诱导二次休眠）。 2. 打破休眠：使杂草集中萌发，一次灭除；或使杂草先于作物出苗，扩大时差选择性，提高\n除草剂对作物的安全性。 3. 物理化学手段：摘稃片、划破种皮、硫酸处理、施用硝酸钾/赤霉酸/脱落酸等。","origLen":156},{"id":"weed-s81","k":"论述","q":"请结合杂草的生物学特性论述是否可以彻底消灭杂草？","core":"1. 杂草的生物学特性包括：形态结构的多型性、生活史的多型性、营养方式的多样性、适…；2. 多实性：许多杂草单株就能产生成千上万甚至数十万粒种子（荠菜单株可达 2 万…；3. 种子寿命长：土壤种子库可维持数年甚至几十年（车前 10 年、狗尾草 9 年、…；4. 繁殖方式多样：既有有性生殖又有营养繁殖，地上部分被清除后地下器官仍能迅速萌发…；5. 适应能 力强：能抢占各种生态位，在恶劣环境、极端条件下也能生存","kw":["1. 杂草的生物学特性包括","2. 多实性","3. 种子寿命长","4. 繁殖方式多样","5. 适应能 力强","6. 拟态性与伴生"],"why":"","orig":"1. 杂草的生物学特性包括：形态结构的多型性、生活史的多型性、营养方式的多样性、适应环境能力强、杂草\n繁衍滋生的复杂性与强势性。 2. 多实性：许多杂草单株就能产生成千上万甚至数十万粒种子（荠菜单株可达 2 万\n粒）。 3. 种子寿命长：土壤种子库可维持数年甚至几十年（车前 10 年、狗尾草 9 年、野燕麦 7 年，作物仅 3–6\n年）。 4. 繁殖方式多样：既有有性生殖又有营养繁殖，地上部分被清除后地下器官仍能迅速萌发新植株。 5. 适应能\n力强：能抢占各种生态位，在恶劣环境、极端条件下也能生存。 6. 拟态性与伴生：与作物形态相似而难以识别和剔\n除。 7. 结论：依据杂草的生物学特性，不能彻底消灭杂草，只能压低种群密度、把危害控制在经济阈值以下。","origLen":329},{"id":"weed-s82","k":"论述","q":"请结合杂草适应环境能力强和繁衍滋生的复杂性与强势性的生物学特性，论述其难以防治的原因。","core":"1. 杂草难以从根本上防治，究其根源在于其一系列高度协同的生物学特性共同构筑了强大…；2. 其卓 越的环境适应能力（抗逆性强、可塑性大、生长势强、杂合性高、拟态性强）使…；3. 繁衍滋生的复杂性与强势性则确保了种群的延续与扩张：种子产量巨大、持久且具有休…；4. 部分杂草还具备异株克生作用，抑制周边作物或其他植物的生长；5. 杂草不仅能逃避单次的防治措施，更能 通过强大的恢复力和繁殖力重新繁殖，从而导…","kw":["1. 杂草难以从根本上防治…","2. 其卓 越的环境适应能…","3. 繁衍滋生的复杂性与强…","4. 部分杂草还具备异株克…","5. 杂草不仅能逃避单次的…","6. 生产对策"],"why":"","orig":"1. 杂草难以从根本上防治，究其根源在于其一系列高度协同的生物学特性共同构筑了强大的生存策略。 2. 其卓\n越的环境适应能力（抗逆性强、可塑性大、生长势强、杂合性高、拟态性强）使其能抢占各种生态位，无论在各种恶\n劣环境都能继续生存。 3. 繁衍滋生的复杂性与强势性则确保了种群的延续与扩张：种子产量巨大、持久且具有休眠\n机制的土壤种子库、多样化的传播方式（风力、水流、人和动物、工具、人为调运），以及许多种类兼具的无性繁\n殖。 4. 部分杂草还具备异株克生作用，抑制周边作物或其他植物的生长。 5. 杂草不仅能逃避单次的防治措施，更能\n通过强大的恢复力和繁殖力重新繁殖，从而导致很多防治方法都难以奏效。 6. 生产对策：杂草综合防治是一个杂草\n的管理系统，允许杂草在一定密度和生物量之下生长，通过\"预防为主＋增强作物群体长势＋减少萌发层繁殖器官储\n量＋化学除草＋降低杂草种群密度\"的关键环节，把杂草危害控制在经济允许损失之内。","origLen":413},{"id":"weed-s55","k":"填空","q":"杂草的生物学特性包括：形态结构多型性、生活史多型性、__、_、___。","core":"营养方式多样性 · 适应环境能力强 · 繁衍滋生的复杂性与强势性","kw":[],"why":"","orig":"营养方式多样性 · 适应环境能力强 · 繁衍滋生的复杂性与强势性","origLen":32},{"id":"weed-s56","k":"填空","q":"一年生杂草可分为__一年生（繁缕、夏枯草等）和____一年生（狗尾草、牛筋草等）。","core":"春季 · 夏季","kw":[],"why":"","orig":"春季 · 夏季","origLen":7},{"id":"weed-s57","k":"填空","q":"杂草中 C₄ 植物占比高：全世界 18 种恶性杂草中有__种是 C₄ 植物，占_%；16 种主要作物中只有、、___ 是 C₄ 植物，占比低于 20%。","core":"14 · 78 · 玉米 · 谷子 · 高粱","kw":[],"why":"","orig":"14 · 78 · 玉米 · 谷子 · 高粱","origLen":22},{"id":"weed-s58","k":"填空","q":"单株结实量比较：荠菜约__粒、稗草约_粒、野燕麦约粒、玉米约粒、小麦约粒、水稻约___粒。","core":"20000 · 1200 · 1000 · 900 · 130 · 120","kw":[],"why":"","orig":"20000 · 1200 · 1000 · 900 · 130 · 120","origLen":37},{"id":"weed-s59","k":"填空","q":"土壤耕作层中的寿命：车前__年、狗尾草_年、野燕麦年，而作物仅___年。","core":"10 · 9 · 7 · 3–6","kw":[],"why":"","orig":"10 · 9 · 7 · 3–6","origLen":16},{"id":"weed-s60","k":"填空","q":"杂草种子的传播途径中，影响最大、危害最广的是______传播。","core":"人为（随种子调运、随牧草饲料运输）","kw":[],"why":"","orig":"人为（随种子调运、随牧草饲料运输）","origLen":17},{"id":"weed-s61","k":"填空","q":"化感化合物产生的原因有 5 个：光照质量、机械损伤、捕食者、__、____。","core":"矿质缺乏 · 水分胁迫","kw":[],"why":"","orig":"矿质缺乏 · 水分胁迫","origLen":11},{"id":"weed-s62","k":"填空","q":"中国农田杂草种类约__种，全国性恶性杂草_种，各区域恶性杂草合计___种。","core":"1400 · 37 · 96","kw":[],"why":"","orig":"1400 · 37 · 96","origLen":14},{"id":"weed-s63","k":"填空","q":"杂草种子库耗尽的数学推算：若每年有 75% 的种子萌发出苗而防除水平在 99.5% 以上，需__年耗尽；防 除水平达 100% 则仅需_年；若每年 95% 萌发且不产生新种子，仅需___年。","core":"30 · 14 · 6","kw":[],"why":"","orig":"30 · 14 · 6","origLen":11},{"id":"weed-s64","k":"填空","q":"杂草种群在有限资源下的增长符合__曲线，其数学式为 dN/dt = _（N＝种群个体数，k＝___，r＝增长 率）。","core":"Logistic · rN(1 − N/k) · 环境载有量","kw":[],"why":"","orig":"Logistic · rN(1 − N/k) · 环境载有量","origLen":30},{"id":"weed-s65","k":"填空","q":"杂草与作物的竞争分地上竞争（主要对__）与地下竞争（主要对_和___）。","core":"光 · 养分 · 水分","kw":[],"why":"","orig":"光 · 养分 · 水分","origLen":11},{"id":"weed-s66","k":"填空","q":"顶级杂草群落：稻田以__为优势种，秋熟旱田以_为优势种，稻茬麦田以___为优势种。","core":"稗草 · 马唐 · 看麦娘","kw":[],"why":"","orig":"稗草 · 马唐 · 看麦娘","origLen":13},{"id":"weed-s67","k":"填空","q":"中国农田杂草区系与植被划分为 5 个气候带：Ⅰ __、Ⅱ _、Ⅲ 、Ⅳ 、Ⅴ ___。","core":"东北湿润气候带 · 华北暖温带 · 西北高原盆地干旱半干旱气候带 · 中南亚热带 · 华南热带南亚热带","kw":[],"why":"","orig":"东北湿润气候带 · 华北暖温带 · 西北高原盆地干旱半干旱气候带 · 中南亚热带 · 华南热带南亚热带","origLen":51},{"id":"weed-s68","k":"填空","q":"黑龙江垦区农田杂草群落演替：开垦初期为__、芦苇及蒿属；经 7–8 年耕作变为_、鸭跖草；又经 5–6 年 后为___。","core":"小叶樟 · 苣荬菜 · 稗草","kw":[],"why":"","orig":"小叶樟 · 苣荬菜 · 稗草","origLen":14}]},{"id":"w3","no":"03","title":"第三章 杂草分类及主要种类","sub":"13 题 · 约 8 分钟","intro":"第三章 杂草分类及主要种类：共 13 题","cards":[{"id":"weed-s83","k":"名词解释","q":"禾本科杂草","core":"禾本科杂草：杂草中禾本科的类群；识别要点：秆有节和节间之分、节间中空；叶片延长形，成叶鞘包于秆；叶 两列、互生；花组成小穗，小穗组成各种花序","kw":["禾本科杂草","识别要点","叶片延长形，成叶鞘包于秆","叶 两列、互生","花组成小穗，小穗组成各种花序","幼苗期最重要的识别特征是叶舌"],"why":"","orig":"禾本科杂草：杂草中禾本科的类群。识别要点：秆有节和节间之分、节间中空；叶片延长形，成叶鞘包于秆；叶\n两列、互生；花组成小穗，小穗组成各种花序。幼苗期最重要的识别特征是叶舌；多数为须根系、茎秆圆直、叶\n片长条形平行脉、无托叶；幼苗生长迅速，易形成优势种群。注意：果实为\"颖果（瘦果）\"，不是\"坚果\"（原题\n库 第 9 题的错误选项即\"果为一坚果\"）。禾本科杂草均为单子叶植物。","origLen":187},{"id":"weed-s84","k":"名词解释","q":"莎草科杂草","core":"莎草科杂草：识别要点——茎常三棱形、实心；叶通常三列、互生；花小，螺旋状或二列状排列在穗状花序或小 穗轴上；叶鞘松散、容易剥离是错误特征（莎草科叶鞘通常闭合或半合）；代表种：香附子、异型莎草、萤蔺、 牛毛毡、扁秆藨草、水莎草、碎米莎草","kw":["莎草科杂草","叶通常三列、互生","花小，螺旋状或二列状排列在…","叶鞘松散、容易剥离是错误特…","代表种"],"why":"","orig":"莎草科杂草：识别要点——茎常三棱形、实心；叶通常三列、互生；花小，螺旋状或二列状排列在穗状花序或小\n穗轴上。叶鞘松散、容易剥离是错误特征（莎草科叶鞘通常闭合或半合）。代表种：香附子、异型莎草、萤蔺、\n牛毛毡、扁秆藨草、水莎草、碎米莎草。","origLen":118},{"id":"weed-s85","k":"名词解释","q":"阔叶类杂草","core":"阔叶类杂草：形态上叶片宽大、平伸、幼芽裸露而无叶鞘保护的杂草类群，多数为双子叶植物…；由于叶面积大、蜡质层薄、药液易沉积、生长点裸 露，对触杀性除草剂普遍比禾本科杂草更…；注意：莎草科杂草虽叶形较宽但属单子叶，不计入阔叶类","kw":["阔叶类杂草","由于叶面积大、蜡质层薄、药…","注意"],"why":"","orig":"阔叶类杂草：形态上叶片宽大、平伸、幼芽裸露而无叶鞘保护的杂草类群，多数为双子叶植物（如苍耳、苣荬\n菜、刺儿菜、马齿苋、反枝苋、苘麻、蓼、旋花科杂草等）。由于叶面积大、蜡质层薄、药液易沉积、生长点裸\n露，对触杀性除草剂普遍比禾本科杂草更敏感。注意：莎草科杂草虽叶形较宽但属单子叶，不计入阔叶类。","origLen":146},{"id":"weed-s86","k":"名词解释","q":"叶舌","core":"叶舌：叶片与叶鞘连接处膜质或纤毛状的突起物，是区分不同禾本科杂草幼苗最重要的识别特征；稗草有叶耳、 无叶舌（水稻有叶舌无叶耳）；千金子叶舌白色膜质、环状、顶端齿裂；马唐第一真叶有明显环状叶舌且顶端齿 裂","kw":["叶舌","稗草有叶耳、 无叶舌（水稻…","千金子叶舌白色膜质、环状、…","马唐第一真叶有明显环状叶舌…"],"why":"","orig":"叶舌：叶片与叶鞘连接处膜质或纤毛状的突起物，是区分不同禾本科杂草幼苗最重要的识别特征。稗草有叶耳、\n无叶舌（水稻有叶舌无叶耳）；千金子叶舌白色膜质、环状、顶端齿裂；马唐第一真叶有明显环状叶舌且顶端齿\n裂。","origLen":102},{"id":"weed-s87","k":"名词解释","q":"叶耳","core":"叶耳：禾本科植物叶鞘与叶片交界处向外突出的耳状物。狗尾草叶耳两侧各有 1 根长须（这是与马唐幼苗的区\n别）；稻稗有茸毛；稗草有叶耳。","kw":["叶耳","狗尾草叶耳两侧各有 1 根…","稻稗有茸毛","稗草有叶耳"],"why":"","orig":"叶耳：禾本科植物叶鞘与叶片交界处向外突出的耳状物。狗尾草叶耳两侧各有 1 根长须（这是与马唐幼苗的区\n别）；稻稗有茸毛；稗草有叶耳。","origLen":66},{"id":"weed-s88","k":"名词解释","q":"叶枕","core":"叶枕：叶片基部背面隆起的部分。稗草幼苗的识别特征是无叶舌、有叶耳、有叶枕；稻稗有茸毛。","kw":["叶枕","稗草幼苗的识别特征是无叶舌…","稻稗有茸毛"],"why":"","orig":"叶枕：叶片基部背面隆起的部分。稗草幼苗的识别特征是无叶舌、有叶耳、有叶枕；稻稗有茸毛。","origLen":43},{"id":"weed-s89","k":"名词解释","q":"托叶鞘","core":"托叶鞘：蓼科植物茎节处环生的膜质托叶。识别蓼科杂草与其它阔叶杂草可通过托叶鞘的质地加以区分；独行菜\n等果实上有翅或囊状结构，与此不同。","kw":["托叶鞘","识别蓼科杂草与其它阔叶杂草…","独行菜 等果实上有翅或囊状…"],"why":"","orig":"托叶鞘：蓼科植物茎节处环生的膜质托叶。识别蓼科杂草与其它阔叶杂草可通过托叶鞘的质地加以区分；独行菜\n等果实上有翅或囊状结构，与此不同。","origLen":67},{"id":"weed-s90","k":"名词解释","q":"越年生杂草","core":"越年生杂草：见第二章。补充：二年生杂草第一年秋季形成莲座叶丛，耐寒能力强但对除草剂敏感，故苗期是防\n除关键期（野胡萝卜）。","kw":["越年生杂草","补充"],"why":"","orig":"越年生杂草：见第二章。补充：二年生杂草第一年秋季形成莲座叶丛，耐寒能力强但对除草剂敏感，故苗期是防\n除关键期（野胡萝卜）。","origLen":61},{"id":"weed-s91","k":"简答","q":"按形态可将杂草分为哪几类？请列举各类代表性杂草两种以上。","core":"1. 禾草类（禾本科）：稗草、狗尾草。 2. 莎草类（莎草科）：香附子、异型莎草。 3. 阔叶草类：马齿苋、\n刺儿菜。","kw":["1. 禾草类（禾本科）","2. 莎草类（莎草科）","3. 阔叶草类"],"why":"","orig":"1. 禾草类（禾本科）：稗草、狗尾草。 2. 莎草类（莎草科）：香附子、异型莎草。 3. 阔叶草类：马齿苋、\n刺儿菜。","origLen":59},{"id":"weed-s92","k":"简答","q":"如何用最简洁的方法区分田旋花、打碗花、牵牛和罗摩幼苗？","core":"看子叶形状＋第一片真叶形态，4 种植物特征完全不同；1. 田旋花：子叶细长呈条形，第一片真叶是戟形（像 箭头，基部只有 2 个小裂片）；2. 打碗花：子叶为长圆形，第一片真叶是三角状戟形（基部 2 个裂片更明显，整体…；3. 牵牛：子叶大且肥厚，呈长椭圆形，第一片真叶是心形（无裂片，边缘光滑）；4. 罗摩：子叶为 宽卵形，第一片真叶是披针形（细长尖，边缘光滑，无戟形／心形特征）","kw":["看子叶形状＋第一片真叶形态…","1. 田旋花","2. 打碗花","3. 牵牛","4. 罗摩"],"why":"","orig":"看子叶形状＋第一片真叶形态，4 种植物特征完全不同。 1. 田旋花：子叶细长呈条形，第一片真叶是戟形（像\n箭头，基部只有 2 个小裂片）。 2. 打碗花：子叶为长圆形，第一片真叶是三角状戟形（基部 2 个裂片更明显，整体\n像三角形）。 3. 牵牛：子叶大且肥厚，呈长椭圆形，第一片真叶是心形（无裂片，边缘光滑）。 4. 罗摩：子叶为\n宽卵形，第一片真叶是披针形（细长尖，边缘光滑，无戟形／心形特征）。","origLen":200},{"id":"weed-s93","k":"简答","q":"藜科藜属常见杂草有哪三种？如何区分其幼苗？","core":"藜（灰菜）、小藜、杂配藜。核心区分点是子叶形状＋第一片真叶的边缘与绒毛，特征差异显…；1. 藜（灰菜）：子叶呈长椭圆形，第一片真叶为卵形，边缘全缘，叶片表面光滑无绒毛；2. 小藜：子叶呈长圆形， 第一片真叶为卵形，边缘有 3–5 个浅裂，叶片背面有白…；3. 杂配藜：子叶呈狭披针形（细长尖 锐），第一片真叶为宽卵形，边缘有 2 个明显…","kw":["藜（灰菜）、小藜、杂配藜。…","1. 藜（灰菜）","2. 小藜","3. 杂配藜"],"why":"","orig":"藜（灰菜）、小藜、杂配藜。核心区分点是子叶形状＋第一片真叶的边缘与绒毛，特征差异显著，极易分辨。\n1. 藜（灰菜）：子叶呈长椭圆形，第一片真叶为卵形，边缘全缘，叶片表面光滑无绒毛。 2. 小藜：子叶呈长圆形，\n第一片真叶为卵形，边缘有 3–5 个浅裂，叶片背面有白色的粉粒状绒毛。 3. 杂配藜：子叶呈狭披针形（细长尖\n锐），第一片真叶为宽卵形，边缘有 2 个明显的深裂，叶片表面有稀疏的短绒毛。","origLen":198},{"id":"weed-s94","k":"简答","q":"禾本科杂草有何特点？","core":"禾本科杂草核心特点为茎秆中空圆直、叶片长条形平行脉、叶鞘抱茎无托叶，幼苗期多为丛生…；1. 茎秆：多为圆形，节部明显膨大，茎秆内部中空（少数例外），折断后无乳汁；2. 叶片：呈长条形 或披针形，叶脉为平行脉（无网状脉），叶片与叶鞘连接处有膜质或…；3. 根系：均为须根系，无主根，根系较发达但扎根较浅；4. 繁殖：以种子繁殖为主，部分可通过地下 茎（如狗牙根的匍匐茎）无性繁殖；幼苗期…","kw":["禾本科杂草核心特点为茎秆中…","1. 茎秆","2. 叶片","3. 根系","4. 繁殖","5. 识别要点"],"why":"","orig":"禾本科杂草核心特点为茎秆中空圆直、叶片长条形平行脉、叶鞘抱茎无托叶，幼苗期多为丛生或单生，根系以\n须根为主。 1. 茎秆：多为圆形，节部明显膨大，茎秆内部中空（少数例外），折断后无乳汁。 2. 叶片：呈长条形\n或披针形，叶脉为平行脉（无网状脉），叶片与叶鞘连接处有膜质或纤毛状的\"叶舌\"，部分有\"叶耳\"（稗草有叶耳、\n马唐无）。 3. 根系：均为须根系，无主根，根系较发达但扎根较浅。 4. 繁殖：以种子繁殖为主，部分可通过地下\n茎（如狗牙根的匍匐茎）无性繁殖；幼苗期生长迅速，易形成优势种群。 5. 识别要点：区分不同禾本科杂草幼苗最\n重要的是叶舌；禾本科杂草均为单子叶、阔叶类杂草均为双子叶的说法不成立。","origLen":304},{"id":"weed-s95","k":"论述","q":"试述稻田（大田）常见水田杂草的种类组成及其科属归属。","core":"1. 禾本科（水田主要杂草）：稗草、稻稗、千金子、假稻、牛筋草、狗尾草；2. 莎草科：异型莎草、水莎草、 碎米莎草、扁秆藨草、牛毛毡、萤蔺；3. 泽泻科：野慈姑、矮慈姑；4. 阔叶类：雨久花、鸭舌草、鳢肠、节节菜、 水蓼、红蓼、水花生（空心莲子草）、眼…；5. 稻田常见杂草种类约 100 种；北方温带稻区危害重的有稻稗、芦苇、扁秆藨草、…","kw":["1. 禾本科（水田主要杂草）","2. 莎草科","3. 泽泻科","4. 阔叶类","5. 稻田常见杂草种类约…"],"why":"","orig":"1. 禾本科（水田主要杂草）：稗草、稻稗、千金子、假稻、牛筋草、狗尾草。 2. 莎草科：异型莎草、水莎草、\n碎米莎草、扁秆藨草、牛毛毡、萤蔺。 3. 泽泻科：野慈姑、矮慈姑。 4. 阔叶类：雨久花、鸭舌草、鳢肠、节节菜、\n水蓼、红蓼、水花生（空心莲子草）、眼子菜、茨藻、水绵、黑藻、陌上菜、醴肠。 5. 稻田常见杂草种类约 100\n种；北方温带稻区危害重的有稻稗、芦苇、扁秆藨草、泽泻、水绵、雨久花、野慈姑、萤蔺。","origLen":207}]},{"id":"w4","no":"04","title":"第四章 杂草防治方法","sub":"32 题 · 约 19 分钟","intro":"第四章 杂草防治方法：共 32 题","cards":[{"id":"weed-s96","k":"名词解释","q":"物理性除草","core":"物理性除草：利用物理性措施或物理性作用力，如机械、人工、火焰、热力等，导致杂草个体或器官受伤、受抑\n制或致死的杂草防除方法。优点是安全、无污染。","kw":["物理性除草","优点是安全、无污染"],"why":"","orig":"物理性除草：利用物理性措施或物理性作用力，如机械、人工、火焰、热力等，导致杂草个体或器官受伤、受抑\n制或致死的杂草防除方法。优点是安全、无污染。","origLen":72},{"id":"weed-s97","k":"名词解释","q":"人工除草","core":"人工除草：通过人工拔除、割刈、锄草等措施来有效防治杂草的方法。优点：安全、无污染；缺点：费工费时、\n劳动强度大、效率高、成本高，只适合小规模生产（劳动力难求时不可行）。","kw":["人工除草","优点","缺点"],"why":"","orig":"人工除草：通过人工拔除、割刈、锄草等措施来有效防治杂草的方法。优点：安全、无污染；缺点：费工费时、\n劳动强度大、效率高、成本高，只适合小规模生产（劳动力难求时不可行）。","origLen":84},{"id":"weed-s98","k":"名词解释","q":"机械除草","core":"机械除草：在作物生长的适宜阶段，根据杂草发生和危害情况，运用机械驱动的机械进行物理…；典 型是机械中耕除草；缺点：操作要求严格、成本高；优点是宽行播种田块苗期与中期结合施肥中耕效率高","kw":["机械除草","典 型是机械中耕除草","缺点","优点是宽行播种田块苗期与中…"],"why":"","orig":"机械除草：在作物生长的适宜阶段，根据杂草发生和危害情况，运用机械驱动的机械进行物理性除草的方法。典\n型是机械中耕除草。缺点：操作要求严格、成本高；优点是宽行播种田块苗期与中期结合施肥中耕效率高。","origLen":97},{"id":"weed-s99","k":"名词解释","q":"物理除草（火焰/高温/电力/辐射/覆盖）","core":"物理除草：利用火焰、高温、电力、辐射或覆盖等物理手段灭杀杂草的方法。较安全、有效的方法是高温除草、\n火力（火焰）除草和薄膜覆盖抑草。","kw":["物理除草","较安全、有效的方法是高温除…"],"why":"","orig":"物理除草：利用火焰、高温、电力、辐射或覆盖等物理手段灭杀杂草的方法。较安全、有效的方法是高温除草、\n火力（火焰）除草和薄膜覆盖抑草。","origLen":66},{"id":"weed-s100","k":"名词解释","q":"生物防治","core":"生物防治：利用不利于杂草生长的生物天敌——某些昆虫、病原菌、细菌、病毒、线虫、食草…；分四支：以虫治草、以病原微生物治草、微生物 代谢产物防治、动物防治","kw":["生物防治","分四支"],"why":"","orig":"生物防治：利用不利于杂草生长的生物天敌——某些昆虫、病原菌、细菌、病毒、线虫、食草动物或其他高等动\n植物——来控制杂草的发生、生长蔓延和危害的杂草防除方法。分四支：以虫治草、以病原微生物治草、微生物\n代谢产物防治、动物防治。","origLen":112},{"id":"weed-s101","k":"名词解释","q":"以虫治草","core":"以虫治草：利用某些昆虫能相对专一地取食某种（类）杂草的特性来防治杂草的方法；成功案例：穿孔螟防除仙 人掌、空心莲子草叶甲防除凤眼莲（空心莲子草）、盾负虫防除鸭…；共性：寄主专一 性强、可直接取食或阻止寄主繁殖扩散","kw":["以虫治草","成功案例","共性"],"why":"","orig":"以虫治草：利用某些昆虫能相对专一地取食某种（类）杂草的特性来防治杂草的方法。成功案例：穿孔螟防除仙\n人掌、空心莲子草叶甲防除凤眼莲（空心莲子草）、盾负虫防除鸭跖草、广聚荧叶甲防除豚草。共性：寄主专一\n性强、可直接取食或阻止寄主繁殖扩散。","origLen":118},{"id":"weed-s102","k":"名词解释","q":"以病原微生物治草","core":"以病原微生物治草：用能使杂草严重感染、显著影响杂草生长发育和繁殖的病原微生物来防治…；案 例：用链格孢菌（Alternaria alternata）和泽兰尾孢菌（Cer…；鲁保 1 号防 除菟丝子","kw":["以病原微生物治草","案 例","鲁保 1 号防 除菟丝子"],"why":"","orig":"以病原微生物治草：用能使杂草严重感染、显著影响杂草生长发育和繁殖的病原微生物来防治杂草的方法。案\n例：用链格孢菌（Alternaria alternata）和泽兰尾孢菌（Cercospora eupatorii Peck）防除紫茎泽兰；鲁保 1 号防\n除菟丝子。","origLen":131},{"id":"weed-s103","k":"名词解释","q":"微生物代谢产物防治","core":"微生物代谢产物防治：以微生物的代谢产物或从微生物中分离得到的植物毒素作为除草剂来治…；水稻田另有生防菌：稗草叶枯菌、旋孢腔菌属 （Cochliobolus lunatu…","kw":["微生物代谢产物防治","水稻田另有生防菌"],"why":"","orig":"微生物代谢产物防治：以微生物的代谢产物或从微生物中分离得到的植物毒素作为除草剂来治理杂草的方法，现\n已成为研究和开发的热点（可作为模板或先导结构开发除草剂）。水稻田另有生防菌：稗草叶枯菌、旋孢腔菌属\n（Cochliobolus lunatus）防除稗草。","origLen":127},{"id":"weed-s104","k":"名词解释","q":"动物防治","core":"动物防治：利用动物直接取食杂草或其种子/繁殖器官，从而达到防控杂草的目的；通常还具有防治虫害、培肥地 力等作用，可减少农药化肥用量、保护环境；案例：鸭—稻田杂草、鹅—高秆作物杂草、鱼—稻田杂草、桑园养 鸡除草","kw":["动物防治","通常还具有防治虫害、培肥地…","案例"],"why":"","orig":"动物防治：利用动物直接取食杂草或其种子/繁殖器官，从而达到防控杂草的目的。通常还具有防治虫害、培肥地\n力等作用，可减少农药化肥用量、保护环境。案例：鸭—稻田杂草、鹅—高秆作物杂草、鱼—稻田杂草、桑园养\n鸡除草。","origLen":105},{"id":"weed-s105","k":"名词解释","q":"农业防治","core":"农业防治：利用农田耕作、栽培技术和田间管理措施等控制和减轻杂草的方法；两大板块：预防措施（精选种 子、除去草种；清理田边、地头、水源；加强植物检疫；使用充分腐熟的有机肥）+ 除草措施（轮作治草、间套 作治草、耕作治草、覆盖治草、利…","kw":["农业防治","两大板块","清理田边、地头、水源","加强植物检疫","使用充分腐熟的有机肥）+…"],"why":"","orig":"农业防治：利用农田耕作、栽培技术和田间管理措施等控制和减轻杂草的方法。两大板块：预防措施（精选种\n子、除去草种；清理田边、地头、水源；加强植物检疫；使用充分腐熟的有机肥）+ 除草措施（轮作治草、间套\n作治草、耕作治草、覆盖治草、利用作物竞争性除草等）。","origLen":126},{"id":"weed-s106","k":"名词解释","q":"生态防治","core":"生态防治：利用生物的、耕作的、栽培的技术或措施等限制杂草的发生、生长和危害的杂草防…；四条途 径：以草治草（种植三叶草、苜蓿、荠菜等）、以水治草（水旱轮作）、他感作用治…","kw":["生态防治","四条途 径"],"why":"","orig":"生态防治：利用生物的、耕作的、栽培的技术或措施等限制杂草的发生、生长和危害的杂草防治方法。四条途\n径：以草治草（种植三叶草、苜蓿、荠菜等）、以水治草（水旱轮作）、他感作用治草（小麦—白茅）、利用作\n物竞争治草（早发促生、以苗抑草）。","origLen":116},{"id":"weed-s107","k":"名词解释","q":"化学防治（化学除草）","core":"化学防治：使用化学除草剂杀灭杂草；现代化学除草已成为除草的最主要方式；化学除草要想取得理想效果，必 须有高效、广谱、安全的除草剂作为支撑（低毒高效残效期…","kw":["化学防治","现代化学除草已成为除草的最…","化学除草要想取得理想效果，…"],"why":"","orig":"化学防治：使用化学除草剂杀灭杂草。现代化学除草已成为除草的最主要方式。化学除草要想取得理想效果，必\n须有高效、广谱、安全的除草剂作为支撑（低毒高效残效期长、或高毒、或靠长残效换安全都不可取）。","origLen":96},{"id":"weed-s108","k":"名词解释","q":"杂草综合防治","core":"杂草综合防治：以杂草种群密度调控为基础，将农业防治、生态防治、生物防治、物理防治和…；原则是\"预防为主、综合防治\"，允许杂草在一定密度和生物量之下生长，不搞斩草除根；关键 在于增强作物的群体长势、减少杂草发生量、削弱杂草群体的生长势","kw":["杂草综合防治","原则是\"预防为主、综合防治…","关键 在于增强作物的群体长…"],"why":"","orig":"杂草综合防治：以杂草种群密度调控为基础，将农业防治、生态防治、生物防治、物理防治和化学防治有机结合\n的综合技术体系。原则是\"预防为主、综合防治\"，允许杂草在一定密度和生物量之下生长，不搞斩草除根；关键\n在于增强作物的群体长势、减少杂草发生量、削弱杂草群体的生长势。","origLen":132},{"id":"weed-s109","k":"名词解释","q":"抗（耐）除草剂育种","core":"抗（耐）除草剂育种：利用基因枪、农杆菌介导等基因转移技术，将抗除草剂的基因导入作物…；8；1；8、抗烯禾啶谷子（2020 年获登记证）","kw":["抗（耐）除草剂育种","8、抗烯禾啶谷子（2020…"],"why":"","orig":"抗（耐）除草剂育种：利用基因枪、农杆菌介导等基因转移技术，将抗除草剂的基因导入作物细胞中，再通过筛\n选和再生培养出抗除草剂作物的方法。价值：解决长残效除草剂对后茬的安全性（抗咪唑啉酮玉米与用咪唑啉酮\n的大豆轮作）、作物生长期使用非选择性除草剂（抗草甘膦大豆在生育期用草甘膦）、抗 ACCase 水稻用精喹禾\n灵防稗草、抗 ALS 水稻品种金粳 818、抗烯禾啶谷子（2020 年获登记证）。","origLen":195},{"id":"weed-s110","k":"名词解释","q":"植物生化他感育种","core":"植物生化他感育种：将植物的他感作用基因导入栽培作物品种中，培育出抑制杂草生长或促进…；实例：把 Triticum speltoides 中产生异羟肟酸的基因转移到小麦中…","kw":["植物生化他感育种","实例"],"why":"","orig":"植物生化他感育种：将植物的他感作用基因导入栽培作物品种中，培育出抑制杂草生长或促进产量提高的作物新\n品种的方法。实例：把 Triticum speltoides 中产生异羟肟酸的基因转移到小麦中，使小麦也能产生异羟肟酸来抑制\n杂草。","origLen":116},{"id":"weed-s111","k":"名词解释","q":"生物除草剂的基因改良","core":"生物除草剂的基因改良：生物除草剂（如真菌）常在某个或几个方面存在缺陷，通过现代生物…；实例：在真菌 Magnaporthe grisea 中，一个基因影响对寄主牛筋 草…","kw":["生物除草剂的基因改良","实例"],"why":"","orig":"生物除草剂的基因改良：生物除草剂（如真菌）常在某个或几个方面存在缺陷，通过现代生物工程技术改变其不\n良特性、培育优良菌株，以提高杂草防治效果。实例：在真菌 Magnaporthe grisea 中，一个基因影响对寄主牛筋\n草的致病力，另一个不相连基因影响对弯叶画眉草的致病力，通过基因操作可改变其致病力。","origLen":152},{"id":"weed-s120","k":"简答","q":"什么是物理性防治？防治方法和各自特点是什么？","core":"1. 定义：利用机械、人工、火焰、热力等物理性措施或物理性作用力，导致杂草个体或器…；2. 人工除草：人工拔除、割刈、锄草。优点安全无污染；缺点费工费 时、劳动强度大、…；3. 机械除草：作物生长适宜阶段用机械驱动的机械除草， 典型为机械中耕除草；操作严…；4. 物理除草（火焰/高 温/电力/辐射/覆盖）：较安全有效的为高温除草、火力除草…","kw":["1. 定义","2. 人工除草","3. 机械除草","4. 物理除草（火焰/高…"],"why":"","orig":"1. 定义：利用机械、人工、火焰、热力等物理性措施或物理性作用力，导致杂草个体或器官受伤、受抑制或致\n死的防除方法。共同优点是安全、无污染。 2. 人工除草：人工拔除、割刈、锄草。优点安全无污染；缺点费工费\n时、劳动强度大、效率低、成本高，只适合小规模生产。 3. 机械除草：作物生长适宜阶段用机械驱动的机械除草，\n典型为机械中耕除草；操作严格、成本高，但宽行条播田苗期与中期结合施肥中耕效率高。 4. 物理除草（火焰/高\n温/电力/辐射/覆盖）：较安全有效的为高温除草、火力除草和薄膜覆盖抑草。","origLen":248},{"id":"weed-s121","k":"简答","q":"什么是生物防治？包括哪些方法？","core":"1. 定义：利用不利于杂草生长的生物天敌（昆虫、病原菌、细菌、病毒、线虫、食草动物…；2. 方法：；① 以虫治草（利用昆虫相对专一地取食某种杂草）；② 以病原微生物 治草（用能使杂草严重感染、显著影响其生长发育繁殖的病原菌）；③ 微生物代谢产物防治（以微生物代谢产物或 分离得到的植物毒素作除草剂）","kw":["1. 定义","2. 方法","① 以虫治草（利用昆虫相对…","② 以病原微生物 治草（用…","③ 微生物代谢产物防治（以…","④ 动物防治（动物直接取食…"],"why":"","orig":"1. 定义：利用不利于杂草生长的生物天敌（昆虫、病原菌、细菌、病毒、线虫、食草动物或其他高等动植物）\n控制杂草发生、生长蔓延和危害。 2. 方法：① 以虫治草（利用昆虫相对专一地取食某种杂草）；② 以病原微生物\n治草（用能使杂草严重感染、显著影响其生长发育繁殖的病原菌）；③ 微生物代谢产物防治（以微生物代谢产物或\n分离得到的植物毒素作除草剂）；④ 动物防治（动物直接取食杂草或其种子/繁殖器官，兼有治虫、培肥地力作\n用）。 3. 成功案例：穿孔螟—仙人掌、叶甲—凤眼莲、盾负虫—鸭跖草、广聚荧叶甲—豚草；链格孢菌/泽兰尾孢菌\n—紫茎泽兰；鲁保 1 号—菟丝子。","origLen":281},{"id":"weed-s122","k":"简答","q":"薄膜覆盖治草的机制是什么？","core":"1. 降低杂草种子库萌发率（降低发芽率）。 2. 抑制或杀死已出苗杂草（遮盖使已萌发杂草缺光死亡）。 3. 降\n低杂草长势，提高作物竞争力（使杂草处于竞争不利位置）。","kw":["1. 降低杂草种子库萌发率…","2. 抑制或杀死已出苗杂草…","3. 降 低杂草长势，提高…"],"why":"","orig":"1. 降低杂草种子库萌发率（降低发芽率）。 2. 抑制或杀死已出苗杂草（遮盖使已萌发杂草缺光死亡）。 3. 降\n低杂草长势，提高作物竞争力（使杂草处于竞争不利位置）。","origLen":83},{"id":"weed-s123","k":"简答","q":"稻鸭共养、稻鱼共养、稻虾/蟹共养治草属于什么防治方法？有何优缺点？","core":"1. 属于生物防治中的动物防治（稻虾/蟹共养见 稻鸭共养/稻鱼共养与放养鱼鸭防治）；2. 好处：鸭子给水稻 施肥、除草、捉虫，减少农药使用和人工投入、成本低，增加收入…；3. 局限：要求抽穗前放养、田间水层管理配套；鸭子取食 会影响秧苗须控时控量；属于…；4. 同类：鹅—高秆作物、鱼—稻田、桑园养鸡除草","kw":["1. 属于生物防治中的动物…","2. 好处","3. 局限","4. 同类"],"why":"","orig":"1. 属于生物防治中的动物防治（稻虾/蟹共养见 稻鸭共养/稻鱼共养与放养鱼鸭防治）。 2. 好处：鸭子给水稻\n施肥、除草、捉虫，减少农药使用和人工投入、成本低，增加收入；鸭取食水稻底部叶片有利于控制纹枯病、取食稻\n穗上染病籽实提高稻米品质；还能培肥地力、保护环境。 3. 局限：要求抽穗前放养、田间水层管理配套；鸭子取食\n会影响秧苗须控时控量；属于动物防治，不宜作为唯一手段。 4. 同类：鹅—高秆作物、鱼—稻田、桑园养鸡除草。","origLen":214},{"id":"weed-s124","k":"简答","q":"农业治草有哪些措施？","core":"1. 预防措施：精选种子、除去草种；清理田边、地头、水源；加强植物检疫；施用充分腐…；2. 除草（栽培耕作）措施：轮作治草（水旱轮作、旱作轮作；麦—稻轮作、麦—玉米或大…；3. 补充措施：早播密 植、绿肥抑草、施用腐熟秸秆肥和厩肥、合理水肥管理促早发","kw":["1. 预防措施","2. 除草（栽培耕作）措施","3. 补充措施"],"why":"","orig":"1. 预防措施：精选种子、除去草种；清理田边、地头、水源；加强植物检疫；施用充分腐熟的有机肥；减少秸\n秆直接还田。 2. 除草（栽培耕作）措施：轮作治草（水旱轮作、旱作轮作；麦—稻轮作、麦—玉米或大豆轮作可显\n著降低杂草发生与危害）；间套作治草（稻麦套作、麦豆套作）；耕作治草（深翻深松切断多年生杂草营养繁殖器\n官、耕翻诱发减少种子库容量）；覆盖治草（秸秆/绿肥/有机物覆盖）；精选种子与检疫。 3. 补充措施：早播密\n植、绿肥抑草、施用腐熟秸秆肥和厩肥、合理水肥管理促早发。","origLen":238},{"id":"weed-s125","k":"简答","q":"生态治草的优势是什么？","core":"1. 生态防治指利用生物的、耕作的、栽培的技术或措施限制杂草的发生、生长和危害，核…；2. 优势一：不引入外来化学物质，减少农药用 量，延缓抗性选择压，环境友好；3. 优势二：持久稳定——通过改变农田生态条件（轮作、覆盖、水层、群体结 构）使不…；4. 优势三：经济，如改麦茬稻为油菜稻、瓜后稻或豆后稻 可使杂草危害降低 50%；…；5. 优势四：协同效应好，与品种选 择、合理密植、水肥管理结合可形成\"以苗抑草\"","kw":["1. 生态防治指利用生物的…","2. 优势一","3. 优势二","4. 优势三","5. 优势四","6. 局限"],"why":"","orig":"1. 生态防治指利用生物的、耕作的、栽培的技术或措施限制杂草的发生、生长和危害，核心是以生态系统自身\n的力量压低杂草种群，四条途径为：以草治草（种植三叶草、苜蓿、荠菜等）、以水治草（水旱轮作）、他感作用\n治草（小麦—白茅）、利用作物竞争治草（早发促生、以苗抑草）。 2. 优势一：不引入外来化学物质，减少农药用\n量，延缓抗性选择压，环境友好。 3. 优势二：持久稳定——通过改变农田生态条件（轮作、覆盖、水层、群体结\n构）使不利于杂草的环境长期存在，一次措施多年有效。 4. 优势三：经济，如改麦茬稻为油菜稻、瓜后稻或豆后稻\n可使杂草危害降低 50%；果园种植三叶草、鸭茅、紫穗槐可固土、压草、肥地。 5. 优势四：协同效应好，与品种选\n择、合理密植、水肥管理结合可形成\"以苗抑草\"。 6. 局限：见效慢、受环境条件影响大，常需与化学防治配合。","origLen":372},{"id":"weed-s126","k":"简答","q":"生物防治的天敌应该具有何种特性？","core":"1. 高致病力（高效）：能直接或间接杀死目标杂草，或阻止其寄主植物繁殖扩散；具高繁…；2. 安全：对主要作物及观赏植物（即与目标杂草形态相似的同属同科、近缘科植物）无危…；3. 有效（生态适应性）：对目标杂草及其大部分分布区的环境条件有良好适 应性；有高…；4. 另需满足试验对象选择标准：选择具有生态意义的植物进 行试验","kw":["1. 高致病力（高效）","2. 安全","3. 有效（生态适应性）","4. 另需满足试验对象选择…"],"why":"","orig":"1. 高致病力（高效）：能直接或间接杀死目标杂草，或阻止其寄主植物繁殖扩散；具高繁殖力、避免或降低被\n寄生和被捕食的能力。 2. 安全：对主要作物及观赏植物（即与目标杂草形态相似的同属同科、近缘科植物）无危\n害，须通过宿主安全性和专一性测试。 3. 有效（生态适应性）：对目标杂草及其大部分分布区的环境条件有良好适\n应性；有高度的传播扩散能力和善于发现寄主的能力。 4. 另需满足试验对象选择标准：选择具有生态意义的植物进\n行试验。","origLen":216},{"id":"weed-s127","k":"简答","q":"如何对农田进行杂草综合治理？","core":"1. 明确目标：杂草综合防治是杂草的管理系统，允许杂草在一定密度和生物量之下生长，…；2. 主要环节：；① 增强作物群体长势（合理密植、选遮阴力强的品种、水肥促 早发、改良农田基本条件、…；② 减少萌发层杂草繁殖器官有效储量（杜绝侵染源：精选种子、清理水 源、加强检疫、腐…；③ 减少杂草种群密度（化学除草为主，配合物理、生物、农业、生态措 施）","kw":["1. 明确目标","2. 主要环节","① 增强作物群体长势（合理…","② 减少萌发层杂草繁殖器官…","③ 减少杂草种群密度（化学…","3. 防治原则"],"why":"","orig":"1. 明确目标：杂草综合防治是杂草的管理系统，允许杂草在一定密度和生物量之下生长，以\"经济允许损失/有\n效控制阈值\"为目标，不搞斩草除根。 2. 主要环节：① 增强作物群体长势（合理密植、选遮阴力强的品种、水肥促\n早发、改良农田基本条件、合理茬口）；② 减少萌发层杂草繁殖器官有效储量（杜绝侵染源：精选种子、清理水\n源、加强检疫、腐熟有机肥、耕翻诱发）；③ 减少杂草种群密度（化学除草为主，配合物理、生物、农业、生态措\n施）。 3. 防治原则：预防为主、综合防治；一封与二封用药种类尽量不同，以免产生药害和增加抗性选择压；轮换\n与混用不同作用机理药剂延缓抗性。 4. 监测与经济阈值：定期调查出苗高峰与密度，适时用药（如水稻\"二封一杀/\n补\"、玉米苗后一次性除草）。","origLen":333},{"id":"weed-s112","k":"填空","q":"生物防治中，杂草天敌的筛选标准是：高致病力、__、____。","core":"安全 · 有效","kw":[],"why":"","orig":"安全 · 有效","origLen":7},{"id":"weed-s113","k":"填空","q":"生物防治中，试验对象的选择标准是：进行______性和专一性测试，试验对象选择具有生态意义的植物 （如主要作物及观赏植物、与目标杂草形态相似的植物、同属同科代表物种、近缘科代表物种）。","core":"宿主安全","kw":[],"why":"","orig":"宿主安全","origLen":4},{"id":"weed-s114","k":"填空","q":"以虫治草成功案例配对：仙人掌—__；凤眼莲（空心莲子草）—_；鸭跖草—；豚草—___。","core":"穿孔螟 · 叶甲（广聚荧叶甲） · 盾负虫 · 广聚荧叶甲","kw":[],"why":"","orig":"穿孔螟 · 叶甲（广聚荧叶甲） · 盾负虫 · 广聚荧叶甲","origLen":29},{"id":"weed-s115","k":"填空","q":"以病原微生物治草成功案例：__（链格孢菌 Alternaria alternata ＋ 泽兰尾孢菌 Cercospora eupatorii Peck）防除紫茎泽兰；____ 防除菟丝子。","core":"紫茎泽兰 · 鲁保 1 号","kw":[],"why":"","orig":"紫茎泽兰 · 鲁保 1 号","origLen":13},{"id":"weed-s116","k":"填空","q":"稻田生物防治的生防菌与昆虫：稗草—__（叶枯菌、旋孢腔菌属 Cochliobolus lunatus）；凤眼莲—_ （罗德曼尼尾孢 Cercospora rodmanii）；凤眼莲—；槐叶萍—___。","core":"稗草叶枯菌 / 旋孢腔菌 · 罗德曼尼尾孢 · 水葫芦象甲 · 象甲虫","kw":[],"why":"","orig":"稗草叶枯菌 / 旋孢腔菌 · 罗德曼尼尾孢 · 水葫芦象甲 · 象甲虫","origLen":35},{"id":"weed-s117","k":"填空","q":"化学除草发展：进入有机时代的是__和_；开创化防新纪元的是；选择性增强的是；进入超高效时代的是 ___。","core":"二硝酚 · 地乐酚 · 2,4-D · 敌稗等 · 磺酰脲类等","kw":[],"why":"","orig":"二硝酚 · 地乐酚 · 2,4-D · 敌稗等 · 磺酰脲类等","origLen":31},{"id":"weed-s118","k":"填空","q":"生态防治四条途径：以草治草、以水治草（__）、他感作用治草、____。","core":"水旱轮作 · 利用作物竞争治草（早发促生）","kw":[],"why":"","orig":"水旱轮作 · 利用作物竞争治草（早发促生）","origLen":21},{"id":"weed-s119","k":"填空","q":"化学除草的前提是\"高效、广谱、______\"。","core":"安全","kw":[],"why":"","orig":"安全","origLen":2}]},{"id":"w5","no":"05","title":"第五章 化学除草剂","sub":"79 题 · 约 47 分钟","intro":"第五章 化学除草剂：共 79 题","cards":[{"id":"weed-s128","k":"名词解释","q":"除草剂的选择性","core":"除草剂的选择性：除草剂在一定剂量下，杀灭某些植物，而对另外一些植物无明显影响。","kw":["除草剂的选择性"],"why":"","orig":"除草剂的选择性：除草剂在一定剂量下，杀灭某些植物，而对另外一些植物无明显影响。","origLen":39},{"id":"weed-s129","k":"名词解释","q":"选择性指数与选择性/安全性指数","core":"选择性指数：对植物 A 的有效中剂量（ED₅₀）÷ 对植物 B 的有效中剂量（ED…；选择性/安全性指数：对植物 10% 植株的有效剂量（ED₁₀）÷ 对杂草 90%…","kw":["选择性指数","选择性/安全性指数"],"why":"","orig":"选择性指数：对植物 A 的有效中剂量（ED₅₀）÷ 对植物 B 的有效中剂量（ED₅₀）。 选择性/安全性指数：对植物\n10% 植株的有效剂量（ED₁₀）÷ 对杂草 90% 植株的有效剂量（ED₉₀）。","origLen":101},{"id":"weed-s130","k":"名词解释","q":"土壤位差选择性","core":"土壤位差选择性：利用作物和杂草的种子或根系在土壤中位置的不同，施用除草剂后使杂草种…；例：播后苗前土壤处理法用乙草胺防大豆 田杂草；成功与否受土壤墒情、覆土厚度、温度、降水影响","kw":["土壤位差选择性","成功与否受土壤墒情、覆土厚…"],"why":"","orig":"土壤位差选择性：利用作物和杂草的种子或根系在土壤中位置的不同，施用除草剂后使杂草种子或根系接触药\n剂、而作物种子或根系不接触土壤药剂，从而杀死杂草保护作物安全。例：播后苗前土壤处理法用乙草胺防大豆\n田杂草。成功与否受土壤墒情、覆土厚度、温度、降水影响。","origLen":126},{"id":"weed-s131","k":"名词解释","q":"空间位差选择性","core":"空间位差选择性：在行距较宽且作物与杂草有一定高度比的作物田或果园等，用定向喷雾或保…；例：果园、棉田应用百草枯、草甘膦防除杂草","kw":["空间位差选择性"],"why":"","orig":"空间位差选择性：在行距较宽且作物与杂草有一定高度比的作物田或果园等，用定向喷雾或保护性喷雾，使对作\n物有毒害的除草剂药液接触不到作物或仅喷到非药害部位。例：果园、棉田应用百草枯、草甘膦防除杂草。","origLen":97},{"id":"weed-s132","k":"名词解释","q":"时差选择性","core":"时差选择性：对作物有较强毒性的除草剂，利用作物与杂草发芽及出苗期早晚的差异而形成的…；例：百草 枯或草甘膦用于作物播种或移栽前杀死已萌发杂草；马铃薯早期苗后处理，草甘膦杀死出苗的杂草而马铃薯尚未 出苗不致受害","kw":["时差选择性","马铃薯早期苗后处理，草甘膦…"],"why":"","orig":"时差选择性：对作物有较强毒性的除草剂，利用作物与杂草发芽及出苗期早晚的差异而形成的选择性。例：百草\n枯或草甘膦用于作物播种或移栽前杀死已萌发杂草；马铃薯早期苗后处理，草甘膦杀死出苗的杂草而马铃薯尚未\n出苗不致受害。","origLen":107},{"id":"weed-s133","k":"名词解释","q":"形态选择性","core":"形态选择性：利用作物与杂草的形态差异而获得的选择性。植物叶的形态、叶表面结构等关系到药液的附着与吸\n收，这些差异影响植物的耐药性。","kw":["形态选择性","植物叶的形态、叶表面结构等…"],"why":"","orig":"形态选择性：利用作物与杂草的形态差异而获得的选择性。植物叶的形态、叶表面结构等关系到药液的附着与吸\n收，这些差异影响植物的耐药性。","origLen":65},{"id":"weed-s134","k":"名词解释","q":"单、双子叶杂草的形态差异与耐药性","core":"植物类型 叶片 生长点 对药剂反应 单子叶植 物 竖立、狭小，表面蜡质层厚，表面积…","kw":["植物类型 叶片 生长点 对…"],"why":"","orig":"植物类型\n叶片\n生长点\n对药剂反应\n单子叶植\n物\n竖立、狭小，表面蜡质层厚，表面积较小，叶片和\n茎秆直立，药液易滚落\n顶芽被重重叶鞘包围、保护，触杀性除草剂\n不易伤害分生组织\n不敏感\n双子叶植\n物\n平伸、面积大，叶表面蜡质层较薄，药液易在叶面\n上沉积\n幼芽裸露，没有叶鞘保护，触杀性药剂能直\n接伤害分生组织\n敏感","origLen":156},{"id":"weed-s135","k":"名词解释","q":"生理选择性","core":"生理选择性：植物茎叶或根系对除草剂吸收与输导的差异而产生的选择性。含；① 吸收的差异（不同植物的根、 茎、叶对除草剂的吸收程度不同，如黄瓜易从根部吸收豆…；② 输导的差异（2,4-D 在双子叶植物体内从施药点输导药剂的速度高于单子叶植物，…","kw":["生理选择性","① 吸收的差异（不同植物的…","② 输导的差异（2,4-D…"],"why":"","orig":"生理选择性：植物茎叶或根系对除草剂吸收与输导的差异而产生的选择性。含 ① 吸收的差异（不同植物的根、\n茎、叶对除草剂的吸收程度不同，如黄瓜易从根部吸收豆科威，而某些南瓜品种根部吸收豆科威能力极弱，表现\n出较高耐药性）；② 输导的差异（2,4-D 在双子叶植物体内从施药点输导药剂的速度高于单子叶植物，故双子叶\n易受害）。","origLen":160},{"id":"weed-s136","k":"名词解释","q":"生物化学选择性（生化选择性）","core":"生化选择性：除草剂本身虽对植物有毒害，但经植物体内酶或其他物质的作用，钝化而失去活…；① 活化反应 差异（除草剂本身对植物无毒害或毒害较小，但在植物体内经代谢成为有毒物…；② 钝化反应差异（莠去津对玉米安 全，是因为它在玉米体内发生 3 种钝化反应：脱氯…","kw":["生化选择性","① 活化反应 差异（除草剂…","② 钝化反应差异（莠去津对…"],"why":"","orig":"生化选择性：除草剂本身虽对植物有毒害，但经植物体内酶或其他物质的作用，钝化而失去活性。分① 活化反应\n差异（除草剂本身对植物无毒害或毒害较小，但在植物体内经代谢成为有毒物质，如大豆、芹菜含 β-氧化酶活性\n很低，不能把药剂转变成有毒的 2 甲 4 氯，而藜、荨麻 β-氧化能力强）；② 钝化反应差异（莠去津对玉米安\n全，是因为它在玉米体内发生 3 种钝化反应：脱氯反应、谷胱甘肽耦合反应、脱烷基反应；水稻叶中酰胺水解酶\n活性较高能迅速水解钝化敌稗，生成 3,4-二氯苯胺和丙酸，而稗草酰胺水解酶活性很低）。","origLen":253},{"id":"weed-s137","k":"名词解释","q":"获得选择性（安全剂、保护物质）","core":"获得选择性：利用保护物质或安全剂使原本不具备选择性的药剂获得选择性；① 保护物质：用保护物质处理种子 使其免受除草剂毒害，如活性炭处理水稻、玉米、高粱…；② 安全剂： 利用安全剂提高某些除草剂的选择性、增加对作物安全性，如用安全剂解草胺…","kw":["获得选择性","① 保护物质","② 安全剂"],"why":"","orig":"获得选择性：利用保护物质或安全剂使原本不具备选择性的药剂获得选择性。① 保护物质：用保护物质处理种子\n使其免受除草剂毒害，如活性炭处理水稻、玉米、高粱等作物种子，避免或降低三氮苯类药剂药害。② 安全剂：\n利用安全剂提高某些除草剂的选择性、增加对作物安全性，如用安全剂解草胺和解草胺腈处理高粱种子可安全应\n用甲草胺、异丙甲草胺；骠马（精噁唑禾草灵）含安全剂（解马）后可安全用于小麦。","origLen":190},{"id":"weed-s138","k":"名词解释","q":"除草剂的分类","core":"除草剂的分类：指人为地按照一定规律对除草剂进行划分，有助于除草剂的科学管理、合理使…；① 按施用时间（苗前处理、苗后处理、苗前兼苗后）；② 按对杂草和作物的选择性（选择 性、非选择性/灭生性）；③ 按对不同类型杂草的活性（禾本科、阔叶草、莎草科、广谱型）；④ 按化学结构 （苯氧羧酸类、芳氧苯氧丙酸酯类、二硝基苯胺类、三氮苯类、酰胺类、取…","kw":["除草剂的分类","① 按施用时间（苗前处理、…","② 按对杂草和作物的选择性…","③ 按对不同类型杂草的活性…","④ 按化学结构 （苯氧羧酸…"],"why":"","orig":"除草剂的分类：指人为地按照一定规律对除草剂进行划分，有助于除草剂的科学管理、合理使用、复配增效及抗\n性治理。四个角度：① 按施用时间（苗前处理、苗后处理、苗前兼苗后）；② 按对杂草和作物的选择性（选择\n性、非选择性/灭生性）；③ 按对不同类型杂草的活性（禾本科、阔叶草、莎草科、广谱型）；④ 按化学结构\n（苯氧羧酸类、芳氧苯氧丙酸酯类、二硝基苯胺类、三氮苯类、酰胺类、取代脲类、磺酰脲类、二苯醚类、N-苯\n基肽亚胺类、硫代氨基甲酸酯类、有机磷类、联吡啶类、咪唑啉酮类、环己烯酮类、其它类）。","origLen":245},{"id":"weed-s139","k":"名词解释","q":"苗前处理除草剂","core":"苗前处理除草剂：在杂草出苗前施用，对已出土杂草活性低或无效。","kw":["苗前处理除草剂"],"why":"","orig":"苗前处理除草剂：在杂草出苗前施用，对已出土杂草活性低或无效。","origLen":30},{"id":"weed-s140","k":"名词解释","q":"苗后处理除草剂","core":"苗后处理除草剂：在杂草出苗后施用，不能防除未出苗杂草。","kw":["苗后处理除草剂"],"why":"","orig":"苗后处理除草剂：在杂草出苗后施用，不能防除未出苗杂草。","origLen":27},{"id":"weed-s141","k":"名词解释","q":"选择性除草剂","core":"选择性除草剂：能选择性防除杂草而对作物安全的除草剂（对已出苗杂草活性高而不伤作物）。","kw":["选择性除草剂"],"why":"","orig":"选择性除草剂：能选择性防除杂草而对作物安全的除草剂（对已出苗杂草活性高而不伤作物）。","origLen":42},{"id":"weed-s142","k":"名词解释","q":"非选择性（灭生性）除草剂","core":"非选择性（灭生性）除草剂：对所有植物均有杀伤作用，如百草枯、敌草快、草甘膦、草铵膦，常用于非耕地、\n免耕田、林业、果园。","kw":["非选择性（灭生性）除草剂"],"why":"","orig":"非选择性（灭生性）除草剂：对所有植物均有杀伤作用，如百草枯、敌草快、草甘膦、草铵膦，常用于非耕地、\n免耕田、林业、果园。","origLen":60},{"id":"weed-s143","k":"名词解释","q":"触杀性除草剂","core":"触杀性除草剂：仅伤害与药液接触的部位，无内吸传导作用，只能杀已出苗杂草，不能杀未出苗杂草（如敌草\n腈、联吡啶类、二苯醚类）。","kw":["触杀性除草剂"],"why":"","orig":"触杀性除草剂：仅伤害与药液接触的部位，无内吸传导作用，只能杀已出苗杂草，不能杀未出苗杂草（如敌草\n腈、联吡啶类、二苯醚类）。","origLen":62},{"id":"weed-s144","k":"名词解释","q":"内吸性除草剂","core":"内吸性除草剂：可在植物体内传导、作用于整株的除草剂（草甘膦内吸、草铵膦触杀，是两者的关键区别之\n一）。","kw":["内吸性除草剂"],"why":"","orig":"内吸性除草剂：可在植物体内传导、作用于整株的除草剂（草甘膦内吸、草铵膦触杀，是两者的关键区别之\n一）。","origLen":51},{"id":"weed-s145","k":"名词解释","q":"除草剂的吸收途径","core":"除草剂的吸收：；① 茎叶吸收——施用后通过表皮（角质层、质膜）和气孔被吸收；② 根系吸收——土壤处理剂的 主要吸收方式；③ 幼芽吸收——除草剂在种子萌动出土过程中经植物胚芽鞘或幼芽吸收","kw":["除草剂的吸收","① 茎叶吸收——施用后通过…","② 根系吸收——土壤处理剂…","③ 幼芽吸收——除草剂在种…"],"why":"","orig":"除草剂的吸收：① 茎叶吸收——施用后通过表皮（角质层、质膜）和气孔被吸收；② 根系吸收——土壤处理剂的\n主要吸收方式；③ 幼芽吸收——除草剂在种子萌动出土过程中经植物胚芽鞘或幼芽吸收。","origLen":92},{"id":"weed-s146","k":"名词解释","q":"土壤处理法","core":"土壤处理法：把除草剂施于土壤表层或耕层，防除未出苗或正在萌发的杂草。分；① 播前土壤处理（播前土表处 理、播前混土处理）；② 播后苗前土壤处理（最常用，如玉米田播后苗前土壤处理）；③ 苗后土壤处理","kw":["土壤处理法","① 播前土壤处理（播前土表…","② 播后苗前土壤处理（最常…","③ 苗后土壤处理"],"why":"","orig":"土壤处理法：把除草剂施于土壤表层或耕层，防除未出苗或正在萌发的杂草。分 ① 播前土壤处理（播前土表处\n理、播前混土处理）；② 播后苗前土壤处理（最常用，如玉米田播后苗前土壤处理）；③ 苗后土壤处理。","origLen":99},{"id":"weed-s147","k":"名词解释","q":"茎叶处理法","core":"茎叶处理法：把除草剂喷洒在作物和杂草的茎叶上。分；① 播前茎叶处理（作物播种前处理已发生杂草，多用于免 耕田和一年多熟地区）；② 生育期茎叶处理（作物出苗后使用，对除草剂选择性要求高）","kw":["茎叶处理法","① 播前茎叶处理（作物播种…","② 生育期茎叶处理（作物出…"],"why":"","orig":"茎叶处理法：把除草剂喷洒在作物和杂草的茎叶上。分 ① 播前茎叶处理（作物播种前处理已发生杂草，多用于免\n耕田和一年多熟地区）；② 生育期茎叶处理（作物出苗后使用，对除草剂选择性要求高）。","origLen":93},{"id":"weed-s148","k":"名词解释","q":"影响除草剂药效与引起药害的因素","core":"三类因素：；① 土壤因素——土壤质地与有机质含量（影响吸附性与淋溶性；有机质高的黏性土壤吸附除…；② 气象因素——温度、光 照、湿度、风、雨；③ 人为因素——气象和环境条件不适宜、超范围使用除草剂、施药时期/剂量/方法不正确…","kw":["三类因素","① 土壤因素——土壤质地与…","② 气象因素——温度、光…","③ 人为因素——气象和环境…"],"why":"","orig":"三类因素：① 土壤因素——土壤质地与有机质含量（影响吸附性与淋溶性；有机质高的黏性土壤吸附除草剂量\n多、淋溶性小）、土壤水分（含水量越大被溶解吸附到水中的除草剂越多，杂草吸收越充分，反之防效下降甚至\n失防）、土壤微生物（除草剂不可避免被降解，大多数降解产物无活性或活性很低）；② 气象因素——温度、光\n照、湿度、风、雨；③ 人为因素——气象和环境条件不适宜、超范围使用除草剂、施药时期/剂量/方法不正确、\n施药后清洗器具、人为误用、除草剂产品质量低劣、长残留除草剂的残留药害。","origLen":238},{"id":"weed-s149","k":"名词解释","q":"药害的五种典型症状","core":"药害的五种典型症状：；① 接触型药害（二苯醚类、联吡啶类、N-苯基酞酰亚胺类和腈类）；② 致畸型药害（苯 氧羧酸类和苯甲酸类等激素型除草剂）；③ 褪绿型药害（三氮苯类和异噁唑酮类等光合作用抑制剂）；④ 芽期生 长抑制型药害（酰胺类和二硝基苯胺类等土壤处理剂，作物在幼芽出土过程中从…","kw":["药害的五种典型症状","① 接触型药害（二苯醚类、…","② 致畸型药害（苯 氧羧酸…","③ 褪绿型药害（三氮苯类和…","④ 芽期生 长抑制型药害（…","⑤ 苗 期生长抑制型药害（…"],"why":"","orig":"药害的五种典型症状：① 接触型药害（二苯醚类、联吡啶类、N-苯基酞酰亚胺类和腈类）；② 致畸型药害（苯\n氧羧酸类和苯甲酸类等激素型除草剂）；③ 褪绿型药害（三氮苯类和异噁唑酮类等光合作用抑制剂）；④ 芽期生\n长抑制型药害（酰胺类和二硝基苯胺类等土壤处理剂，作物在幼芽出土过程中从所穿过的土层吸收药剂）；⑤ 苗\n期生长抑制型药害（咪唑啉酮类、磺酰脲类、磺酰胺类以及有机磷类和芳氧苯氧丙酸类）。","origLen":195},{"id":"weed-s150","k":"名词解释","q":"四大作用靶标酶（缩写）","core":"中文名 英文缩写 对羟苯基丙酮酸双氧化酶 HPPD 乙酰乳酸合成酶 ALS 乙酰辅…","kw":["中文名 英文缩写 对羟苯基…"],"why":"","orig":"中文名\n英文缩写\n对羟苯基丙酮酸双氧化酶\nHPPD\n乙酰乳酸合成酶\nALS\n乙酰辅酶A羧化酶\nACCase\n原卟啉原氧化酶\nPPO\n5-烯醇丙酮酰莽草酸-3-磷酸合成酶（EPSPS）\nEPSPS","origLen":97},{"id":"weed-s151","k":"名词解释","q":"化学除草剂的五个作用机制大类","core":"五大作用机制：；① 抑制光合作用（抑制光合电子传递链、分流光合电子传递合成、抑制光水解）；② 抑制脂肪酸 合成；③ 抑制氨基酸合成（抑制芳香氨基酸合成、抑制支链氨基酸合成、抑制谷氨酰胺合成）；④ 干扰激素平 衡","kw":["五大作用机制","① 抑制光合作用（抑制光合…","② 抑制脂肪酸 合成","③ 抑制氨基酸合成（抑制芳…","④ 干扰激素平 衡","⑤ 抑制微管与组织发育"],"why":"","orig":"五大作用机制：① 抑制光合作用（抑制光合电子传递链、分流光合电子传递合成、抑制光水解）；② 抑制脂肪酸\n合成；③ 抑制氨基酸合成（抑制芳香氨基酸合成、抑制支链氨基酸合成、抑制谷氨酰胺合成）；④ 干扰激素平\n衡；⑤ 抑制微管与组织发育。","origLen":117},{"id":"weed-s152","k":"名词解释","q":"苯氧羧酸类（激素类）除草剂","core":"苯氧羧酸类：选择性输导型除草剂，多数品种具有较高的茎叶处理活性、兼具土壤封闭效果；作用机理为打破植 物激素平衡，使受害植物扭曲、肿胀等最终导致死亡；主要用于水稻、玉米、小麦等作物防除一年生、多年生阔 叶杂草和部分莎草科杂草；该类为弱酸性、水中溶解性差，生产上通常应用其盐类和酯类衍生物","kw":["苯氧羧酸类","作用机理为打破植 物激素平…","主要用于水稻、玉米、小麦等…","该类为弱酸性、水中溶解性差…"],"why":"","orig":"苯氧羧酸类：选择性输导型除草剂，多数品种具有较高的茎叶处理活性、兼具土壤封闭效果；作用机理为打破植\n物激素平衡，使受害植物扭曲、肿胀等最终导致死亡；主要用于水稻、玉米、小麦等作物防除一年生、多年生阔\n叶杂草和部分莎草科杂草；该类为弱酸性、水中溶解性差，生产上通常应用其盐类和酯类衍生物。","origLen":143},{"id":"weed-s153","k":"名词解释","q":"芳氧苯氧丙酸类","core":"芳氧苯氧丙酸类：均具有输导性，以茎叶处理为主；为脂肪酸合成抑制剂，靶标为乙酰辅酶A羧化酶 （ACCase）；多用于阔叶作物田，少数品种可用于水稻和小麦田，防除一年生和多年生禾本科杂草；具有旋光活 性，R 体为主效体，商品化制剂均为其酯类衍生物而非酸","kw":["芳氧苯氧丙酸类","为脂肪酸合成抑制剂，靶标为…","多用于阔叶作物田，少数品种…","具有旋光活 性，R 体为主…"],"why":"","orig":"芳氧苯氧丙酸类：均具有输导性，以茎叶处理为主；为脂肪酸合成抑制剂，靶标为乙酰辅酶A羧化酶\n（ACCase）；多用于阔叶作物田，少数品种可用于水稻和小麦田，防除一年生和多年生禾本科杂草；具有旋光活\n性，R 体为主效体，商品化制剂均为其酯类衍生物而非酸。","origLen":125},{"id":"weed-s154","k":"名词解释","q":"环己烯酮类","core":"环己烯酮类：选择性输导型茎叶处理剂；主要用在阔叶作物田防除禾本科杂草；与芳氧苯氧丙酸酯类类似，作用\n于乙酰辅酶A羧化酶、抑制脂肪酸的合成，但二者交互抗性极低。","kw":["环己烯酮类","主要用在阔叶作物田防除禾本…","与芳氧苯氧丙酸酯类类似，作…"],"why":"","orig":"环己烯酮类：选择性输导型茎叶处理剂；主要用在阔叶作物田防除禾本科杂草；与芳氧苯氧丙酸酯类类似，作用\n于乙酰辅酶A羧化酶、抑制脂肪酸的合成，但二者交互抗性极低。","origLen":79},{"id":"weed-s155","k":"名词解释","q":"二硝基苯胺类","core":"二硝基苯胺类：选择性触杀型土壤处理剂，通过胚芽鞘和胚轴吸收药剂，对已出土杂草无效；对一年生禾本科杂 草高效，同时可防除部分一年生阔叶杂草；易挥发和光解（氟乐灵挥发、光解性更强）；作用机制为结合到微管 蛋白上，抑制细胞有丝分裂","kw":["二硝基苯胺类","对一年生禾本科杂 草高效，…","易挥发和光解（氟乐灵挥发、…","作用机制为结合到微管 蛋白…"],"why":"","orig":"二硝基苯胺类：选择性触杀型土壤处理剂，通过胚芽鞘和胚轴吸收药剂，对已出土杂草无效；对一年生禾本科杂\n草高效，同时可防除部分一年生阔叶杂草；易挥发和光解（氟乐灵挥发、光解性更强）；作用机制为结合到微管\n蛋白上，抑制细胞有丝分裂。","origLen":113},{"id":"weed-s156","k":"名词解释","q":"酰胺类","core":"酰胺类：选择性输导型除草剂，多数品种为土壤处理剂，部分品种只能进行茎叶处理（敌稗）；主要防除一年生 禾本科杂草，对阔叶杂草防效较差；氯乙酰胺类抑制脂肪酸、蛋白质生物合成，敌稗抑制光合系统Ⅱ电子传递及 RNA、蛋白质…","kw":["酰胺类","主要防除一年生 禾本科杂草…","氯乙酰胺类抑制脂肪酸、蛋白…"],"why":"","orig":"酰胺类：选择性输导型除草剂，多数品种为土壤处理剂，部分品种只能进行茎叶处理（敌稗）；主要防除一年生\n禾本科杂草，对阔叶杂草防效较差；氯乙酰胺类抑制脂肪酸、蛋白质生物合成，敌稗抑制光合系统Ⅱ电子传递及\nRNA、蛋白质合成。","origLen":110},{"id":"weed-s157","k":"名词解释","q":"取代脲类","core":"取代脲类：选择性输导型除草剂，主要通过杂草根部吸收，土壤中残留期长；主要作苗前土壤处理剂，防除一年 生杂草，对阔叶杂草活性高于对禾本科杂草的活性；抑制光合作用系统Ⅱ（PS Ⅱ）的电子传递，从而抑制光合作 用","kw":["取代脲类","主要作苗前土壤处理剂，防除…","抑制光合作用系统Ⅱ（PS…"],"why":"","orig":"取代脲类：选择性输导型除草剂，主要通过杂草根部吸收，土壤中残留期长；主要作苗前土壤处理剂，防除一年\n生杂草，对阔叶杂草活性高于对禾本科杂草的活性；抑制光合作用系统Ⅱ（PS Ⅱ）的电子传递，从而抑制光合作\n用。","origLen":104},{"id":"weed-s158","k":"名词解释","q":"二苯醚类","core":"二苯醚类：多数品种为触杀型除草剂，可被植物吸收但传导性差；防除一年生杂草和种子繁殖多年生杂草，多数 品种防除阔叶杂草优于禾本科杂草；作用机制是抑制叶绿素的合成，其靶标酶为原卟啉原氧化酶（PPO）","kw":["二苯醚类","防除一年生杂草和种子繁殖多…","作用机制是抑制叶绿素的合成…"],"why":"","orig":"二苯醚类：多数品种为触杀型除草剂，可被植物吸收但传导性差；防除一年生杂草和种子繁殖多年生杂草，多数\n品种防除阔叶杂草优于禾本科杂草；作用机制是抑制叶绿素的合成，其靶标酶为原卟啉原氧化酶（PPO）。","origLen":98},{"id":"weed-s159","k":"名词解释","q":"N-苯基肽亚胺类","core":"N-苯基肽亚胺类：为触杀型除草剂，可被植物幼芽和叶片吸收，在环境中易降解；作用机制是抑制叶绿素的合\n成，靶标酶为原卟啉原氧化酶（PPO）。","kw":["N-苯基肽亚胺类","作用机制是抑制叶绿素的合…"],"why":"","orig":"N-苯基肽亚胺类：为触杀型除草剂，可被植物幼芽和叶片吸收，在环境中易降解；作用机制是抑制叶绿素的合\n成，靶标酶为原卟啉原氧化酶（PPO）。","origLen":69},{"id":"weed-s160","k":"名词解释","q":"硫代氨基甲酸酯类","core":"硫代氨基甲酸酯类：抑制细胞分裂与伸长，使幼芽、根生长受抑制；主要作土壤处理剂，在播前或播后苗前施\n用；防除一年生禾本科杂草及部分阔叶杂草的幼芽和幼苗，对成株杂草防效差。","kw":["硫代氨基甲酸酯类","主要作土壤处理剂，在播前或…","防除一年生禾本科杂草及部分…"],"why":"","orig":"硫代氨基甲酸酯类：抑制细胞分裂与伸长，使幼芽、根生长受抑制；主要作土壤处理剂，在播前或播后苗前施\n用；防除一年生禾本科杂草及部分阔叶杂草的幼芽和幼苗，对成株杂草防效差。","origLen":84},{"id":"weed-s161","k":"名词解释","q":"有机磷类","core":"有机磷类：选择性较差，往往作为灭生性除草剂而用于林业、果园、非耕地及免耕田；杀草谱较广，一些品种如\n草甘膦不仅能防除一年生杂草，还能防除多年生杂草。","kw":["有机磷类","杀草谱较广，一些品种如 草…"],"why":"","orig":"有机磷类：选择性较差，往往作为灭生性除草剂而用于林业、果园、非耕地及免耕田；杀草谱较广，一些品种如\n草甘膦不仅能防除一年生杂草，还能防除多年生杂草。","origLen":74},{"id":"weed-s162","k":"名词解释","q":"磺酰脲类","core":"磺酰脲类：所有品种都能防除阔叶杂草，部分品种还可防除禾本科或莎草科杂草；多数品种既可进行土壤处理也 可进行茎叶处理；作用机制为抑制乙酰乳酸合成酶（ALS）活性，阻碍支链氨基酸的合成","kw":["磺酰脲类","多数品种既可进行土壤处理也…","作用机制为抑制乙酰乳酸合成…"],"why":"","orig":"磺酰脲类：所有品种都能防除阔叶杂草，部分品种还可防除禾本科或莎草科杂草；多数品种既可进行土壤处理也\n可进行茎叶处理；作用机制为抑制乙酰乳酸合成酶（ALS）活性，阻碍支链氨基酸的合成。","origLen":91},{"id":"weed-s163","k":"名词解释","q":"磺酰胺类","core":"磺酰胺类：所有品种都能防除阔叶杂草，部分品种还可防除禾本科杂草；作用靶标为乙酰乳酸合成酶（ALS），\n可阻碍支链氨基酸的合成，使敏感植物生长受抑制进而死亡。","kw":["磺酰胺类","作用靶标为乙酰乳酸合成酶（…"],"why":"","orig":"磺酰胺类：所有品种都能防除阔叶杂草，部分品种还可防除禾本科杂草；作用靶标为乙酰乳酸合成酶（ALS），\n可阻碍支链氨基酸的合成，使敏感植物生长受抑制进而死亡。","origLen":78},{"id":"weed-s164","k":"名词解释","q":"咪唑啉酮类","core":"咪唑啉酮类：具有杀草谱广、选择性强、活性高等优点；可被植物的叶片和根系吸收，在木质部与韧皮部内传\n导，作用机理为抑制乙酰乳酸合成酶。","kw":["咪唑啉酮类","可被植物的叶片和根系吸收，…"],"why":"","orig":"咪唑啉酮类：具有杀草谱广、选择性强、活性高等优点；可被植物的叶片和根系吸收，在木质部与韧皮部内传\n导，作用机理为抑制乙酰乳酸合成酶。","origLen":66},{"id":"weed-s165","k":"名词解释","q":"嘧啶水杨酸类","core":"嘧啶水杨酸类：作用靶标为乙酰乳酸合成酶（ALS）；在土壤中残留期短，对后茬作物安全。","kw":["嘧啶水杨酸类","在土壤中残留期短，对后茬作…"],"why":"","orig":"嘧啶水杨酸类：作用靶标为乙酰乳酸合成酶（ALS）；在土壤中残留期短，对后茬作物安全。","origLen":42},{"id":"weed-s166","k":"名词解释","q":"三氮苯类","core":"三氮苯类：属于选择性输导型土壤处理剂，也可茎叶喷雾；主防一年生杂草，对阔叶杂草效果好于禾本科的，对 一些多年生阔叶杂草的生长也有抑制作用；抑制植物光合作用中的电子传递，作用靶标酶是光系统Ⅱ（PS Ⅱ）中 的 QB，抑制电…","kw":["三氮苯类","主防一年生杂草，对阔叶杂草…","抑制植物光合作用中的电子传…"],"why":"","orig":"三氮苯类：属于选择性输导型土壤处理剂，也可茎叶喷雾；主防一年生杂草，对阔叶杂草效果好于禾本科的，对\n一些多年生阔叶杂草的生长也有抑制作用；抑制植物光合作用中的电子传递，作用靶标酶是光系统Ⅱ（PS Ⅱ）中\n的 QB，抑制电子从 QA 到 QB。","origLen":121},{"id":"weed-s167","k":"名词解释","q":"腈类","core":"腈类：分两种——敌草腈主要活性基团是氰基，土壤处理剂，根吸收、茎叶传导，抑制细胞分…；溴苯腈/碘苯腈主要活性基团是氰基，生产上常使用其辛酸酯，为触杀性茎叶处理剂、光合磷…","kw":["腈类","溴苯腈/碘苯腈主要活性基团…"],"why":"","orig":"腈类：分两种——敌草腈主要活性基团是氰基，土壤处理剂，根吸收、茎叶传导，抑制细胞分裂和蛋白合成，防\n治禾本科杂草；溴苯腈/碘苯腈主要活性基团是氰基，生产上常使用其辛酸酯，为触杀性茎叶处理剂、光合磷酸化\n解偶联剂，抑制光合、呼吸作用和蛋白质合成，防治阔叶杂草。","origLen":129},{"id":"weed-s168","k":"名词解释","q":"联吡啶类","core":"联吡啶类：均为触杀型的灭生性茎叶处理剂，敌草快常用于棉花、马铃薯等催枯；可被土壤胶体迅速、强烈吸 附，无土壤处理活性，可用于免耕田；作用机制为抑制光合作用系统Ⅰ（PS Ⅰ），活性发挥需要光照","kw":["联吡啶类","可被土壤胶体迅速、强烈吸…","作用机制为抑制光合作用系统…"],"why":"","orig":"联吡啶类：均为触杀型的灭生性茎叶处理剂，敌草快常用于棉花、马铃薯等催枯；可被土壤胶体迅速、强烈吸\n附，无土壤处理活性，可用于免耕田；作用机制为抑制光合作用系统Ⅰ（PS Ⅰ），活性发挥需要光照。","origLen":96},{"id":"weed-s169","k":"名词解释","q":"三酮类","core":"三酮类：植物根系和叶片吸收，具传导性，兼具茎叶处理和土壤处理活性；作用机制为抑制对羟苯基丙酮酸双氧 化酶（HPPD）活性，干扰质体醌的生物合成，使敏…；易被微生物降解、土壤中残留期短，对 后茬作物安全","kw":["三酮类","作用机制为抑制对羟苯基丙酮…","易被微生物降解、土壤中残留…"],"why":"","orig":"三酮类：植物根系和叶片吸收，具传导性，兼具茎叶处理和土壤处理活性；作用机制为抑制对羟苯基丙酮酸双氧\n化酶（HPPD）活性，干扰质体醌的生物合成，使敏感植物产生白化症状；易被微生物降解、土壤中残留期短，对\n后茬作物安全。","origLen":109},{"id":"weed-s170","k":"名词解释","q":"吡唑类","core":"吡唑类：作用靶标为对羟苯基丙酮酸双氧化酶（HPPD）；生物活性高、杀草谱广、毒性低、易降解。","kw":["吡唑类","生物活性高、杀草谱广、毒性…"],"why":"","orig":"吡唑类：作用靶标为对羟苯基丙酮酸双氧化酶（HPPD）；生物活性高、杀草谱广、毒性低、易降解。","origLen":46},{"id":"weed-s171","k":"名词解释","q":"敌稗（选择性原理）","core":"敌稗：酰胺类的特殊品种，只能茎叶处理；其选择性为生化选择性（钝化反应差异）——水稻叶中酰胺水解酶活 性较高，能迅速水解钝…；稗草酰胺水解酶活性很低，难以分解钝化敌稗，故仍能 维持敌稗的毒性","kw":["敌稗","其选择性为生化选择性（钝化…","稗草酰胺水解酶活性很低，难…"],"why":"","orig":"敌稗：酰胺类的特殊品种，只能茎叶处理；其选择性为生化选择性（钝化反应差异）——水稻叶中酰胺水解酶活\n性较高，能迅速水解钝化敌稗生成 3,4-二氯苯胺和丙酸；稗草酰胺水解酶活性很低，难以分解钝化敌稗，故仍能\n维持敌稗的毒性。","origLen":111},{"id":"weed-s172","k":"名词解释","q":"精喹禾灵（精禾草克）","core":"精喹禾灵：芳氧苯氧丙酸类；防稗草、马唐、狗尾草、牛筋草、千金子、野黍等禾本科杂草；用于大豆、花生、 棉花、大白菜、油菜等阔叶作物田；茎叶喷雾；禾本科作物对它很敏感，注意防止漂移药害","kw":["精喹禾灵","防稗草、马唐、狗尾草、牛筋…","用于大豆、花生、 棉花、大…","茎叶喷雾","禾本科作物对它很敏感，注意…"],"why":"","orig":"精喹禾灵：芳氧苯氧丙酸类；防稗草、马唐、狗尾草、牛筋草、千金子、野黍等禾本科杂草；用于大豆、花生、\n棉花、大白菜、油菜等阔叶作物田；茎叶喷雾；禾本科作物对它很敏感，注意防止漂移药害。","origLen":91},{"id":"weed-s173","k":"名词解释","q":"草甘膦（农达）","core":"草甘膦：有机磷类灭生性除草剂，作用靶标为 EPSPS；杀草谱广、可杀死多年生杂草；内吸传导、作用速度慢 （这是其区别于草铵膦的关键特点）；用于果园、茶园、桑园、林木、免耕田、非耕地；茎叶喷雾","kw":["草甘膦","杀草谱广、可杀死多年生杂草","内吸传导、作用速度慢 （这…","用于果园、茶园、桑园、林木…","茎叶喷雾","玉米、棉花 等生长期使用应…"],"why":"","orig":"草甘膦：有机磷类灭生性除草剂，作用靶标为 EPSPS；杀草谱广、可杀死多年生杂草；内吸传导、作用速度慢\n（这是其区别于草铵膦的关键特点）；用于果园、茶园、桑园、林木、免耕田、非耕地；茎叶喷雾；玉米、棉花\n等生长期使用应定向喷雾，防除香附子等多年生恶性杂草在药后 1 个月再施 1 次药。","origLen":143},{"id":"weed-s174","k":"名词解释","q":"草铵膦","core":"草铵膦：有机磷类灭生性除草剂，作用靶标为谷氨酰胺合成酶；杀草谱广但作用速度快，属触杀型、不能杀死多\n年生杂草（与草甘膦的关键区别）；用于果园、茶园、桑园、非耕地、豇豆田等。","kw":["草铵膦","杀草谱广但作用速度快，属触…","用于果园、茶园、桑园、非耕…"],"why":"","orig":"草铵膦：有机磷类灭生性除草剂，作用靶标为谷氨酰胺合成酶；杀草谱广但作用速度快，属触杀型、不能杀死多\n年生杂草（与草甘膦的关键区别）；用于果园、茶园、桑园、非耕地、豇豆田等。","origLen":86},{"id":"weed-s175","k":"名词解释","q":"百草枯（克无踪）","core":"百草枯：联吡啶类，触杀型灭生性茎叶处理剂，抑制光合作用系统Ⅰ；防除一年生及多年生杂草地上部分，对莎 草科杂草防效差；国内已禁用，仅供出口；对人高毒、无特效解药，避免误服；喷药时定向喷雾，避免产生漂移 药害","kw":["百草枯","防除一年生及多年生杂草地上…","国内已禁用，仅供出口","对人高毒、无特效解药，避免…","喷药时定向喷雾，避免产生漂…"],"why":"","orig":"百草枯：联吡啶类，触杀型灭生性茎叶处理剂，抑制光合作用系统Ⅰ。防除一年生及多年生杂草地上部分，对莎\n草科杂草防效差。国内已禁用，仅供出口；对人高毒、无特效解药，避免误服；喷药时定向喷雾，避免产生漂移\n药害。","origLen":103},{"id":"weed-s191","k":"简答","q":"除草剂的选择性是如何实现的？","core":"1. 位差选择性：；① 土壤位差——利用作物和杂草种子/根系在土壤中位置不同；② 空间位差——用定向喷雾或 保护性喷雾；2. 时差选择性：利用作物与杂草发芽及出苗期早晚的差异；3. 形态选择性：利用作物与杂草在叶形、 叶表面结构等形态上的差异","kw":["1. 位差选择性","① 土壤位差——利用作物和…","② 空间位差——用定向喷雾…","2. 时差选择性","3. 形态选择性","4. 生理选择性"],"why":"","orig":"1. 位差选择性：① 土壤位差——利用作物和杂草种子/根系在土壤中位置不同；② 空间位差——用定向喷雾或\n保护性喷雾。 2. 时差选择性：利用作物与杂草发芽及出苗期早晚的差异。 3. 形态选择性：利用作物与杂草在叶形、\n叶表面结构等形态上的差异。 4. 生理选择性：① 吸收的差异；② 输导的差异。 5. 生化选择性：① 活化反应差异\n（除草剂在植物体内代谢成为有毒物质）；② 钝化反应差异（除草剂被酶作用钝化失活）。 6. 获得选择性：① 保护\n物质（处理种子）；② 安全剂（提高药剂对作物的安全性）。 7. 此外还有转基因抗除草剂作物（抗草甘膦大豆、抗\nACCase 水稻、抗 ALS 水稻金粳 818、抗咪唑啉酮玉米、抗烯禾啶谷子等）实现\"获得选择性\"。","origLen":330},{"id":"weed-s192","k":"简答","q":"除草剂的分类方式有哪些，对其进行分类有何意义？","core":"1. 分类方式：；① 按施用时间——苗前处理、苗后处理、苗前兼苗后处理；② 按对杂草和作物的选择性——选 择性除草剂、非选择性（灭生性）除草剂；③ 按对不同类型杂草的活性——禾本科、阔叶草、莎草科、广谱型除草 剂；④ 按化学结构——苯氧羧酸类、芳氧苯氧丙酸酯类、二硝基苯胺类、三氮苯类、酰胺类、取…","kw":["1. 分类方式","① 按施用时间——苗前处理…","② 按对杂草和作物的选择性…","③ 按对不同类型杂草的活性…","④ 按化学结构——苯氧羧酸…","2. 意义"],"why":"","orig":"1. 分类方式：① 按施用时间——苗前处理、苗后处理、苗前兼苗后处理；② 按对杂草和作物的选择性——选\n择性除草剂、非选择性（灭生性）除草剂；③ 按对不同类型杂草的活性——禾本科、阔叶草、莎草科、广谱型除草\n剂；④ 按化学结构——苯氧羧酸类、芳氧苯氧丙酸酯类、二硝基苯胺类、三氮苯类、酰胺类、取代脲类、磺酰脲\n类、二苯醚类、N-苯基肽亚胺类、硫代氨基甲酸酯类、有机磷类、联吡啶类、咪唑啉酮类、环己烯酮类、其它类共\n15 类。 2. 意义：有助于除草剂的科学管理、合理使用、复配增效及抗性治理；便于按靶标选择、避免交互抗性、便\n于轮换用药延缓抗性。","origLen":273},{"id":"weed-s193","k":"简答","q":"举例说明如何利用位差法实现除草剂的选择性？","core":"1. 土壤位差选择性：利用作物和杂草的种子或根系在土壤中位置的不同，施用除草剂后使…；2. 空间位差选择性：在行距较宽且作物与杂草有一定高度比的作物田或果园等，用定向喷…","kw":["1. 土壤位差选择性","2. 空间位差选择性"],"why":"","orig":"1. 土壤位差选择性：利用作物和杂草的种子或根系在土壤中位置的不同，施用除草剂后使杂草种子或根系接触\n药剂、而作物种子或根系不接触土壤药剂。例：播后苗前土壤处理法用乙草胺防除大豆田杂草（杂草种子集中在表层\n萌发层，作物种子/根系在药层之下）；深根作物生育期处理法用西玛津防果园杂草。成功与否受土壤墒情、覆土厚\n度、温度、降水影响。 2. 空间位差选择性：在行距较宽且作物与杂草有一定高度比的作物田或果园等，用定向喷雾\n或保护性喷雾，使药液接触不到作物或仅喷到非药害部位。例：果园、棉田应用百草枯、草甘膦防除杂草。","origLen":256},{"id":"weed-s194","k":"简答","q":"草甘膦和草铵膦的区别？","core":"1. 相同：均为灭生性除草剂，均为茎叶处理剂；2. 不同：；① 作用方式与靶标不同——草甘膦作用于 EPSPS （草甘膦的靶标），草铵膦作用于…；② 除草速度不同——草铵膦快、草甘膦慢；③ 传导方式不同 ——草甘膦内吸、草铵膦触杀","kw":["1. 相同","2. 不同","① 作用方式与靶标不同——…","② 除草速度不同——草铵膦…","③ 传导方式不同 ——草甘…","④ 杀草范围不同——草甘膦…"],"why":"","orig":"1. 相同：均为灭生性除草剂，均为茎叶处理剂。 2. 不同：① 作用方式与靶标不同——草甘膦作用于 EPSPS\n（草甘膦的靶标），草铵膦作用于谷氨酰胺合成酶；② 除草速度不同——草铵膦快、草甘膦慢；③ 传导方式不同\n——草甘膦内吸、草铵膦触杀；④ 杀草范围不同——草甘膦可杀多年生杂草、草铵膦不能。","origLen":149},{"id":"weed-s195","k":"简答","q":"除草剂的使用方法有哪两类，对药剂自身性质有何要求？","core":"1. 土壤处理法：；① 播前土壤处理（播前土表处理、播前混土处理）；② 播后苗前土壤处理（最常用，如玉米 田播后苗前土壤处理）；③ 苗后土壤处理。用于防除未出苗或正在萌发的杂草，要求药剂在土壤中有足够的稳定性…；2. 茎叶处理法：","kw":["1. 土壤处理法","① 播前土壤处理（播前土表…","② 播后苗前土壤处理（最常…","③ 苗后土壤处理。用于防除…","2. 茎叶处理法","① 播前茎叶处理（作物播种…"],"why":"","orig":"1. 土壤处理法：① 播前土壤处理（播前土表处理、播前混土处理）；② 播后苗前土壤处理（最常用，如玉米\n田播后苗前土壤处理）；③ 苗后土壤处理。用于防除未出苗或正在萌发的杂草，要求药剂在土壤中有足够的稳定性\n和溶解/吸附性，能形成有效药层。 2. 茎叶处理法：① 播前茎叶处理（作物播种前处理已发生杂草，多用于免耕田\n和一年多熟地区）；② 生育期茎叶处理（作物出苗后使用）。要求药剂被杂草叶片吸收并具输导性、有选择性和内\n吸传导能力，且不伤害作物生长点。 3. 实践要点：土壤处理剂要求土壤墒情好（干旱时易失防）；茎叶处理要求打\n齐打早、露水未干前不施、大风天不施、高温干旱时不施。","origLen":291},{"id":"weed-s196","k":"简答","q":"列举影响除草剂药效和引起药害的因素。如何使药效最大化而不发生药害？","core":"1. 环境因素：土壤质地与有机质含量、土壤水分、土壤微生物；温度、光照、湿度、风、雨；2. 人为因素： 气象和环境条件不适宜；超范围使用除草剂；施药时期、剂量和方法不正…；3. 杂草因素：杂草种类、生长阶段（是否处于敏感期）、抗性；4. 作物因 素：作物品种、生育期（2,4-D 类麦类 4 叶期前及拔节后敏感；烟…；5. 措施：","kw":["1. 环境因素","2. 人为因素","3. 杂草因素","4. 作物因 素","5. 措施","① 选择合适时期、剂量和方…"],"why":"","orig":"1. 环境因素：土壤质地与有机质含量、土壤水分、土壤微生物；温度、光照、湿度、风、雨。 2. 人为因素：\n气象和环境条件不适宜；超范围使用除草剂；施药时期、剂量和方法不正确；施药后清洗器具；人为误用；除草剂产\n品质量低劣；长残留除草剂的残留药害。 3. 杂草因素：杂草种类、生长阶段（是否处于敏感期）、抗性。 4. 作物因\n素：作物品种、生育期（2,4-D 类麦类 4 叶期前及拔节后敏感；烟嘧磺隆甜玉米/爆裂玉米/糯玉米/制种田不宜\n用）。 5. 措施：① 选择合适时期、剂量和方法，播后苗前及时封闭、苗后打早打齐；② 避开高温干旱、大风、露水\n未干等不利条件，露水未干前不施药；③ 利用土壤墒情、按时混土（氟乐灵必须立即混土）；④ 轮换与混用不同作\n用机理药剂，延缓抗性；⑤ 安全剂/保护物质配套使用；⑥ 注意后茬安全性（莠去津、异噁草松、甲氧咪草烟、苯磺\n隆等残留长）。","origLen":388},{"id":"weed-s197","k":"简答","q":"ALS 抑制剂与 ACCase（ACCase）抑制剂有何区别？","core":"1. 靶标不同：ALS 为乙酰乳酸合成酶，被抑制后支链氨基酸（缬氨酸、亮氨酸、异亮…；2. 所含化学药剂不同：ALS 抑制剂包括磺酰脲类、磺酰胺 类、咪唑啉酮类和嘧啶水…；3. 杀草谱与安全性：ALS 类 杀草谱以阔叶为主（部分含禾本科、莎草科），ACC…；4. 抗性：环己烯酮类与芳氧苯氧丙酸酯类均作用于 ACCase，但二者交互抗性极低…","kw":["1. 靶标不同","2. 所含化学药剂不同","3. 杀草谱与安全性","4. 抗性"],"why":"","orig":"1. 靶标不同：ALS 为乙酰乳酸合成酶，被抑制后支链氨基酸（缬氨酸、亮氨酸、异亮氨酸）合成受阻；\nACCase 为乙酰辅酶A羧化酶，被抑制后脂肪酸合成受阻。 2. 所含化学药剂不同：ALS 抑制剂包括磺酰脲类、磺酰胺\n类、咪唑啉酮类和嘧啶水杨酸类；ACCase 抑制剂包括芳氧苯氧丙酸类和环己烯酮类。 3. 杀草谱与安全性：ALS 类\n杀草谱以阔叶为主（部分含禾本科、莎草科），ACCase 类专防禾本科杂草、主要用于阔叶作物田与水稻小麦田。 4.\n抗性：环己烯酮类与芳氧苯氧丙酸酯类均作用于 ACCase，但二者交互抗性极低，是抗性治理中轮换用药的重要依\n据。","origLen":282},{"id":"weed-s198","k":"简答","q":"简述单子叶杂草与双子叶杂草在形态上的差异及其对除草剂的耐受性。","core":"1. 单子叶杂草：叶片竖立、狭小，表面蜡质层厚，表面积较小，叶片和茎秆直立，药液易…；2. 双子叶杂草：叶片平伸、面积大，叶 表面蜡质层较薄，药液易在叶面上沉积；幼芽裸…；3. 应用：以 2,4-D 异辛酯为代表的苯氧羧酸类（激素型）除草剂，禾本科杂草叶…","kw":["1. 单子叶杂草","2. 双子叶杂草","3. 应用"],"why":"","orig":"1. 单子叶杂草：叶片竖立、狭小，表面蜡质层厚，表面积较小，叶片和茎秆直立，药液易滚落；顶芽被重重叶\n鞘包围、保护，触杀性除草剂不易伤害分生组织 → 对触杀性药剂耐受性强。 2. 双子叶杂草：叶片平伸、面积大，叶\n表面蜡质层较薄，药液易在叶面上沉积；幼芽裸露，没有叶鞘保护，触杀性药剂能直接伤害分生组织 → 对触杀性药\n剂敏感。 3. 应用：以 2,4-D 异辛酯为代表的苯氧羧酸类（激素型）除草剂，禾本科杂草叶片窄而直立、蜡质层厚，\n药剂沉积量少，生长点被叶鞘保护不易着药，表现为不敏感；阔叶类杂草叶片宽大、表面积大且平铺，蜡质层薄易于\n药剂的沉积和吸收，生长点裸露易着药，表现为敏感。","origLen":294},{"id":"weed-s199","k":"简答","q":"试从形态选择性方面简述 2,4-D 异辛酯防治禾本科杂草和阔叶类杂草的差异。","core":"禾本科杂草叶片窄而直立、蜡质层厚，药剂沉积量少，生长点被叶鞘保护不易着药，表现为对…；阔叶类杂草叶片宽大、表面积大且平铺，蜡质层薄易于药剂的沉积和吸收，生长点裸露易着药…；故 2,4-D 类可安全用于麦田、玉米田防除阔叶杂草","kw":["禾本科杂草叶片窄而直立、蜡…","阔叶类杂草叶片宽大、表面积…","故 2,4-D 类可安全用…"],"why":"","orig":"禾本科杂草叶片窄而直立、蜡质层厚，药剂沉积量少，生长点被叶鞘保护不易着药，表现为对 2,4-D 异辛酯不\n敏感；阔叶类杂草叶片宽大、表面积大且平铺，蜡质层薄易于药剂的沉积和吸收，生长点裸露易着药，表现为对 2,4-\nD 异辛酯敏感。故 2,4-D 类可安全用于麦田、玉米田防除阔叶杂草。","origLen":143},{"id":"weed-s200","k":"简答","q":"HPPD 类除草剂主要有哪几种结构类型？请列举主要代表品种并简述其如何杀死杂草。","core":"1. 结构类型：三酮类、吡唑类、异噁唑类、磺酰胺类；2. 代表品种：硝磺草酮（甲基磺草酮）、苯唑草酮、苯 吡唑草酮（苞卫）、异噁唑草酮…；3. 杀草机理：抑制对羟苯基丙酮 酸双氧化酶（HPPD）活性，干扰质体醌和类胡萝卜…","kw":["1. 结构类型","2. 代表品种","3. 杀草机理"],"why":"","orig":"1. 结构类型：三酮类、吡唑类、异噁唑类、磺酰胺类。 2. 代表品种：硝磺草酮（甲基磺草酮）、苯唑草酮、苯\n吡唑草酮（苞卫）、异噁唑草酮（爱玉优）、双环酮、双环磺草酮、三唑磺草酮。 3. 杀草机理：抑制对羟苯基丙酮\n酸双氧化酶（HPPD）活性，干扰质体醌和类胡萝卜素合成，导致叶绿素降解，杂草白化死亡。","origLen":151},{"id":"weed-s201","k":"简答","q":"常用 ACCase（ACCase）类除草剂主要有哪两种结构类型？请列举主要代表品种并简述其杀草机理。","core":"1. 两种结构类型：芳氧苯氧丙酸类和环己烯酮类；2. 代表品种：芳氧苯氧丙酸类——精喹禾灵（精禾草克）、 氟吡甲禾灵、高效氟吡甲禾…；3. 杀草机理：抑制乙酰辅酶A羧化酶（ACCase）活性，使脂肪酸的合成受 阻，导…","kw":["1. 两种结构类型","2. 代表品种","3. 杀草机理"],"why":"","orig":"1. 两种结构类型：芳氧苯氧丙酸类和环己烯酮类。 2. 代表品种：芳氧苯氧丙酸类——精喹禾灵（精禾草克）、\n氟吡甲禾灵、高效氟吡甲禾灵、精吡氟禾草灵、精噁唑禾草灵（威霸/骠马）、炔草酯、唑啉草酯；环己烯酮类——\n烯草酮（收乐通）、烯禾啶（拿捕净）。 3. 杀草机理：抑制乙酰辅酶A羧化酶（ACCase）活性，使脂肪酸的合成受\n阻，导致杂草死亡。","origLen":172},{"id":"weed-s202","k":"简答","q":"PPO 抑制剂类除草剂有哪些具体种类？这一类除草剂是如何杀死杂草的？","core":"1. 具体种类：二苯醚类、N-苯基邻苯二甲酰亚胺类（N-苯基肽亚胺类）、腈类中的溴…；2. 杀草机理：抑制原卟啉原氧 化酶（PPO），导致杂草体内活性氧积累、破坏细胞膜…","kw":["1. 具体种类","2. 杀草机理"],"why":"","orig":"1. 具体种类：二苯醚类、N-苯基邻苯二甲酰亚胺类（N-苯基肽亚胺类）、腈类中的溴/碘苯腈（辛酰溴苯\n腈）；代表品种：乙氧氟草醚（果尔）、乙羧氟草醚（阔锄）、氟磺胺草醚（虎威）、乳氟禾草灵、三氟羧草醚、氟\n烯草酸、丙炔氟草胺（速收）、噁草酮（农思它/噁草灵）、丙炔噁草酮（稻思达）。 2. 杀草机理：抑制原卟啉原氧\n化酶（PPO），导致杂草体内活性氧积累、破坏细胞膜，使杂草死亡（典型症状为接触型药害）。噁草酮除草活性发\n挥需光照。","origLen":216},{"id":"weed-s203","k":"简答","q":"ACCase（ACCase）抑制剂类除草剂有哪些具体种类，这一类除草剂是如何杀死杂草的？","core":"1. 具体种类：芳氧苯氧丙酸类、环己烯酮类等（代表品种同第 11 题）。 2. 杀草机理：通过抑制乙酰辅酶A羧\n化酶（ACCase）的活性，阻碍脂肪酸合成，导致杂草死亡。","kw":["1. 具体种类","2. 杀草机理"],"why":"","orig":"1. 具体种类：芳氧苯氧丙酸类、环己烯酮类等（代表品种同第 11 题）。 2. 杀草机理：通过抑制乙酰辅酶A羧\n化酶（ACCase）的活性，阻碍脂肪酸合成，导致杂草死亡。","origLen":85},{"id":"weed-s204","k":"论述","q":"试论述化学除草剂在防除农田杂草中的现状与发展趋势。","core":"1. 现状：化学除草剂使用广泛、效果高效、节省人工，是现代除草的最主要方式；但面临…；① 杂 草抗药性（长期单一使用导致抗性杂草肆虐，如五氟磺草胺抗性发展快、稗草对 A…；② 环境污染 （百草枯对人高毒无特效解药，国内已禁用仅供出口；多数药剂对鱼类、水生…；③ 药害（超范围使用、 施药方法不当、后茬残留药害）；2. 发展趋势：","kw":["1. 现状","① 杂 草抗药性（长期单一…","② 环境污染 （百草枯对人…","③ 药害（超范围使用、 施…","2. 发展趋势","① 开发高效低毒、环境友好…"],"why":"","orig":"1. 现状：化学除草剂使用广泛、效果高效、节省人工，是现代除草的最主要方式；但面临三大问题——① 杂\n草抗药性（长期单一使用导致抗性杂草肆虐，如五氟磺草胺抗性发展快、稗草对 ALS 类抗性加重）；② 环境污染\n（百草枯对人高毒无特效解药，国内已禁用仅供出口；多数药剂对鱼类、水生生物有毒）；③ 药害（超范围使用、\n施药方法不当、后茬残留药害）。 2. 发展趋势：① 开发高效低毒、环境友好型除草剂（易降解、低毒、高选择性，\n如三酮类、吡唑类）；② 研发抗性治理技术（轮换与混用不同作用机理、安全剂使用、监测抗性）；③ 结合生物防\n治等综合措施，走综合防治道路；④ 发展转基因抗除草剂作物（抗草甘膦大豆、抗 ACCE 水稻、抗 ALS 水稻金粳\n818、抗烯禾啶谷子）。","origLen":334},{"id":"weed-s205","k":"论述","q":"试论述化学除草剂如何实现对作物和杂草之间的选择性。","core":"1. 利用形态选择性（单、双子叶植物在叶片形态、生长点保护上的差异）；2. 利用生理选择性（吸收差异、 输导差异）；3. 利用生化选择性（活化反应差异、钝化反应差异，如莠去津在玉米体内被 3 种反应…；4. 利用位差选择性（土壤位差、空间位差）；5. 利用时差选择性（播前、播后苗前、苗后 不同时期）","kw":["1. 利用形态选择性（单、…","2. 利用生理选择性（吸收…","3. 利用生化选择性（活化…","4. 利用位差选择性（土壤…","5. 利用时差选择性（播前…","6. 结合安全剂、保护物质…"],"why":"","orig":"1. 利用形态选择性（单、双子叶植物在叶片形态、生长点保护上的差异）。 2. 利用生理选择性（吸收差异、\n输导差异）。 3. 利用生化选择性（活化反应差异、钝化反应差异，如莠去津在玉米体内被 3 种反应钝化、敌稗被水\n稻酰胺水解酶水解）。 4. 利用位差选择性（土壤位差、空间位差）。 5. 利用时差选择性（播前、播后苗前、苗后\n不同时期）。 6. 结合安全剂、保护物质提高药剂对作物的安全性（骠马含解马）。 7. 培育转基因抗除草剂作物。\n8. 上述可单用或组合使用，实际生产中常\"以生态/农业防治创造条件 + 生理生化选择为主 + 安全剂/抗性作物为辅\"。","origLen":280},{"id":"weed-s206","k":"论述","q":"试从除草剂的作用机理论述除草剂如何杀死杂草。","core":"1. 抑制光合作用：抑制光合电子传递链、分流光合电子传递合成、抑制光水解（三氮苯类…；2. 抑制脂肪酸合成： 芳氧苯氧丙酸类和环己烯酮类抑制乙酰辅酶A羧化酶（ACCas…；3. 抑制氨基酸合成：抑制芳香 族氨基酸合成（草甘膦，靶标 EPSPS）；抑制支链…；4. 干扰激素平衡：苯氧羧酸类（2,4-D、2 甲 4 氯）、二氯喹啉酸、氯 氟吡…；5. 抑制微管与组织发育：二硝基苯胺类 （氟乐灵、二甲戊灵、地乐胺）结合到微管蛋白…","kw":["1. 抑制光合作用","2. 抑制脂肪酸合成","3. 抑制氨基酸合成","4. 干扰激素平衡","5. 抑制微管与组织发育","6. 补充"],"why":"","orig":"1. 抑制光合作用：抑制光合电子传递链、分流光合电子传递合成、抑制光水解（三氮苯类抑制 PS Ⅱ 中 QB、\n取代脲类抑制 PS Ⅱ 电子传递、联吡啶类抑制 PS Ⅰ、敌草腈及溴/碘苯腈影响光合磷酸化）。 2. 抑制脂肪酸合成：\n芳氧苯氧丙酸类和环己烯酮类抑制乙酰辅酶A羧化酶（ACCase），阻断脂肪酸合成。 3. 抑制氨基酸合成：抑制芳香\n族氨基酸合成（草甘膦，靶标 EPSPS）；抑制支链氨基酸合成（磺酰脲类、磺酰胺类、咪唑啉酮类、嘧啶水杨酸类，\n靶标 ALS）；抑制谷氨酰胺合成（草铵膦）。 4. 干扰激素平衡：苯氧羧酸类（2,4-D、2 甲 4 氯）、二氯喹啉酸、氯\n氟吡氧乙酸、氯氟吡啶酯、麦草畏等激素类似物，使作物产生致畸型药害。 5. 抑制微管与组织发育：二硝基苯胺类\n（氟乐灵、二甲戊灵、地乐胺）结合到微管蛋白上，抑制细胞有丝分裂；硫代氨基甲酸酯类抑制细胞分裂与伸长。 6.\n补充：HPPD 类（三酮类、吡唑类）抑制质体醌合成使杂草白化；PPO 类（二苯醚类、N-苯基肽亚胺类、噁草酮\n类）积累活性氧破坏细胞膜；异噁草松抑制 DOXP，阻碍胡萝卜素和叶绿素的生物合成。\n八、除草剂分类与品种总表\n8.1 十九个化学结构类别的靶标与作用机理\n类别\n作用靶标\n作用机理\n剂型/使用特点\n苯氧羧酸\n类\n植物激素平衡\n打破植物激素平衡，使受害植\n物扭曲、肿胀等最终死亡\n选择性输导型，茎叶为主兼土壤封闭；\n弱酸性，用盐类和酯类衍生物\n芳氧苯氧\n丙酸类\nACCase\n脂肪酸合成抑制剂\n输导性，茎叶处理为主；R 体为主效\n体，商品化均为酯类衍生物\n环己烯酮\n类\nACCase\n抑制脂肪酸合成\n选择性输导型茎叶处理剂；与芳氧苯氧\n丙酸酯类交互抗性极低\n二硝基苯\n胺类\n微管蛋白\n结合到微管蛋白上，抑制细胞\n有丝分裂\n选择性触杀型土壤处理剂（胚芽鞘、胚\n轴吸收）；易挥发光解\n酰胺类\n氯乙酰胺：脂肪酸/蛋白质生物合成；\n敌稗：PS Ⅱ 电子传递及 RNA、蛋白质\n合成\n同左\n选择性输导型，多为土壤处理剂；主防\n一年生禾本科\n取代脲类\nPS Ⅱ\n抑制光合作用系统Ⅱ电子传递\n主要根部吸收，土壤残留期长，苗前土\n壤处理\n二苯醚类\nPPO\n抑制叶绿素合成\n多为触杀型，传导性差；防阔叶优于禾\n本科\nN-苯基肽\n亚胺类\nPPO\n抑制叶绿素合成\n触杀型，幼芽和叶片吸收，易降解\n硫代氨基\n甲酸酯类\n细胞分裂与伸长\n抑制细胞分裂与伸长，使幼\n芽、根生长受抑制\n主要土壤处理剂（播前或播后苗前），\n对成株杂草防效差\n有机磷类\n草甘膦：EPSPS；草铵膦：谷氨酰胺合\n成酶\n同左\n选择性较差，多作灭生性用于林、果\n园、非耕地、免耕田\n磺酰脲类\nALS\n抑制 ALS 活性，阻碍支链氨基\n酸合成\n土壤、茎叶均可；防阔叶为主\n磺酰胺类\nALS\n抑制 ALS，阻碍支链氨基酸合\n成，敏感植物生长受抑制致死\n茎叶为主\n咪唑啉酮\n类\nALS\n抑制 ALS\n叶片和根系吸收，木质部与韧皮部传导\n嘧啶水杨\n酸类\nALS\n抑制 ALS\n土壤残留期短，对后茬安全\n三氮苯类\nPS Ⅱ 中的 QB\n抑制电子从 QA 到 QB\n选择性输导型土壤处理剂，也可茎叶喷\n雾\n腈类\n敌草腈：细胞分裂与蛋白合成；溴/碘\n苯腈：光合磷酸化解偶联\n同左\n敌草腈土壤处理剂防禾本科；溴/碘苯\n腈辛酸酯为触杀茎叶处理剂防阔叶\n联吡啶类\nPS Ⅰ\n抑制光合作用系统Ⅰ，活性发\n挥需要光照\n触杀型灭生茎叶处理剂；被土壤胶体强\n吸附，无土壤活性\n三酮类\nHPPD\n抑制 HPPD，干扰质体醌生物\n合成，敏感植物白化\n根系和叶片吸收，兼茎叶与土壤处理；\n易降解、对后茬安全\n吡唑类\nHPPD\n抑制 HPPD\n生物活性高、杀草谱广、毒性低、易降\n解\n8.2 常用品种一览表（按类别）\n类别\n通用名\n应用作物\n防治对象\n苯氧羧酸类\n2,4-滴（2,4-D）\n禾谷类、大豆、牧草、草坪、非耕地\n阔叶杂草\n苯氧羧酸类\n2 甲 4 氯（MCPA）\n禾谷类、豌豆、亚麻、牧草、草坪、非耕地\n阔叶杂草\n苯氧羧酸类\n2,4-滴丙酸（dichlorprop）\n非耕地、草坪\n阔叶杂草\n苯氧羧酸类\n2,4-滴丁酸（2,4-DB）\n大豆、花生、豆科牧草\n阔叶杂草\n苯氧羧酸类\n2 甲 4 氯丙酸（mecoprop）\n非耕地\n阔叶杂草\n苯氧羧酸类\n2 甲 4 氯丁酸（MCPB）\n紫花豌豆\n阔叶杂草\n芳氧苯氧丙酸类\n精喹禾灵（quizalofop-P）\n大豆、花生、油菜、棉花、大白菜等\n禾本科杂草\n芳氧苯氧丙酸类\n氟吡甲禾灵（haloxyfop）\n夏大豆\n禾本科杂草\n| 芳氧苯氧丙酸类 | 高效氟吡甲禾灵（haloxyfop-P） | 大豆、花生、油菜、马铃薯、甘蓝、棉花等 | 禾本科杂草 | |\n芳氧苯氧丙酸类 | 精噁唑禾草灵（fenoxaprop-P） | 大豆、小麦、花生、水稻、油菜、棉花等 | 禾本科杂草 | | 芳\n氧苯氧丙酸类 | 精吡氟禾草灵（fluazifop-P） | 大豆、花生、棉花、油菜、甜菜等 | 禾本科杂草 | | 芳氧苯氧丙酸类\n| 氰氟草酯（cyhalofop-butyl） | 水稻 | 禾本科杂草 | | 芳氧苯氧丙酸类 | 炔草酯（clodinafop-propargyl） | 小麦 |\n禾本科杂草 | | 环己烯酮类 | 烯草酮（clethodim） | 大豆、油菜、马铃薯、烟草、绿豆、红小豆等 | 禾本科杂草 | |\n环己烯酮类 | 烯禾啶（sethoxydim） | 大豆、花生、油菜、棉花、亚麻、甜菜等 | 禾本科杂草 | | 二硝基苯胺类 | 氟\n乐灵（trifluralin） | 棉花、大豆、油菜、花生、苜蓿、向日葵、马铃薯等 | 一年生禾本科杂草及藜等小粒种子阔叶\n杂草 | | 二硝基苯胺类 | 地乐胺（butralin） | 大豆、花生、玉米、棉花、西瓜、甜菜、马铃薯、向日葵等 | 一年生\n禾本科杂草及藜等小粒种子阔叶杂草 | | 二硝基苯胺类 | 二甲戊灵（pendimethalin） | 大豆、玉米、花生、棉花、\n蔬菜、烟草、甘蔗 | 一年生禾本科杂草及藜等小粒种子阔叶杂草 | | 酰胺类 | 甲草胺（alachlor） | 棉花、大豆、玉\n米、花生、油菜、甘蔗、番茄等 | 一年生禾本科杂草和小粒种子阔叶杂草 | | 酰胺类 | 乙草胺（acetochlor） | 大\n豆、花生、玉米、甘蔗、油菜等 | 一年生禾本科杂草和小粒种子阔叶杂草 | | 酰胺类 | 异丙甲草胺（metolachlor）\n| 玉米、大豆、花生、棉花、烟草、芝麻、亚麻等 | 一年生禾本科杂草和小粒种子阔叶杂草 | | 酰胺类 | 丙草胺\n（pretilachlor） | 大豆、玉米、花生、甘蓝、水稻等 | 一年生禾本科杂草和小粒种子阔叶杂草 | | 酰胺类 | 丁草胺\n（butachlor） | 水稻 | 一年生禾本科杂草和小粒种子阔叶杂草 | | 酰胺类 | 萘丙酰草胺（napropamide） | 大豆、花\n生、烟草、果菜、叶菜等 | 一年生禾本科杂草和小粒种子阔叶杂草 | | 取代脲类 | 绿麦隆（chlorotoluron） | 小\n麦、大麦、玉米 | 播娘蒿等一年生阔叶杂草 | | 取代脲类 | 异丙隆（isoproturon） | 小麦、水稻、大蒜 | 看麦娘、稻\n槎菜等一年生杂草 | | 取代脲类 | 敌草隆（diuron） | 甘蔗、棉花、非耕地 | 马唐、稗草、龙葵等一年生杂草 | | 二\n苯醚类 | 乙氧氟草醚（oxyfluorfen） | 水稻、棉花、大豆、花生、大蒜、甘蔗、姜等 | 阔叶杂草和禾草 | | 二苯醚\n类 | 乙羧氟草醚（fluoroglycofen-ethyl） | 大豆、小麦、花生、棉花、非耕地 | 阔叶杂草 |\n| 二苯醚类 | 氟磺胺草醚（fomesafen） | 大豆、红小豆、绿豆、非耕地 | 阔叶杂草 | | 二苯醚类 | 乳氟禾草灵\n（lactofen） | 大豆、花生 | 阔叶杂草 | | 二苯醚类 | 三氟羧草醚（acifluorfen） | 大豆、花生 | 阔叶杂草 | | N-苯基\n肽亚胺类 | 氟烯草酸（flumiclorac-pentyl） | 大豆等 | 一年生阔叶杂草 | | N-苯基肽亚胺类 | 丙炔氟草胺\n（flumioxazin） | 大豆、花生、棉花、柑橘园、非耕地 | 一年生阔叶杂草和部分禾本科杂草 | | 硫代氨基甲酸酯类 |\n禾草丹（thiobencarb） | 水稻 | 禾草、阔叶杂草和莎草 | | 硫代氨基甲酸酯类 | 禾草特（molinate） | 水稻 | 稗草 | |\n硫代氨基甲酸酯类 | 燕麦畏（triallate） | 小麦、大麦、菠菜、甜菜、大豆、菜豆、豌豆 | 野燕麦 | | 硫代氨基甲酸\n酯类 | 燕麦敌（diallate） | 小麦、大麦、大豆、豌豆、马铃薯、甜菜等 | 野燕麦 | | 硫代氨基甲酸酯类 | 灭草猛\n（vernolate） | 大豆、花生、烟草、甘薯 | 禾草、阔叶杂草和莎草 | | 有机磷类 | 草甘膦（glyphosate） | 果园、茶\n园、桑园、林木、免耕田、非耕地等 | 禾草、阔叶杂草和莎草科杂草 | | 有机磷类 | 草铵膦（glufosinate\nammonium） | 果园、茶园、桑园、非耕地、豇豆田等 | 禾草和阔叶杂草 | | 有机磷类 | 双丙氨膦（bialaphos） |\n葡萄、苹果、柑橘园、免耕田、非耕地等 | 禾草和阔叶杂草 | | 磺酰脲类 | 甲磺隆（metsulfuron） | 小麦、大麦 |\n阔叶杂草和禾本科杂草 | | 磺酰脲类 | 苯磺隆（tribenuron） | 小麦 | 阔叶杂草 | | 磺酰脲类 | 苄嘧磺隆\n（bensulfuron-methyl） | 水稻 | 阔叶杂草和莎草科杂草 | | 磺酰脲类 | 吡嘧磺隆（pyrazosulfuron） | 水稻 | 阔叶杂\n草和莎草科杂草 | | 磺酰脲类 | 噻吩磺隆（thifensulfuron） | 小麦、玉米、大豆 | 阔叶杂草 | | 磺酰脲类 | 烟嘧磺隆\n（nicosulfuron） | 玉米 | 阔叶杂草和禾本科杂草 | | 磺酰脲类 | 甲嘧磺隆（sulfometuron） | 非耕地、林地、针叶\n苗圃等 | 阔叶杂草、禾本科和莎草科杂草 | | 磺酰脲类 | 砜嘧磺隆（rimsulfuron） | 马铃薯、烟草、玉米 | 一年生杂\n草和莎草科杂草 | | 磺酰胺类 | 唑嘧磺草胺（flumetsulam） | 小麦、玉米、大豆 | 一年生阔叶杂草 | | 磺酰胺类 | 氯\n酯磺草胺（cloransulam-methyl） | 大豆 | 阔叶杂草 |\n| 磺酰胺类 | 双氟磺草胺（florasulam） | 小麦、玉米、草坪 | 阔叶杂草 | | 磺酰胺类 | 五氟磺草胺（penoxsulam） |\n水稻 | 稗草和阔叶杂草 | | 磺酰胺类 | 啶磺草胺（pyroxsulam） | 小麦 | 看麦娘等一年生杂草 | | 磺酰胺类 | 双氯磺草\n胺（diclosulam） | 大豆 | 阔叶杂草 | | 咪唑啉酮类 | 咪唑乙烟酸（imazethapyr） | 大豆等豆科植物 | 禾本科杂草及\n部分阔叶杂草 | | 咪唑啉酮类 | 甲氧咪草烟（imazamox） | 大豆等豆科植物 | 禾本科杂草及部分阔叶杂草 | | 咪唑啉\n酮类 | 咪唑喹啉酸（imazaquin） | 大豆等豆科植物 | 一年生阔叶杂草 | | 嘧啶水杨酸类 | 嘧啶肟草醚\n（pyribenzoxim） | 水稻 | 一年生杂草 | | 嘧啶水杨酸类 | 双草醚（bispyribac） | 水稻、非耕地 | 一年生杂草 | | 三\n氮苯类 | 莠去津（atrazine） | 玉米、高粱、甘蔗、果园（桃园勿用） | 一年生杂草 | | 三氮苯类 | 西玛津\n（simazine） | 玉米、甘蔗、茶园、红松苗圃、梨等 | 一年生杂草 | | 三氮苯类 | 氰草津（cyanazine） | 玉米、小\n麦、大豆、棉花等 | 一年生杂草 | | 三氮苯类 | 西草净（simetryne） | 水稻、棉花、玉米、甘蔗、大豆等 | 一年生\n杂草 | | 三氮苯类 | 扑草净（prometryne） | 水稻、棉花、玉米、甘蔗、大豆等 | 一年生杂草 | | 三氮苯类 | 莠灭净\n（ametryn） | 甘蔗、玉米、大豆、马铃薯等 | 一年生杂草 | | 三氮苯类 | 嗪草酮（metribuzin） | 大豆、玉米 | 一年\n生杂草 | | 腈类 | 敌草腈（dichlobenil） | 水稻、小麦、棉花等 | 稗草、牛毛草等 | | 腈类 | 溴苯腈（bromoxynil） |\n小麦、水稻、玉米等 | 阔叶杂草 | | 腈类 | 碘苯腈（loxynil） | 小麦、水稻、玉米等 | 阔叶杂草 | | 联吡啶类 | 百草枯\n（paraquat） | 非耕地、免耕田（国内禁用） | 一年生杂草 | | 联吡啶类 | 敌草快（diquat） | 非耕地、免耕田、果\n园、马铃薯（催枯）、棉花（催枯） | 一年生杂草 | | 三酮类 | 磺草酮（sulcotrione） | 玉米、甘蔗等 | 稗草、马\n唐、野黍、藜、蓼等杂草 | | 三酮类 | 硝磺草酮（mesotrione） | 玉米、水稻（移栽田）等 | 一年生阔叶杂草、部\n分禾本科杂草 | | 三酮类 | 双环磺草酮（benzobicyclon） | 水稻（移栽田） | 萤蔺、野慈姑、千金子、雨久花、稗\n草等 |\n| 三酮类 | 双环酮（tembotrione） | 玉米 | 田旋花、婆婆纳等玉米田阔叶和禾本杂草 | | 三酮类 | 三唑磺草酮 | 水稻\n（移栽田、直播田） | 稗草 | | 吡唑类 | 环吡氟草酮 | 冬小麦 | 一年生杂草 | | 吡唑类 | 双唑草酮 | 冬小麦 | 一年生阔\n叶杂草 | | 吡唑类 | 苯唑草酮（topramezone） | 玉米 | 一年生杂草 | | 吡唑类 | 苄草唑（pyrazolynate） | 水稻 | 稻\n田主要杂草 | | 其它（激素类） | 二氯喹啉酸（快杀稗、杀稗灵） | 水稻、高粱、油菜等 | 稗草（特效），雨久\n花、鸭舌草、水芹等 | | 其它（触杀型） | 灭草松（苯达松、排草丹） | 水稻、大豆、花生、玉米、小麦、马铃\n薯、甘薯、茶园、草原牧场等 | 苍耳、马齿苋、苘麻、蓼、猪殃殃、繁缕、鸭舌草、眼子菜、扁秆藨草等阔叶杂\n草及莎草 | | 其它（激素类） | 氯氟吡氧乙酸（使它隆） | 水稻（移栽田）、玉米、小麦、高粱、甘蔗、草坪、果\n园、非耕地等 | 猪殃殃、马齿苋、龙葵、繁缕、打碗花、田旋花、蓼、野慈姑、雨久花、水花生等阔叶杂草 | | 其\n它 | 麦草畏（麦草威） | 小麦、玉米、芦苇、草坪、非耕地等 | 苍耳、马齿苋、苘麻、蓼、猪殃殃、繁缕、鸭舌\n草、眼子菜、扁秆藨草等阔叶杂草及莎草 | | 其它（DOXP 抑制剂） | 异噁草松（广灭灵） | 水稻、大豆、油菜、\n花生、莲藕、甘蔗、马铃薯、棉花、烟草、南瓜等 | 稗草、狗尾草、马唐、牛筋草、马齿苋、藜、鸭跖草、龙\n葵、苍耳、豚草等一年生杂草 | | 其它（ACCase 类） | 唑啉草酯（爱秀） | 小麦、大麦 | 稗草、狗尾草、野燕麦、\n黑麦草、看麦娘、日本看麦娘、硬草、菵草、虉草等禾本科杂草 | | 其它（PPO 类） | 噁草酮（农思它、噁草灵）\n| 水稻、大豆、油菜、花生、棉花、大蒜等 | 稗草、千金子、异型莎草、鸭舌草、荠菜、田旋花、藜、反枝苋、铁\n苋菜等（对繁缕效果差） | | 其它（PPO 类） | 丙炔噁草酮（稻思达） | 水稻（移栽田）、马铃薯、向日葵、蔬\n菜、甜菜、果园等 | 稗草、异型莎草、牛毛毡、节节菜、水绵、小茨藻；抑制萤蔺、扁秆藨草、雨久花、泽泻等 |\n| 其它（HPPD 类） | 异噁唑草酮（爱玉优） | 玉米 | 苘麻、藜、反枝苋、龙葵、苍耳、铁苋菜等阔叶杂草及稗\n草、马唐、狗尾草、牛筋草等 | | 其它（吡唑类 HPPD） | 苯吡唑草酮（苞卫） | 玉米 | 稗草、狗尾草、马唐、牛筋\n草、野黍、马齿苋、藜、蓼、苋、龙葵、苘麻、苍耳、鸭跖草等 | | 其它（激素类） | 氯氟吡啶酯（灵斯科） | 水\n稻（移栽田、直播田） | 稗草、千金子、野慈姑、雨久花、泽泻、异型莎草、鸭舌草、陌上菜、醴肠、水花生等 |\n| 其它（腈类） | 辛酰溴苯腈（阔锄） | 小麦、玉米、大蒜 | 播娘蒿、麦家公、萹蓄、宝盖草、婆婆纳、猪殃殃、\n繁缕等一年生阔叶杂草 |\n8.3 重点品种明细表（药剂名 / 类别 / 作用机理 / 适用作物 / 施用方式）\n药剂名（商品名）\n类别\n作用机理/特点\n防治对象\n适用作物\n施用方式\n注意事项\n2,4-滴异辛酯（2,4-\n滴丁酯替代品种）\n苯氧羧酸\n（激素型）\n打破植物激素平\n衡，致畸型药害\n刺儿菜、苣荬\n菜、鸭跖草、龙\n葵等一年生及多\n年生阔叶杂草\n小麦、玉米、\n大豆\n小麦、玉米田\n主要茎叶喷\n雾，也可播后\n苗前；大豆田\n主要播后苗前\n处理\n麦类和水稻 4\n叶期前及拔节\n后对 2,4-滴丁\n酯敏感；阔叶\n作物生育期敏\n感\n2 甲 4 氯钠\n苯氧羧酸\n（激素型）\n打破植物激素平\n衡\n异型莎草、扁杆\n藨草、蓼、猪殃\n殃、荠菜、蒲公\n英、刺儿菜等阔\n叶草和莎草科杂\n草\n水稻（秧田、\n直播田、移栽\n田）、小麦、\n玉米、甘蔗、\n果园（柑橘、\n苹果）、非耕\n地等\n茎叶喷雾为\n主，玉米等也\n可播后苗前土\n壤处理\n棉花、大豆、\n瓜类等阔叶作\n物很敏感\n精噁唑禾草灵（威\n霸、骠马—含安全\n剂）\n芳氧苯氧丙\n酸\n（ACCase）\n抑制 ACCase，抑\n制脂肪酸合成\n看麦娘、野燕\n麦、稗草、千金\n子等禾本科杂草\n小麦、水稻、\n大豆、花生、\n棉花、油菜等\n茎叶喷雾\n水稻 5 叶期后\n使用；避免污\n染江河鱼塘\n药剂名（商品名）\n类别\n作用机理/特点\n防治对象\n适用作物\n施用方式\n注意事项\n精喹禾灵（精禾草\n克）\n芳氧苯氧丙\n酸\n（ACCase）\n抑制 ACCase\n稗草、马唐、狗\n尾草、牛筋草、\n千金子、野黍等\n禾本科杂草\n大豆、花生、\n棉花、大白\n菜、油菜等\n茎叶喷雾\n禾本科作物很\n敏感，避开防\n止漂移药害\n氰氟草酯（千金）\n芳氧苯氧丙\n酸\n（ACCase）\n抑制 ACCase\n稗草、千金子等\n禾本科杂草\n水稻（秧田、\n直播田、移栽\n田）\n茎叶喷雾处理\n远离江河鱼塘\n等水产养殖水\n域\n烯草酮（收乐通）\n环己烯酮\n（ACCase）\n抑制 ACCase，与\n芳氧苯氧丙酸酯\n交互抗性极低\n稗草、马唐、狗\n尾草、牛筋草、\n看麦娘、野燕麦\n等\n大豆、油菜、\n马铃薯、绿\n豆、红小豆\n茎叶喷雾处理\n远离禾本科作\n物及水域；对\n蜜蜂家蚕毒性\n较高\n烯禾啶（拿捕净）\n环己烯酮\n（ACCase）\n抑制 ACCase\n稗草、马唐、狗\n尾草、牛筋草、\n千金子、野黍等\n大豆、花生、\n棉花、油菜、\n亚麻、甜菜等\n茎叶喷雾\n禾本科作物很\n敏感，避开防\n止漂移药害\n氟乐灵（茄科宁）\n二硝基苯胺\n结合微管蛋白，\n抑制细胞有丝分\n裂；易挥发光解\n稗草、马唐、狗\n尾草等一年生禾\n本科杂草与藜、\n反枝苋等小粒种\n子阔叶杂草\n油菜、大豆、\n花生、棉花、\n芝麻、豌豆、\n马铃薯、苜\n蓿、向日葵、\n十字花科蔬菜\n等\n土壤喷雾（播\n前或播后苗\n前）\n易挥发、光\n解，施药后必\n须立即混土\n二甲戊灵（施田\n补、除草通）\n二硝基苯胺\n抑制微管蛋白聚\n合\n稗草、马唐、狗\n尾草等一年生禾\n本科杂草与藜、\n反枝苋等小粒种\n子阔叶杂草\n棉花、玉米、\n大豆、花生、\n麦类、水稻、\n蔬菜等及烟草\n土壤喷雾（播\n前或播后苗\n前）；烟草中\n作抑芽剂\n远离江河鱼\n塘，避免污染\n水源\n乙草胺（禾耐斯）\n酰胺（氯乙\n酰胺）\n抑制脂肪酸、蛋\n白质生物合成；\n选择性触杀型土\n壤处理\n稗草、马唐、狗\n尾草、牛筋草、\n鸭跖草、藜、\n苋、马齿苋、菟\n丝子\n玉米、大豆、\n棉花、花生、\n马铃薯、向日\n葵、油菜、萝\n卜、水稻、果\n园、蔬菜等\n播前、播后苗\n前及苗后早期\n（禾本科 1 叶\n1 心前）土壤\n喷雾\n按土壤质地定\n用量；土壤墒\n情影响药效发\n挥，低温积水\n易药害\n丁草胺（马歇特）\n酰胺（氯乙\n酰胺）\n抑制脂肪酸、蛋\n白质生物合成\n稗草、千金子等\n一年生禾本科杂\n草及萤蔺、碎米\n莎草、异型莎草\n等莎草科杂草\n水稻及部分墒\n情特别好的旱\n田\n土壤喷雾、毒\n土/肥撒施\n秧田及直播田\n勿田面淹水，\n移栽田水层勿\n淹心叶；对鱼\n高毒，避免污\n染水源\n异丙隆\n取代脲\n抑制 PS Ⅱ 电子传\n递\n马唐、看麦娘、\n野燕麦、菵草、\n碎米荠、稻槎菜\n等一年生杂草\n（对猪殃殃、婆\n婆纳效果差）\n水稻、小麦、\n大蒜\n土壤喷雾、毒\n土/肥撒施\n土壤干燥除草\n效果差，砂质\n土壤慎用\n药剂名（商品名）\n类别\n作用机理/特点\n防治对象\n适用作物\n施用方式\n注意事项\n乙氧氟草醚（果\n尔）\n二苯醚\n（PPO）\n抑制叶绿素合\n成，靶标 PPO\n稗草、狗尾草、\n苘麻、苍耳、铁\n苋菜、马齿苋、\n牵牛花、异型莎\n草、龙葵、节节\n草等\n水稻移栽田、\n棉花、大豆、\n花生、大蒜、\n甘蔗、姜\n土壤喷雾、毒\n土/肥撒施\n（水稻）、茎\n叶喷雾\n水稻应在插秧\n缓苗后施用；\n对水生生物有\n毒\n乙羧氟草醚（阔\n锄）\n二苯醚\n（PPO）\n靶标 PPO，触杀\n型，传导性差\n藜、蓼、苘麻、\n反枝苋、鸭跖\n草、马齿苋、苍\n耳、龙葵、猪殃\n殃、婆婆纳等阔\n叶杂草\n大豆、花生、\n棉花、非耕\n地、小麦\n茎叶喷雾\n大豆、花生 3\n片复叶前用药\n氟磺胺草醚（虎\n威）\n二苯醚\n（PPO）\n靶标 PPO\n同上阔叶杂草\n大豆、花生、\n棉花、非耕\n地、小麦\n茎叶喷雾\n大豆、花生 3\n片复叶前用药\n| 丙炔氟草胺（速收） | N-苯基肽亚胺（PPO） | 靶标 PPO，触杀型，环境中易降解 | 鸭跖草、龙葵、苘麻、反枝\n苋、马齿苋、藜、蓼、苍耳、马唐、牛筋草等 | 大豆、花生、棉花、柑橘园、非耕地 | 土壤喷雾 | 大豆拱土或出苗\n期不能施药；禾本科杂草多应与乙草胺等混用 | | 禾草丹（杀草丹） | 硫代氨基甲酸酯 | 抑制细胞分裂与伸长 | 稗\n草、牛毛草、异型莎草、千金子、碎米莎草等 | 水稻 | 土壤喷雾、毒土/毒肥撒施 | 施药时杂草应在 2 叶期以前；\n沙质田或漏水田不宜用 | | 草甘膦（农达） | 有机磷 | 靶标 EPSPS；内吸、传导慢，杀草谱广，可杀多年生 | 一年\n生、多年生禾本科杂草、阔叶杂草及莎草科杂草 | 玉米、甘蔗、果园、茶园、免耕田、非耕地、林地等 | 茎叶喷雾\n| 玉米、棉花生长期使用应定向喷雾；防香附子等多年生恶性杂草药后 1 个月再施 1 次 | | 草铵膦 | 有机磷 | 靶标谷\n氨酰胺合成酶；触杀、速度快、不杀多年生 | 禾草和阔叶杂草 | 果园、茶园、桑园、非耕地、豇豆田等 | 茎叶喷雾\n| — | | 苯磺隆（巨星） | 磺酰脲（ALS） | 抑制 ALS，阻碍支链氨基酸合成 | 播娘蒿、荠菜、碎米荠菜、麦家公、\n藜、反枝苋等阔叶杂草 | 小麦、观赏麦冬 | 茎叶喷雾 | 残效期长，后茬慎种花生、大豆、玉米、棉花；对田旋花、\n卷茎蓼效果较差 | | 苄嘧磺隆（农得时） | 磺酰脲（ALS） | 抑制 ALS | 鸭舌草、眼子菜、节节菜、异型莎草、水莎\n草等一年生阔叶及莎草科杂草 | 水稻 | 茎叶喷雾、毒土/毒肥撒施 | 对 2 叶期杂草效果好，3 叶后差；对稗草效果\n差 | | 烟嘧磺隆（玉农乐） | 磺酰脲（ALS） | 抑制 ALS | 稗草、狗尾草、马唐、牛筋草、鸭跖草、反枝苋、龙葵、\n刺儿菜等 | 玉米 | 茎叶喷雾 | 甜玉米、爆裂玉米、糯玉米、制种田玉米不宜用；2 叶前及 10 叶后不宜；苘麻、铁\n苋菜、藜和小藜防效差 | | 唑嘧磺草胺（阔草清） | 磺酰胺（ALS） | 抑制 ALS | 藜、反枝苋、凹头苋、铁苋菜、茼\n麻、酸模叶蓼、龙葵等阔叶杂草 | 小麦、玉米、大豆 | 土壤喷雾（玉米、大豆）、茎叶喷雾（小麦） | 后茬不宜种\n油菜、萝卜、甜菜等十字花科蔬菜及阔叶蔬菜 | | 五氟磺草胺（稻杰） | 磺酰胺（ALS） | 抑制 ALS | 稗、雨久花、\n鸭舌草、醴肠、野慈姑等 | 水稻 | 土壤喷雾（毒土、毒肥）、茎叶喷雾 | 抗药性发展较快，注意轮换用药；远离水\n产养殖区 | | 甲氧咪草烟（金豆） | 咪唑啉酮（ALS） | 抑制 ALS | 稗草、马唐、狗尾草、看麦娘、鸭跖草、苘麻、\n反枝苋、龙葵等 | 大豆 | 土壤喷雾 | 药后 12 个月可种玉米、棉花、谷子等，18 个月可播油菜、甜菜等敏感作物 | |\n双草醚（农美利） | 嘧啶水杨酸（ALS） | 抑制 ALS；土壤残留短，对后茬安全 | 稗草、双穗雀稗、稻李氐禾、鸭\n舌草、水花生等 | 水稻 | 茎叶喷雾 | 水稻 2 叶 1 心期易药害；用量过大易药害；对籼稻安全、粳稻慎用 | | 莠去津\n（阿特拉津） | 三氮苯（PS Ⅱ 的 QB） | 抑制电子从 QA 到 QB | 马唐、稗草、狗尾草、莎草、苘麻、蓼、藜等，\n对某些多年生杂草也有抑制 | 玉米、高粱、甘蔗、果树（桃园除外）、苗圃、林地等 | 土壤喷雾、茎叶喷雾 | 持效\n期长，对后茬敏感作物小麦、大豆、水稻等有害 | | 扑草净 | 三氮苯 | 抑制 PS Ⅱ 电子传递 | 稗草、马唐、千金子、\n野苋菜、蓼、藜、马齿苋、看麦娘、繁缕等一年生禾本科及阔叶草 | 棉花、大豆、麦类、花生、向日葵、马铃\n薯、果树、蔬菜及水稻田 | 土壤喷雾、茎叶喷雾 | 此页\"注意事项\"栏误抄为莠去津内容（\"莠去津持效期长…\"，疑\n串页），按原文保留 | | 辛酰溴苯腈（阔锄） | 腈类 | 光合磷酸化解偶联剂，抑制光合、呼吸和蛋白质合成 | 播娘\n蒿、麦家公、萹蓄、宝盖草、婆婆纳、猪殃殃、繁缕等一年生阔叶杂草 | 小麦、玉米、大蒜 | 茎叶喷雾 | 避免对阔\n叶作物漂移药害；添加助剂易药害；晴天光照强、气温高有利于提高药效 | | 百草枯（克无踪） | 联吡啶（PS Ⅰ）\n| 抑制光合作用系统Ⅰ，需光照 | 一年生及多年生杂草地上部分，对莎草科杂草防效差 | 油菜、小麦、玉米、棉\n花、果园等 | 茎叶喷雾、行间定向喷雾（玉米、棉花） | 国内禁用，仅供出口；对人高毒无特效解药；定向喷雾避\n免漂移药害 | | 硝磺草酮（甲基磺草酮） | 三酮（HPPD） | 抑制 HPPD，干扰质体醌合成，敏感植物白化 | 苘麻、\n藜、蓼、苋、苍耳、稗草、马唐等一年生阔叶和部分禾本科杂草 | 玉米、甘蔗、水稻（移栽田）、高粱、洋葱、\n草坪（早熟禾） | 茎叶喷雾（主）、土壤喷雾、毒土/肥（水稻移栽田） | 豆类和十字花科作物敏感，避免飘移药\n害；观赏玉米、甜玉米和爆裂玉米慎用 | | 苯吡唑草酮（苞卫） | 吡唑（HPPD） | 靶标 HPPD | 稗草、狗尾草、马\n唐、牛筋草、野黍、马齿苋、藜、蓼、苋、龙葵、苘麻、苍耳、鸭跖草等 | 玉米 | 茎叶喷雾（玉米 2–4 叶期） | 施\n药不宜过晚；后茬种大豆、花生、棉花、油菜、高粱、马铃薯、向日葵等应先行小试 | | 二氯喹啉酸（快杀稗、杀\n稗灵） | 其它（激素类） | 激素类选择内吸传导型除草剂，能被萌发种子、根、叶吸收，干扰内源激素平衡 | 稗草\n（特效），雨久花、鸭舌草、水芹等 | 水稻、高粱、油菜等 | 茎叶喷雾 | 土壤残留对后茬易药害，可种水稻、玉\n米、高粱；茄科、伞形科、藜科、锦葵科、葫芦科、豆科、菊科、旋花科作物敏感 | | 灭草松（苯达松、排草丹）\n| 其它 | 选择性触杀型苗后处理剂，抑制光合作用中的希尔反应 | 苍耳、马齿苋、苘麻、蓼、猪殃殃、繁缕、鸭舌\n草、眼子菜、扁秆藨草等阔叶杂草及莎草 | 水稻、大豆、花生、玉米、小麦、马铃薯、甘薯、茶园、草原牧场等 |\n茎叶喷雾 | 药后 8 h 内降雨影响药效；赤眼蜂等天敌放飞区、鱼虾蟹套养稻田禁用；极度干旱及易涝田块易药害 |\n| 氯氟吡氧乙酸（使它隆） | 其它（激素类） | 激素类选择性内吸传导型苗后除草剂，干扰内源激素平衡 | 猪殃\n殃、马齿苋、龙葵、繁缕、打碗花、田旋花、蓼、野慈姑、雨久花、水花生等阔叶杂草 | 水稻（移栽田）、玉\n米、小麦、高粱、甘蔗、草坪（狗牙根）、果园、非耕地等 | 茎叶喷雾 | 花生、大豆、棉花等阔叶作物敏感，严防\n漂移药害；干旱、气温过高易药害；水稻拔节后使用易药害 | | 麦草畏（麦草威） | 其它 | 选择性内吸型苗后处理\n剂，韧皮部和木质部双向传导，干扰内源生长素平衡 | 苍耳、马齿苋、苘麻、蓼、猪殃殃、繁缕、鸭舌草、眼子\n菜、扁秆藨草等阔叶杂草及莎草 | 小麦、玉米、芦苇、草坪、非耕地等 | 茎叶喷雾 | 小麦拔节后施药易药害；大\n豆、棉花、烟草、蔬菜、向日葵和果树等阔叶作物敏感；对鱼类和藻类有毒 | | 异噁草松（广灭灵） | 其它\n（DOXP 抑制剂） | 1-脱氧-D-葡萄糖-5-磷酸酯（DOXP）抑制剂，阻碍胡萝卜素和叶绿素的生物合成 | 稗草、狗\n尾草、马唐、牛筋草、马齿苋、藜、鸭跖草、龙葵、苍耳、豚草等一年生杂草 | 水稻、大豆、油菜、花生、莲\n藕、甘蔗、马铃薯、棉花、烟草、南瓜等 | 土壤喷雾、茎叶喷雾 | 土壤中残留期较长，后茬种小麦、大麦、燕麦、\n黑麦、谷子、苜蓿、玉米等易药害；对水生生物有毒 | | 唑啉草酯（爱秀） | 芳氧苯氧丙酸（ACCase 类） | 选择性\n内吸型苗后处理剂，抑制 ACCase 活性 | 稗草、狗尾草、野燕麦、黑麦草、看麦娘、日本看麦娘、硬草、菵草、虉\n草等禾本科杂草 | 小麦、大麦 | 茎叶喷雾 | 小麦拔节后施药易药害；阔叶作物敏感，注意漂移药害；对鱼类和藻类\n有毒 | | 噁草酮（农思它、噁草灵） | 其它（PPO 类） | 选择性芽前、芽后触杀型除草剂，PPO 抑制剂，活性发挥\n需光照 | 稗草、千金子、异型莎草、鸭舌草、荠菜、田旋花、藜、反枝苋、铁苋菜等（对繁缕效果差） | 水稻、大\n豆、油菜、花生、棉花、大蒜等 | 土壤喷雾、茎叶喷雾、毒土/肥（移栽水稻） | 对萌芽期杂草效果好，应尽早用\n药；对 2 叶期以上稗草防效差；旱田需较好土壤墒情 | | 丙炔噁草酮（稻思达） | 其它（PPO 类） | 选择性触杀型\n芽期除草剂，抑制 PPO 活性 | 稗草、异型莎草、牛毛毡、节节菜、水绵、小茨藻；抑制萤蔺、扁秆藨草、雨久\n花、泽泻等 | 水稻（移栽田）、马铃薯、向日葵、蔬菜、甜菜、果园等 | 土壤喷雾（马铃薯）、甩瓶、毒土（水\n稻） | 水稻插秧前土壤封闭用药，插秧时秧苗切勿浸没水中；对水生藻类高度敏感 | | 异噁唑草酮（爱玉优） | 其\n它（HPPD 类） | 选择性内吸型除草剂，主要经杂草根系吸收，HPPD 抑制剂 | 苘麻、藜、反枝苋、龙葵、苍耳、\n铁苋菜等阔叶杂草及稗草、马唐、狗尾草、牛筋草等 | 玉米 | 土壤喷雾 | 严禁在玉米叶片展开后用药；碱性土壤、\n有机质低淋溶强及砂性土壤慎用；不宜用在爆裂玉米田 | | 氯氟吡啶酯（灵斯科） | 其它（激素类） | 选择性传导\n型茎叶处理除草剂，干扰内源激素平衡 | 稗草、千金子、野慈姑、雨久花、泽泻、异型莎草、鸭舌草、陌上菜、\n醴肠、水花生等 | 水稻（移栽田、直播田） | 茎叶喷雾、甩瓶、呲溜 | 避免漂移到大豆、葡萄等敏感阔叶作物；勿\n与敌稗、马拉硫磷等混用，药后 7 天内勿用马拉硫磷；缺水田、漏水田、盐碱田勿用 |","origLen":13120},{"id":"weed-s176","k":"填空","q":"除草剂的六种选择性：位差选择性（含土壤位差、空间位差）、__选择性、形态选择性、_选择性、生化 选择性、___选择性。","core":"时差 · 生理 · 获得","kw":[],"why":"","orig":"时差 · 生理 · 获得","origLen":12},{"id":"weed-s177","k":"填空","q":"土壤位差选择性的典型例子：播后苗前土壤处理法，如__防除大豆田杂草；空间位差选择性的典型例 子：_、___等应用百草枯、草甘膦防除杂草（定向喷雾、保护性喷雾）。","core":"乙草胺 · 果园 · 棉田","kw":[],"why":"","orig":"乙草胺 · 果园 · 棉田","origLen":13},{"id":"weed-s178","k":"填空","q":"时差选择性例子：__或草甘膦用于作物播种或移栽前杀死已萌发杂草；____早期苗后处理，草甘膦杀死出 苗的杂草而其尚未出苗不致受害。","core":"百草枯 · 马铃薯","kw":[],"why":"","orig":"百草枯 · 马铃薯","origLen":9},{"id":"weed-s179","k":"填空","q":"莠去津对玉米安全，是因为它在玉米体内发生 3 种钝化反应：__反应、_反应、___反应。","core":"脱氯 · 谷胱甘肽耦合 · 脱烷基","kw":[],"why":"","orig":"脱氯 · 谷胱甘肽耦合 · 脱烷基","origLen":17},{"id":"weed-s180","k":"填空","q":"水稻与稗草对敌稗的选择性差异属__选择性；水稻叶中_活性较高，能迅速水解钝化敌稗，生成___和丙 酸。","core":"生化（钝化反应差异） · 酰胺水解酶 · 3,4-二氯苯胺","kw":[],"why":"","orig":"生化（钝化反应差异） · 酰胺水解酶 · 3,4-二氯苯胺","origLen":29},{"id":"weed-s181","k":"填空","q":"除草剂按化学结构分类，苯氧羧酸类包括 2,4-滴、__、_；芳氧苯氧丙酸酯类包括精喹禾灵、、、精噁唑 禾草灵、高效氟吡甲禾灵；二硝基苯胺类包括、、仲丁灵；三氮苯类包括、西玛津、扑草净、嗪草酮； 酰胺类包括___、甲草胺、丁草胺、敌稗。","core":"2 甲 4 氯 · 2,4-滴异辛酯 · 氟吡甲禾灵 · 精吡氟禾草灵 · 氟乐灵 · 二甲戊乐灵 · 莠去津 · 乙草胺","kw":[],"why":"","orig":"2 甲 4 氯 · 2,4-滴异辛酯 · 氟吡甲禾灵 · 精吡氟禾草灵 · 氟乐灵 · 二甲戊乐灵 · 莠去津 · 乙草胺","origLen":61},{"id":"weed-s182","k":"填空","q":"除草剂按化学结构分类，取代脲类包括__、_、敌草隆、利谷隆；磺酰脲类包括、、噻吩磺隆、烟嘧磺 隆；二苯醚类包括、、、乳氟禾草灵；N-苯基肽亚胺类包括、；硫代氨基甲酸酯类包括、；有机磷类包 括、；联吡啶类包括、；咪唑啉酮类包括、；环己烯酮类包括、；其它类包括、、、___。","core":"绿麦隆 · 异丙隆 · 甲磺隆 · 苄嘧磺隆 · 乙羧氟草醚 · 乙氧氟草醚 · 氟磺胺草醚 · 氟烯草酸 · 丙炔氟草胺 · 禾草丹 · 禾草敌 · 草甘膦 · 草铵膦 · 百草枯 · 敌草快 · 咪唑乙烟酸 · 甲氧咪草烟 · 烯禾啶 · 烯草酮 · 灭草松 · 二氯喹啉酸 · 氯氟吡 氧乙酸","kw":[],"why":"","orig":"绿麦隆 · 异丙隆 · 甲磺隆 · 苄嘧磺隆 · 乙羧氟草醚 · 乙氧氟草醚 · 氟磺胺草醚 · 氟烯草酸 · 丙炔氟草胺 · 禾草丹 · 禾草敌 · 草甘膦 · 草铵膦 · 百草枯 · 敌草快 · 咪唑乙烟酸 · 甲氧咪草烟 · 烯禾啶 · 烯草酮 · 灭草松 · 二氯喹啉酸 · 氯氟吡 氧乙酸","origLen":149},{"id":"weed-s183","k":"填空","q":"气象因素影响药效的五项：__、光照、湿度、_、。例：扑草净在气温高于℃时对水稻易产生药害；杂草 焚在日温低于℃或土壤温度低于___℃时易造成药害。","core":"温度 · 风 · 雨 · 30 · 21 · 15","kw":[],"why":"","orig":"温度 · 风 · 雨 · 30 · 21 · 15","origLen":25},{"id":"weed-s184","k":"填空","q":"土壤因素三项：土壤质地与有机质含量、__、_。有机质含量高的性土壤吸附除草剂的量多、淋溶性___。","core":"土壤水分 · 土壤微生物 · 黏 · 小","kw":[],"why":"","orig":"土壤水分 · 土壤微生物 · 黏 · 小","origLen":20},{"id":"weed-s185","k":"填空","q":"药害症状五类：接触型、致畸型、__型（光合作用抑制剂）、芽期生长抑制型、苗期生长抑制型。其中 苯氧羧酸类和苯甲酸类等激素型除草剂产生_型药害；三氮苯类和异噁唑酮类产生___型药害。","core":"褪绿 · 致畸 · 褪绿","kw":[],"why":"","orig":"褪绿 · 致畸 · 褪绿","origLen":12},{"id":"weed-s186","k":"填空","q":"草甘膦与草铵膦的异同：二者均为__性除草剂、均为_处理剂；不同之处是作用方式不同、不同；内吸， 触杀；可杀多年生杂草，___不能。","core":"灭生 · 茎叶 · 除草速度 · 草甘膦 · 草铵膦 · 草甘膦 · 草铵膦","kw":[],"why":"","orig":"灭生 · 茎叶 · 除草速度 · 草甘膦 · 草铵膦 · 草甘膦 · 草铵膦","origLen":38},{"id":"weed-s187","k":"填空","q":"乙草胺与氟乐灵的异同：二者均为选择性__除草剂，多用于禾本科作物除草，选择性主要通过_获得；不 同之处：乙草胺抑制，氟乐灵抑制；氟乐灵对光，易分解必须___。","core":"芽前 · 土壤位差 · 细胞分裂 · 微管蛋白 · 敏感 · 混土","kw":[],"why":"","orig":"芽前 · 土壤位差 · 细胞分裂 · 微管蛋白 · 敏感 · 混土","origLen":33},{"id":"weed-s188","k":"填空","q":"抑制氨基酸合成的除草剂类型：磺酰脲类（抑制__氨基酸合成）、咪唑啉酮类（抑制_氨基酸合成）、草 甘膦（抑制族氨基酸合成）、草铵膦（抑制___合成）。","core":"支链 · 支链 · 芳香 · 谷氨酰胺","kw":[],"why":"","orig":"支链 · 支链 · 芳香 · 谷氨酰胺","origLen":19},{"id":"weed-s189","k":"填空","q":"ALS 抑制剂包括__类、_类、类和类；ACCase 抑制剂包括类和___类。","core":"磺酰脲 · 磺酰胺 · 咪唑啉酮 · 嘧啶水杨酸 · 芳氧苯氧丙酸 · 环己烯酮","kw":[],"why":"","orig":"磺酰脲 · 磺酰胺 · 咪唑啉酮 · 嘧啶水杨酸 · 芳氧苯氧丙酸 · 环己烯酮","origLen":40},{"id":"weed-s190","k":"填空","q":"HPPD 类主要结构类型：__类、_类、类、类；PPO 抑制剂主要结构类型：类、___类。","core":"三酮 · 吡唑 · 异噁唑 · 磺酰胺 · 二苯醚 · N-苯基邻苯二甲酰亚胺","kw":[],"why":"","orig":"三酮 · 吡唑 · 异噁唑 · 磺酰胺 · 二苯醚 · N-苯基邻苯二甲酰亚胺","origLen":39}]},{"id":"w6","no":"06","title":"第六章 主要农作物田杂草防治技术","sub":"22 题 · 约 13 分钟","intro":"第六章 主要农作物田杂草防治技术：共 22 题","cards":[{"id":"weed-s207","k":"名词解释","q":"稻田两个出草高峰","core":"稻田两个出草高峰：；① 第一出草高峰在播种、移栽或抛秧后 10 d 左右（秧田 5～7 d），此批杂草…；② 第二出草高峰在 播、栽、抛后 20 d 左右，以阔叶类的雨久花、鸭舌草、泽泻、…","kw":["稻田两个出草高峰","① 第一出草高峰在播种、移…","② 第二出草高峰在 播、栽…"],"why":"","orig":"稻田两个出草高峰：① 第一出草高峰在播种、移栽或抛秧后 10 d 左右（秧田 5～7 d），此批杂草以禾本科的稗\n草、千金子和莎草科的异型莎草等一年生杂草为主，发生早、数量大、危害重，需重点防除；② 第二出草高峰在\n播、栽、抛后 20 d 左右，以阔叶类的雨久花、鸭舌草、泽泻、野慈姑和莎草科的萤蔺、扁秆藨草、牛毛毡等为\n主。","origLen":163},{"id":"weed-s208","k":"名词解释","q":"移栽稻田\"二封一杀/补\"技术","core":"二封一杀/补：北方移栽稻田杂草化学防治的核心技术；① 一封——稻田整地灌水后、移栽前 3～5 d 土壤封闭；② 二封——水稻移栽后 7 d 左右、秧苗缓苗后土壤封闭；③ 一杀/补——移栽缓苗后 1 个分蘖至分蘖末期、杂草 2～3 叶期时茎叶处理（补…","kw":["二封一杀/补","① 一封——稻田整地灌水后…","② 二封——水稻移栽后 7…","③ 一杀/补——移栽缓苗后…"],"why":"","orig":"二封一杀/补：北方移栽稻田杂草化学防治的核心技术。① 一封——稻田整地灌水后、移栽前 3～5 d 土壤封闭；\n② 二封——水稻移栽后 7 d 左右、秧苗缓苗后土壤封闭；③ 一杀/补——移栽缓苗后 1 个分蘖至分蘖末期、杂草\n2～3 叶期时茎叶处理（补即视草情追加）。注意：一封与二封用药种类尽量不要相同，以免产生药害和增加抗性\n选择压；一杀/补应视田间杂草情况选择具体单剂或混剂。","origLen":190},{"id":"weed-s209","k":"名词解释","q":"冬小麦田出草高峰","core":"冬小麦出草高峰：两个出草高峰——第一高峰为冬前（播种后至冬季），第二高峰为春季（返青至分蘖结束）。","kw":["冬小麦出草高峰"],"why":"","orig":"冬小麦出草高峰：两个出草高峰——第一高峰为冬前（播种后至冬季），第二高峰为春季（返青至分蘖结束）。","origLen":49},{"id":"weed-s210","k":"名词解释","q":"春小麦田出草规律","core":"春小麦出草规律：4 月出草，可能有两个高峰——第一出苗高峰 3～4 月（春性杂草），第二出苗高峰 4～5 月\n（夏秋季杂草）。","kw":["春小麦出草规律"],"why":"","orig":"春小麦出草规律：4 月出草，可能有两个高峰——第一出苗高峰 3～4 月（春性杂草），第二出苗高峰 4～5 月\n（夏秋季杂草）。","origLen":63},{"id":"weed-s211","k":"名词解释","q":"抛栽稻田特点","core":"抛栽稻田特点：类型多（大苗抛栽、小苗抛栽）→ 方式多（人工抛栽、机械抛栽）→ 宜化…；抛栽是移栽的一种特殊形式，其化防技术参考移栽稻 田","kw":["抛栽稻田特点","抛栽是移栽的一种特殊形式，…"],"why":"","orig":"抛栽稻田特点：类型多（大苗抛栽、小苗抛栽）→ 方式多（人工抛栽、机械抛栽）→ 宜化防（人工不易操作）→\n不适人工 → 主靠化防 → 边缘化（插秧移栽）→ 抛秧渐少。抛栽是移栽的一种特殊形式，其化防技术参考移栽稻\n田。","origLen":108},{"id":"weed-s212","k":"名词解释","q":"玉米田杂草的为害特点","core":"玉米田杂草为害特点：只有比玉米出苗早或几乎与玉米同时出苗的杂草才会在竞争中占据优势…；晚于玉米出苗的杂草因玉米已占据生态位优势， 对玉米产量影响不大，但从杂草种子库角度…","kw":["玉米田杂草为害特点","晚于玉米出苗的杂草因玉米已…"],"why":"","orig":"玉米田杂草为害特点：只有比玉米出苗早或几乎与玉米同时出苗的杂草才会在竞争中占据优势，造成严重为害\n（玉米生长快、封行早，尤以夏玉米为甚，且玉米是 C₄ 植物）；晚于玉米出苗的杂草因玉米已占据生态位优势，\n对玉米产量影响不大，但从杂草种子库角度看会对下一季/下一年作物产生较重为害。","origLen":140},{"id":"weed-s213","k":"名词解释","q":"大豆田杂草发生特点","core":"大豆田杂草发生特点：春大豆区（黑、吉、辽及内蒙东部）分四个时段出草——4 月上旬多…；4 月下～5 月上（野燕麦、藜、卷茎蓼、酸模叶蓼、刺儿菜、苣荬菜）；5 月下～6 月 中晚春性（稗草、狗尾草、鸭跖草、马齿苋、苋菜、苍耳、龙葵）；6 月下～7 月上（香薷、野苋、马唐、铁苋 菜、猪毛菜等）；黄淮海流域夏大豆区杂草在 6～8 月相对集中为一个出草高峰","kw":["大豆田杂草发生特点","4 月下～5 月上（野燕麦…","5 月下～6 月 中晚春性…","6 月下～7 月上（香薷、…","黄淮海流域夏大豆区杂草在…","一般在播种后 5～25 d…"],"why":"","orig":"大豆田杂草发生特点：春大豆区（黑、吉、辽及内蒙东部）分四个时段出草——4 月上旬多年生和越年生（荠\n菜、问荆、大蓟、蒿属）；4 月下～5 月上（野燕麦、藜、卷茎蓼、酸模叶蓼、刺儿菜、苣荬菜）；5 月下～6 月\n中晚春性（稗草、狗尾草、鸭跖草、马齿苋、苋菜、苍耳、龙葵）；6 月下～7 月上（香薷、野苋、马唐、铁苋\n菜、猪毛菜等）。黄淮海流域夏大豆区杂草在 6～8 月相对集中为一个出草高峰；一般在播种后 5～25 d 出草数\n量可达 90% 左右，整个出草期持续 40 d 左右。","origLen":240},{"id":"weed-s222","k":"简答","q":"结合玉米生长特点，阐述为何中耕适合玉米田除草？","core":"1. 玉米生长快、封行早（特别是夏玉米），行距较宽，苗期到中期有足够的行间空间供机…；2. 早 于或与玉米同时出苗的杂草危害最重，只有把这批杂草在封行前除掉才能保住玉米…；3. 玉米为 C₄ 植物、竞争力强，中耕除草不会因松土 伤根而影响玉米生长（与小麦…；4. 中耕可同时培土、追肥，除草—施肥一次作业，经济高效；5. 小麦—玉米连作时前茬小麦田的葎草、打碗花、田旋花等可继续危害玉米，行间套种、…","kw":["1. 玉米生长快、封行早（…","2. 早 于或与玉米同时出…","3. 玉米为 C₄ 植物、…","4. 中耕可同时培土、追肥…","5. 小麦—玉米连作时前茬…"],"why":"","orig":"1. 玉米生长快、封行早（特别是夏玉米），行距较宽，苗期到中期有足够的行间空间供机械或人工作业。 2. 早\n于或与玉米同时出苗的杂草危害最重，只有把这批杂草在封行前除掉才能保住玉米的生态位优势；晚出苗杂草虽当\n年危害轻，但会结实进入种子库危害下茬，中耕也是清除它们。 3. 玉米为 C₄ 植物、竞争力强，中耕除草不会因松土\n伤根而影响玉米生长（与小麦等须浅耕作物不同）。 4. 中耕可同时培土、追肥，除草—施肥一次作业，经济高效。\n5. 小麦—玉米连作时前茬小麦田的葎草、打碗花、田旋花等可继续危害玉米，行间套种、机械中耕是最有效的手段；\n宽行播种机械适用。","origLen":279},{"id":"weed-s223","k":"简答","q":"稻田杂草\"二封一杀/补\"技术的核心是什么？","core":"1. 核心是按水稻生育节律卡住三个关键时期，土壤封闭为主、茎叶处理为辅，环环相扣；2. 一封（稻田整地 灌水后、移栽前 3～5 d）：土壤封闭杀芽期杂草；3. 二封（移栽后 7 d、秧苗缓苗后）：再封一次杀萌发杂草；缓 苗期丙草胺等要求…；4. 一杀/补（缓苗后 1 个分蘖至分蘖末期、杂草 2～3 叶期）：茎叶 喷雾杀大…；5. 两条纪律：一封与二封用药种类尽量不同（避免药害、增加抗性选择压）；一 杀/补…","kw":["1. 核心是按水稻生育节律…","2. 一封（稻田整地 灌水…","3. 二封（移栽后 7 d…","4. 一杀/补（缓苗后 1…","5. 两条纪律","6. 配套农业防治"],"why":"","orig":"1. 核心是按水稻生育节律卡住三个关键时期，土壤封闭为主、茎叶处理为辅，环环相扣。 2. 一封（稻田整地\n灌水后、移栽前 3～5 d）：土壤封闭杀芽期杂草。 3. 二封（移栽后 7 d、秧苗缓苗后）：再封一次杀萌发杂草；缓\n苗期丙草胺等要求水层勿淹心叶，否则易药害。 4. 一杀/补（缓苗后 1 个分蘖至分蘖末期、杂草 2～3 叶期）：茎叶\n喷雾杀大龄杂草，并视草情\"补\"。 5. 两条纪律：一封与二封用药种类尽量不同（避免药害、增加抗性选择压）；一\n杀/补视草情选单剂或混剂。 6. 配套农业防治：合理轮作（麦茬稻改油菜稻/瓜后稻/豆后稻，危害降 50%）、腐熟秸\n秆肥与厩肥、清理水源田埂、水层管理以水控草、生育后期人工拔草割刈减少种子库输入。","origLen":324},{"id":"weed-s224","k":"简答","q":"冬小麦与春小麦在杂草防治上有何异同？","core":"1. 相同：均有春、秋两个出草高峰，都需在苗前土壤封闭＋苗后茎叶处理两道防线；都以…；2. 不同（发生规律）：冬小麦第一高峰在冬前、第二高峰在返青至分蘖结束；春小麦第一…；3. 不同（药剂与时期）：冬小麦田（尤其稻茬麦田）药剂以 苯磺隆、氟唑·苯磺隆、二…；4. 不同（杂草谱）：北方旱茬麦田以播娘蒿等阔叶草为优势种；淮河以南稻茬麦田 以看…","kw":["1. 相同","2. 不同（发生规律）","3. 不同（药剂与时期）","4. 不同（杂草谱）"],"why":"","orig":"1. 相同：均有春、秋两个出草高峰，都需在苗前土壤封闭＋苗后茎叶处理两道防线；都以看麦娘（日本看麦\n娘）、野燕麦、猪殃殃、牛繁缕、播娘蒿等为主要优势种；均可用深翻深松、早播密植、合理轮作、绿肥抑草等农业\n措施。 2. 不同（发生规律）：冬小麦第一高峰在冬前、第二高峰在返青至分蘖结束；春小麦第一高峰在3～4 月\n（春性杂草）、第二高峰在4～5 月（夏秋季杂草）。 3. 不同（药剂与时期）：冬小麦田（尤其稻茬麦田）药剂以\n苯磺隆、氟唑·苯磺隆、二磺·炔草酯、环吡·异丙隆、氯氟吡·苯磺隆、双氟·唑草酮等阔叶与禾阔兼治药剂为主，春季\n返青后是春季高峰的关键施药期；春小麦区野燕麦危害重，多用燕麦畏等硫代氨基甲酸酯类或二磺·炔草酯，且西北\n干旱区需重视土壤墒情与混土。 4. 不同（杂草谱）：北方旱茬麦田以播娘蒿等阔叶草为优势种；淮河以南稻茬麦田\n以看麦娘（日本看麦娘）为优势种。","origLen":388},{"id":"weed-s225","k":"简答","q":"结合大豆的自身特点，阐述为何豆田中禾本科杂草的防治要比阔叶杂草更容易？","core":"1. 大豆是阔叶（双子叶）作物，与禾本科杂草形态差异大：大豆叶片平伸、面积大、蜡质…；2. 阔叶杂草与大豆同为双子叶、形态相 似，形态选择性与时差选择性难以发挥作用，只…；3. 大豆田间有大量禾本科杂草（稗草、野黍、牛筋草、大狗尾 草、狗尾草、马唐），因…；4. 大豆茎秆脆、叶片大， 宜保护性定向喷雾，也便于控制药液不接触大豆","kw":["1. 大豆是阔叶（双子叶）…","2. 阔叶杂草与大豆同为双…","3. 大豆田间有大量禾本科…","4. 大豆茎秆脆、叶片大，…"],"why":"","orig":"1. 大豆是阔叶（双子叶）作物，与禾本科杂草形态差异大：大豆叶片平伸、面积大、蜡质层薄、幼芽裸露无叶\n鞘保护，而禾本科杂草叶片竖立狭小、蜡质层厚、顶芽被叶鞘包围，对触杀性除草剂天然不敏感；因此可以用阔叶\n除草剂安全地\"保大豆、杀禾草\"（精喹禾灵、乙羧氟草醚＋烯草酮等）。 2. 阔叶杂草与大豆同为双子叶、形态相\n似，形态选择性与时差选择性难以发挥作用，只能靠生化选择（不同代谢能力，如异噁唑草酮 HPPD 抑制剂对玉米\n安全而对大豆有残留药害）与位差/茎叶喷施技术。 3. 大豆田间有大量禾本科杂草（稗草、野黍、牛筋草、大狗尾\n草、狗尾草、马唐），因此\"杀禾保豆\"的药剂与配套技术非常成熟、成本低、选择性强。 4. 大豆茎秆脆、叶片大，\n宜保护性定向喷雾，也便于控制药液不接触大豆。","origLen":341},{"id":"weed-s226","k":"简答","q":"作物田中常用的杂草防治措施有哪些（化防除外）？请列举水稻、小麦和玉米适合哪些措施。","core":"1. 常用非化防措施：；① 精选种子与植物检疫；② 轮作（水旱轮作、麦稻轮作、麦—玉米—大豆轮作）；③ 耕 作（深翻深松、耕翻诱发、中耕除草）；④ 覆盖（秸秆覆盖、地膜覆盖、绿肥、翻耕灭茬盖草）","kw":["1. 常用非化防措施","① 精选种子与植物检疫","② 轮作（水旱轮作、麦稻轮…","③ 耕 作（深翻深松、耕翻…","④ 覆盖（秸秆覆盖、地膜覆…","⑤ 水层管理（以 水控草）"],"why":"","orig":"1. 常用非化防措施：① 精选种子与植物检疫；② 轮作（水旱轮作、麦稻轮作、麦—玉米—大豆轮作）；③ 耕\n作（深翻深松、耕翻诱发、中耕除草）；④ 覆盖（秸秆覆盖、地膜覆盖、绿肥、翻耕灭茬盖草）；⑤ 水层管理（以\n水控草）；⑥ 合理密植、增施基肥等栽培调控（窄行密植、合理水肥促早发）；⑦ 生物防治（稻鸭共养、稻鱼共\n养、鹅—高秆作物、昆虫与病原微生物）；⑧ 生育后期拿大草、人工拔草割刈减少种子库输入。 2. 水稻：精选种子\n与检疫、清理水源田埂、水旱轮作、施用腐熟秸秆肥和厩肥、湿润立苗早发壮苗、早建水层以水控草、提早封行以苗\n控草、稻鸭/稻鱼共养、生防菌与昆虫天敌、生育后期人工拔草割刈。 3. 小麦：深翻深松、合理轮作（麦—稻、麦—\n玉米或大豆）、早播密植（提早封垄郁闭，抑制稗草、马唐、鸭跖草萌发出苗）、绿肥抑草、麦种调入调出检疫与播\n前水选筛选、燕麦叶枯菌防野燕麦及黑麦草、胶孢炭疽菌防波斯婆婆纳。 4. 玉米：宽行播种＋机械中耕、行间套种\n（大豆、花生、马铃薯）、免耕夏玉米加强小麦管理严防夏生杂草萌发、秸秆覆盖抑草 30%～50%、前茬麦田葎草/\n打碗花/田旋花重点清除。","origLen":493},{"id":"weed-s227","k":"简答","q":"根据蔬菜的种植类型和特点，简述什么样的除草剂适合在蔬菜田中使用？","core":"1. 蔬菜品种多（豆类、瓜类、茄果类、叶菜类）、栽培方法复杂、耕作方式多样、栽培地…；2. 茄果类：移栽前土壤喷雾浅混土，用 48% 氟乐灵 EC、48% 地乐胺 EC…；3. 叶菜类：播前 5～14 d 土壤处理、混土 5～7 cm（墒情好可不混土），…；4. 瓜类：苗前土壤喷雾，敌草隆、地乐胺、二甲戊灵 等；移栽时注意不伤苗；5. 韭菜类：播后苗前或苗后早期茎叶处理，二甲戊灵、噁草酮等","kw":["1. 蔬菜品种多（豆类、瓜…","2. 茄果类","3. 叶菜类","4. 瓜类","5. 韭菜类","6. 水生蔬菜"],"why":"","orig":"1. 蔬菜品种多（豆类、瓜类、茄果类、叶菜类）、栽培方法复杂、耕作方式多样、栽培地区广、气候差异大，\n因此要求除草剂高度安全（选择性极强）、低毒、低残留，且能适应不同栽培制度（移栽前土壤处理、播前混土、\n苗后茎叶处理）。 2. 茄果类：移栽前土壤喷雾浅混土，用 48% 氟乐灵 EC、48% 地乐胺 EC、33% 二甲戊灵 EC，防\n一年生禾本科及部分阔叶杂草。 3. 叶菜类：播前 5～14 d 土壤处理、混土 5～7 cm（墒情好可不混土），用二甲戊\n灵、丁草胺、氟乐灵、地乐胺；苗后用杀草丹、吡氟氯草灵。 4. 瓜类：苗前土壤喷雾，敌草隆、地乐胺、二甲戊灵\n等；移栽时注意不伤苗。 5. 韭菜类：播后苗前或苗后早期茎叶处理，二甲戊灵、噁草酮等。 6. 水生蔬菜：扑草\n净、噁草酮等，注意对水生生物的安全性。 7. 一般原则：叶菜类严格遵守安全间隔期，优先选用土壤处理和播前处\n理，慎用易漂移、易造成药害的品种。","origLen":408},{"id":"weed-s228","k":"简答","q":"果园中杂草化防与其它作物相比有何优势？","core":"1. 行距宽、树冠高大，行间作物与杂草高度差大，可充分利用空间位差选择性（定向喷雾…；2. 果园多以多年生杂草和多年生禾本科杂草为主（白茅、乌敛莓、水花生、刺儿菜、 香…；3. 可用土壤位差选择性（深根作物生育期处理，如西玛津防果园杂草），避开浅层果树新根；4. 化防省工、高 效，与人工除草、果园生草（以草抑草，种植三叶草、鸭茅、紫穗槐）…；5. 局限：避开树干和果树滴水线附近，注意飘移药害；幼树、未结果树与定植果园须谨慎…","kw":["1. 行距宽、树冠高大，行…","2. 果园多以多年生杂草和…","3. 可用土壤位差选择性（…","4. 化防省工、高 效，与…","5. 局限","7.1 水稻田 栽培方式/…"],"why":"","orig":"1. 行距宽、树冠高大，行间作物与杂草高度差大，可充分利用空间位差选择性（定向喷雾、保护性喷雾），\n把药液打到杂草而避开果树。 2. 果园多以多年生杂草和多年生禾本科杂草为主（白茅、乌敛莓、水花生、刺儿菜、\n香附子等），草甘膦、百草枯等灭生性除草剂对多年生杂草效果好，可定向喷洒，对根系发达的多年生果树相对安\n全。 3. 可用土壤位差选择性（深根作物生育期处理，如西玛津防果园杂草），避开浅层果树新根。 4. 化防省工、高\n效，与人工除草、果园生草（以草抑草，种植三叶草、鸭茅、紫穗槐）相结合，兼顾保墒、固土、肥地与保护天\n敌。 5. 局限：避开树干和果树滴水线附近，注意飘移药害；幼树、未结果树与定植果园须谨慎（敏感树种按要求提\n前施药）。\n七、主要作物药剂表\n7.1 水稻田\n栽培方式/时期\n药剂\n剂量\n施用方式\n防治对象\n旱育秧田·播后苗前土壤封闭\n36% 丁·噁 EC\n1200–\n1500 mL\n盖土后覆膜前兑水 450 kg 均\n匀喷雾\n一年生杂草\n旱育秧田·播后苗前土壤封闭\n60% 新马歇特（含水稻安\n全剂的丁草胺）或 60% 丁\n草胺 EC\n900–\n1500 mL\n盖土后覆膜前兑水 450 kg 均\n匀喷雾\n一年生杂草\n旱育秧田·播后苗前土壤封闭\n40% 丁·扑 EC\n1200–\n1600 mL\n盖土后覆膜前兑水 450 kg 均\n匀喷雾\n一年生杂草\n旱育秧田·苗后茎叶\n36% 苄·二氯 WP\n600–750\ng\n秧苗 2–3 叶期茎叶喷雾\n一年生杂草\n旱/水育秧田·苗后茎叶\n60 g/L 五氟·氰氟草 OD\n1500–\n1725 mL\n稗草 1–1.5 叶期茎叶喷雾\n一年生杂草\n旱/水育秧田·苗后茎叶\n25 g/L 五氟磺草胺 OD\n495–705\nmL\n稗草 1.5–2.5 叶期茎叶喷雾\n一年生杂草\n旱/水育秧田·苗后茎叶\n100 g/L 氰氟草酯 EC\n750–\n1050 mL\n稗草 1.5–2.5 叶期茎叶喷雾\n稗草\n旱/水育秧田·苗后茎叶\n1% 噁嗪草酮 SC\n3000–\n3750 mL\n播前 1 d 或水稻 1 叶 1 心期喷\n雾\n稗草、千金子、异型\n莎草\n水育秧田·苗后\n60% 丁草胺 EC\n900–\n1500 mL\n秧苗 1–1.5 叶期拌湿细土 150\nkg 撒施\n一年生杂草\n水育秧田·苗后\n10% 苄嘧磺隆 WP\n150–300\ng\n阔叶草 2–4 叶期茎叶喷雾\n阔叶草和莎草\n水育秧田·苗后\n48% 苯达松 AS\n2250 mL\n秧苗 4 叶期后茎叶喷雾\n阔叶草和莎草\n水育秧田·苗后\n20% 氯氟吡氧乙酸 EC\n600–900\nmL\n秧苗 4 叶期后茎叶喷雾\n阔叶草和莎草\n水育秧田·苗后\n20% 2 甲 4 氯 AS\n3000–\n3750 mL\n秧苗 4 叶期后茎叶喷雾（后期\n仍有莎草可于起秧前 7 d 处\n理）\n阔叶草和莎草\n移栽稻田·一封（移栽前 3–5\nd）\n35% 丙噁·丁草胺 EW\n1500–\n1800 mL\n土壤喷雾、毒土法撒施\n一年生杂草\n移栽稻田·一封\n26% 丙噁·乙氧氟 OD\n675–750\nmL\n兑水 150 kg 甩施\n一年生杂草\n移栽稻田·一封\n40% 噁草·丙草胺 EW\n1200–\n1600 mL\n毒土法撒施\n一年生杂草\n移栽稻田·一封\n26% 松·丙噁·丙草 EC\n1275–\n1500 mL\n土壤喷雾\n一年生杂草\n移栽稻田·一封\n40% 丙草胺·西草净·乙氧氟\nEC\n600–\n1200 mL\n毒土法撒施\n一年生杂草\n移栽稻田·一封\n27% 氟酮·呋喃酮（垦多）\nSC\n240–360\nmL\n移栽当天毒土法或甩施\n一年生杂草\n移栽稻田·二封（移栽后 7\nd）\n24% 吡嘧·丙噁 OD\n225–375\nmL\n毒土法撒施\n一年生杂草\n栽培方式/时期\n药剂\n剂量\n施用方式\n防治对象\n移栽稻田·二封\n55% 吡嘧·丙草胺 WP\n750–\n1050 g\n毒土法撒施\n一年生杂草\n移栽稻田·二封\n35% 苄·丁 WP\n1800–\n2250 mL\n土壤喷雾、毒土法撒施\n一年生杂草\n移栽稻田·一杀/补（缓苗后 1\n个分蘖至分蘖末期）\n25 g/L 五氟磺草胺 OD\n600–\n1200 mL\n茎叶喷雾\n一年生杂草（抗性发\n展快）\n移栽稻田·一杀/补\n5% 嘧啶肟草醚 EC\n600–750\nmL\n茎叶喷雾\n一年生杂草、千金子\n（对水稻伤害大）\n移栽稻田·一杀/补\n25 g/L 氰氟草酯 EW\n900–\n1050 mL\n茎叶喷雾\n稗草、千金子（大龄\n稗草有效）\n移栽稻田·一杀/补\n20% 二氯喹啉草酮 OD\n3000–\n4500 mL\n茎叶喷雾\n稗草（ALS 等抗性稗\n草）\n移栽稻田·一杀/补\n3% 氯氟吡啶酯 EC\n600–\n1200 mL\n茎叶喷雾\n一年生杂草、野慈\n姑、稗草、千金子\n移栽稻田·一杀/补\n20% 氯氟吡氧乙酸异辛酯\nEC\n900–\n1050 mL\n茎叶喷雾\n阔叶杂草\n移栽稻田·一杀/补\n480 g/L 灭草松 AS\n2250–\n3000 g\n茎叶喷雾\n阔叶杂草及莎草\n移栽稻田·一杀/补\n46% 2 甲·灭草松 AS\n1995–\n2505 mL\n茎叶喷雾\n阔叶杂草及莎草\n旱直播稻田·播后苗前\n60% 噁草·丁草胺 EC\n1200–\n1500 mL\n播后苗前土壤喷雾\n一年生杂草\n旱直播稻田·播后苗前\n40% 甲戊·噁草酮 SC\n1800–\n2250 mL\n播后苗前土壤喷雾\n一年生杂草\n旱直播稻田·播后苗前\n20% 苄嘧·二甲戊 WP\n600–960\nmL\n播后苗前土壤喷雾\n一年生杂草\n旱直播稻田·播后苗前\n47% 异隆·丙·氯吡 WP\n900–\n1800 mL\n播后苗前土壤喷雾\n一年生杂草\n水直播稻田·播前/播后\n600 g/L 新马歇特 EC\n900–\n1500 mL\n播前耙田甩施或播后 7 d 内土\n壤喷雾\n一年生杂草\n水直播稻田\n30% 扫弗特（含水稻安全\n剂的丙草胺）EC\n750–\n1125 mL\n催芽种子播种后、稗草 1.5 叶\n期前土壤喷雾\n一年生杂草\n水直播稻田\n扫弗特＋苄嘧磺隆/吡嘧磺\n隆；新马歇特＋苄嘧磺隆/\n吡嘧磺隆\n—\n增加对莎草和阔叶草的防效，\n方法参照单剂\n莎草和阔叶草\n7.2 小麦田\n麦田类型/群落\n时期\n药剂\n剂量\n施用方式\n防治对象\n稻茬麦田\n播后苗前\n土壤封闭\n41% 氟噻草胺 SC\n900–1350 mL\n播后苗前土\n壤喷雾\n冬小麦田一年生禾\n草（抑制阔叶杂\n草）\n稻茬麦田\n播后苗前\n土壤封闭\n50% 特定净 SC\n2400–3600 mL\n播后苗前土\n壤喷雾\n冬小麦田一年生杂\n草\n稻茬麦田\n播后苗前\n土壤封闭\n40% 异隆·乙草胺 WP\n1800–2400 g\n播后苗前土\n壤喷雾\n冬小麦田一年生杂\n草\n稻茬麦田\n播后苗前\n土壤封闭\n50% 噻磺·乙草胺 WP\n1050–1200 g\n播后苗前土\n壤喷雾\n冬小麦田一年生杂\n草\n稻茬麦田\n播后苗前\n土壤封闭\n47% 异隆·丙·氯吡嘧 WP\n1800–2250 g\n播后苗前土\n壤喷雾\n冬小麦田一年生杂\n草\n稻茬麦田\n苗后茎叶\n10% 唑啉草酯·甲基二磺隆 OD\n675–825 mL\n苗后茎叶喷\n雾\n冬小麦田一年生杂\n草\n稻茬麦田\n苗后茎叶\n31% 异丙隆·唑啉草酯 OD\n2250–3000 mL\n苗后茎叶喷\n雾\n冬小麦田一年生杂\n草\n稻茬麦田\n苗后茎叶\n25% 环吡·异丙隆 OD\n2400–3750 mL\n苗后茎叶喷\n雾\n一年生杂草、禾草\n及部分阔叶草\n稻茬麦田\n苗后茎叶\n75% 氟唑·苯磺隆 WG\n60–75 g\n苗后茎叶喷\n雾\n冬小麦田一年生杂\n草\n稻茬麦田\n苗后茎叶\n9% 二磺·炔草酯 OD\n600–750 mL\n苗后茎叶喷\n雾\n冬小麦田一年生杂\n草\n旱茬麦田（野燕麦＋\n阔叶共优）\n苗后茎叶\n9% 二磺·炔草酯 OD\n600–750 mL\n茎叶喷雾\n冬小麦田一年生杂\n草\n旱茬麦田（野燕麦＋\n阔叶共优）\n苗后茎叶\n6.9% 骠马（含安全剂的精噁唑禾草\n灵）EW ＋ 20% 氯氟吡氧乙酸 EC\n或 75% 苯磺隆 WG\n600–750 mL ＋\n600–750 mL 或\n1–2 g\n茎叶喷雾\n冬小麦田一年生杂\n草\n旱茬麦田（野燕麦＋\n阔叶共优）\n苗后茎叶\n65% 吡酰·异丙隆 SC\n1500–2550 mL\n茎叶喷雾\n冬小麦田一年生杂\n草\n旱茬麦田（阔叶为优\n势种群）\n苗后茎叶\n8% 双氟·唑草酮 SC\n150–225 mL\n茎叶喷雾\n冬小麦田一年生阔\n叶杂草\n旱茬麦田（阔叶为优\n势种群）\n苗后茎叶\n20% 氯吡·苯磺隆 WP\n450–600 mL\n茎叶喷雾\n冬小麦田一年生阔\n叶杂草\n旱茬麦田（阔叶为优\n势种群）\n苗后茎叶\n15% 双氟·氯氟吡 SE\n600–1200 mL\n茎叶喷雾\n冬小麦田一年生阔\n叶杂草\n旱茬麦田（阔叶为优\n势种群）\n苗后茎叶\n70.5% 2 甲·唑草酮 WP\n600–750 mL\n茎叶喷雾\n冬小麦田一年生阔\n叶杂草\n7.3 玉米田\n时期\n类别\n药剂\n剂量\n施用方式\n防治对象与备注\n播后苗\n前\n单剂\n50% 乙草胺 EC\n1500–2250\nmL\n播后苗前土壤喷雾\n主防一年生禾本科及部分阔叶杂草\n播后苗\n前\n单剂\n960 g/L 精异丙甲草胺 EC\n900–1350\nmL\n播后苗前土壤喷雾\n主防一年生禾本科及部分阔叶杂草\n播后苗\n前\n单剂\n20% 异噁唑草酮 SC\n450–600 mL\n播后苗前土壤喷雾\n防除玉米田一年生杂草，防阔叶优于禾本\n科\n播后苗\n前\n单剂\n10% 唑嘧磺草胺 SC\n375–600 mL\n播后苗前土壤喷雾\n防除玉米田一年生阔叶杂草\n播后苗\n前\n单剂\n87.5% 2,4-滴异辛酯 EC\n600–660 mL\n播后苗前土壤喷雾\n防除玉米田一年生阔叶杂草\n播后苗\n前\n单剂\n50% 莠去津 SC\n2100–3000\nmL\n播后苗前土壤喷雾\n因淋溶型及对后茬作物残留要害，一般不\n单独使用\n播后苗\n前\n混剂\n40% 乙·莠合剂 SE\n1500–3000\nmL\n播后苗前土壤喷雾\n防除玉米田一年生杂草\n播后苗\n前\n混剂\n26% 噻酮·异噁唑（爱玉\n优）SC\n455–545 mL\n播后苗前土壤喷雾\n防除玉米田一年生杂草\n播后苗\n前\n混剂\n34% 异噁唑·莠 SE\n2250–3000\nmL\n播后苗前土壤喷雾\n防除玉米田一年生杂草\n播后苗\n前\n混剂\n68% 乙·莠·滴辛酯 SE\n1500–2700\nmL\n播后苗前土壤喷雾\n防除玉米田一年生杂草\n播后苗\n前\n混剂\n56% 乙·莠·唑嘧胺 SE\n3000–4500\nmL\n播后苗前土壤喷雾\n防除玉米田一年生杂草\n播后苗\n前\n混剂\n38.5% 硝·精·莠去津胺 SE\n5250–6750\nmL\n播后苗前土壤喷雾\n防除玉米田一年生杂草\n苗后茎\n叶\n单剂\n10% 硝磺草酮 SC\n1500–2250\nmL\n玉米 3–5 叶期茎叶\n喷雾\n防一年生杂草，对狗尾草等禾本科防效弱\n于阔叶\n苗后茎\n叶\n单剂\n30% 苯唑草酮胺 SC\n75–90 mL\n玉米 3–5 叶期茎叶\n喷雾\n对铁苋菜、酢浆草防效差，对香附子无效\n苗后茎\n叶\n单剂\n40 g/L 烟嘧磺隆 OD\n1200–1500\nmL\n玉米 3–5 叶期茎叶\n喷雾\n苘麻对其耐受性较强\n苗后茎\n叶\n单剂\n20% 氯氟吡氧乙酸 EC\n600–750 mL\n玉米 3–5 叶期茎叶\n喷雾\n防一年生阔叶杂草\n苗后茎\n叶\n单剂\n48% 麦草畏 AS\n375–600 mL\n玉米 3–5 叶期茎叶\n喷雾\n防一年生阔叶杂草\n苗后茎\n叶\n单剂\n10% 草甘膦 AS\n3000–5250\nmL\n玉米苗后保护性喷\n雾\n防一年生阔叶杂草\n苗后茎\n叶\n混剂\n30% 烟·硝·莠去津 OD\n1500–1950\nmL\n茎叶喷雾\n玉米田一年生杂草\n苗后茎\n叶\n混剂\n43% 苯唑·莠去津 SC\n1200–1800\nmL\n茎叶喷雾\n玉米田一年生杂草\n苗后茎\n叶\n混剂\n22% 氯吡·硝·烟嘧 OD\n1350–1500\nmL\n茎叶喷雾\n玉米田一年生杂草\n时期\n类别\n药剂\n剂量\n施用方式\n防治对象与备注\n苗后茎\n叶\n混剂\n30% 辛·烟·氯氟吡 OD\n750–1200\nmL\n茎叶喷雾\n玉米田一年生杂草\n苗后茎\n叶\n混剂\n34% 烟·莠·滴辛酯 OD\n1500–1800\nmL\n茎叶喷雾\n玉米田一年生杂草\n苗后茎\n叶\n混剂\n32% 砜·硝·氯氟吡 OD\n900–1200\nmL\n茎叶喷雾\n玉米田一年生杂草\n7.4 大豆田\n时期\n药剂\n剂量\n施用方式\n防治对象与备注\n播后苗前\n土壤处理\n48% 异噁草松 EC\n2100–3600 mL\n播后苗前土\n壤喷雾\n防除大豆田一年生杂草；对下茬玉米、小\n麦安全性差\n播后苗前\n土壤处理\n960 g/L 精异丙甲草胺 EC\n900–1200 mL\n播后苗前土\n壤喷雾\n主防一年生禾本科及部分阔叶杂草\n播后苗前\n土壤处理\n50% 嗪酮·乙草胺 EC\n2250–3000 mL\n播后苗前土\n壤喷雾\n防除大豆田一年生杂草\n播后苗前\n土壤处理\n45% 异松·乙草胺 EC\n2250–3000 mL\n播后苗前土\n壤喷雾\n防除大豆田一年生杂草；对下茬玉米、小\n麦安全性差（特别是东北地区）\n播后苗前\n土壤处理\n10% 唑嘧磺草胺 SC ＋ 50%\n乙草胺 EC\n400–600 mL ＋ 900–\n1500 mL\n播后苗前土\n壤喷雾\n防除大豆田一年生杂草\n苗后茎叶\n处理\n15% 精喹·氟磺胺 ME\n1500–2700 mL\n苗后茎叶喷\n雾\n主防大豆田一年生杂草\n苗后茎叶\n处理\n50% 氟胺·灭草松 AS\n1500–1800 mL\n苗后茎叶喷\n雾\n主防大豆田一年生杂草\n苗后茎叶\n处理\n18% 松·喹·氟磺胺 EC\n2700–3000 mL\n苗后茎叶喷\n雾\n主防大豆田一年生杂草\n苗后茎叶\n处理\n38% 灭·喹·氟磺胺 ME\n1050–1950 mL\n苗后茎叶喷\n雾\n主防大豆田一年生杂草\n苗后茎叶\n处理\n10% 乙羧氟草醚 ME ＋ 24%\n烯草酮 EC 或 5% 精喹禾灵\nEC\n450–900 mL ＋ 450–\n600 mL 或 750–1200\nmL\n苗后茎叶喷\n雾\n主防大豆田一年生杂草（杀禾保豆）","origLen":5854},{"id":"weed-s214","k":"填空","q":"稻田杂草第一个出草高峰在播、栽、抛后__d（秧田_d），第二个高峰在播、栽、抛后___d 左右。","core":"10 · 5～7 · 20","kw":[],"why":"","orig":"10 · 5～7 · 20","origLen":13},{"id":"weed-s215","k":"填空","q":"移栽稻田\"二封一杀\"中，一封在移栽前__d，二封在移栽后_d（秧苗缓苗后），一杀/补在移栽缓苗后个分 蘖至分蘖末期、杂草___叶期。","core":"3～5 · 7 · 1 · 2～3","kw":[],"why":"","orig":"3～5 · 7 · 1 · 2～3","origLen":17},{"id":"weed-s216","k":"填空","q":"冬小麦两个出草高峰为__和_；春小麦第一高峰月，第二高峰___月。","core":"冬前 · 春季 · 3～4 · 4～5","kw":[],"why":"","orig":"冬前 · 春季 · 3～4 · 4～5","origLen":19},{"id":"weed-s217","k":"填空","q":"黄淮海流域夏大豆区杂草集中在__月出草，播种后_～d 出草数量可达 90% 左右，整个出草期持续___d 左 右。","core":"6～8 · 5 · 25 · 40","kw":[],"why":"","orig":"6～8 · 5 · 25 · 40","origLen":17},{"id":"weed-s218","k":"填空","q":"稻田农业防治中，改__茬稻为油菜稻、瓜后稻或豆后稻，可使杂草危害降低____%。","core":"麦 · 50","kw":[],"why":"","orig":"麦 · 50","origLen":6},{"id":"weed-s219","k":"填空","q":"小麦—玉米连作秸秆覆盖，可抑草__%～____%，并保墒、促生长。","core":"30 · 50","kw":[],"why":"","orig":"30 · 50","origLen":7},{"id":"weed-s220","k":"填空","q":"稻田常见杂草种类约__种；玉米田主要杂草中禾本科有牛筋草、_、狗尾草、稗草，阔叶类有___、苍耳、 马齿苋、醴肠、铁苋菜、田旋花、苣荬菜等。","core":"100 · 马唐 · 苘麻","kw":[],"why":"","orig":"100 · 马唐 · 苘麻","origLen":13},{"id":"weed-s221","k":"填空","q":"果园杂草化防原则：实生苗圃—选用__较强的除草剂；多年生杂草为主—_为主，土壤封闭为辅；一年生 杂草为主—___为主，茎叶处理为辅。","core":"选择性 · 茎叶处理 · 土壤封闭处理","kw":[],"why":"","orig":"选择性 · 茎叶处理 · 土壤封闭处理","origLen":19}]}];
+</script>
+<script>(function () {
+  'use strict';
+  const DATA = window.SK_DATA || [];
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+  const kcls = k => k === '论述' ? 'essay' : (k === '简答' ? 'qa' : (k === '填空' ? 'fill' : 'def'));
+  const shortTitle = t => t.replace(/（.*$/, '');
+
+  // ── flatten cards
+  const cards = [];
+  DATA.forEach(b => b.cards.forEach(c => {
+    c.blk = b.id; c.bno = b.no; c.btitle = b.title;
+    c._hay = (c.q + ' ' + c.core + ' ' + c.kw.join(' ') + ' ' + (c.why || '') + ' ' + (c.note || '') + ' ' + c.id).toLowerCase();
+    cards.push(c);
+  }));
+  const byId = new Map(cards.map(c => [c.id, c]));
+  const TOTAL = cards.length;
+  const DEF_TOTAL = cards.filter(c => c.k === '名词解释').length;
+  const EXAM_TOTAL = TOTAL;   // 要考的可背总数（不含定义）
+
+  // ── persisted progress
+  const LS = 'weed_skel_v1';
+  let done = new Set();
+  let hideDef = false;   // 名词解释（定义）期末不考：默认隐藏、不计进度
+  try {
+    const raw = JSON.parse(localStorage.getItem(LS) || '{}');
+    if (raw && Array.isArray(raw.done)) raw.done.forEach(id => { if (byId.has(id)) done.add(id); });
+    if (raw && raw.hideDef === false) hideDef = false;
+  } catch (e) {}
+  const save = () => { try { localStorage.setItem(LS, JSON.stringify({ done: [...done], hideDef })); } catch (e) {} };
+
+  // ── state
+  let curBlock = 'all';
+  let curFilter = 'all';   // all | todo | done
+  let qstr = '';
+  let shuffleOn = false;
+  let revealed = new Set();
+  let rnd = new Map();
+  let F = null;            // focus session
+
+  const elChips = $('blockChips'), elSections = $('sections'), elSearch = $('search');
+  const elSeg = $('filterSeg'), elHint = $('toolhint'), elExpand = $('btnExpand');
+  const elShuffle = $('btnShuffle'), elStart = $('btnStart'), focusEl = $('focus');
+  const elDefBtn = $('btnDef'), elDefNote = $('defNote');
+  const fbodyEl = document.querySelector('.fbody');
+
+  // ── build DOM
+  function chipHTML() {
+    let h = `<button class="bchip${curBlock === 'all' ? ' on' : ''}" data-bl="all">全部 <b>${EXAM_TOTAL}</b></button>`;
+    DATA.forEach(b => {
+      const n = b.cards.filter(c => true).length;
+      h += `<button class="bchip${curBlock === b.id ? ' on' : ''}" data-bl="${b.id}" title="${esc(b.title)} · 可考 ${n} 题"><i class="dot"></i>${b.no} ${esc(shortTitle(b.title))} <b>${n}</b></button>`;
+    });
+    return h;
+  }
+
+  function cardHTML(c) {
+    const d = done.has(c.id);
+    const fill = c.k === '填空';
+    const orig = c.orig
+      ? `<div class="origwrap"><button class="origbtn" type="button" data-orig aria-expanded="false">原文对照 ▾</button><div class="orig"><div class="orighead">原答案 · ${c.origLen || 0} 字（题库原文）</div><div class="origbody">${esc(c.orig)}</div></div></div>`
+      : '';
+    return `<article class="card${fill ? ' fill' : ''}${revealed.has(c.id) ? ' revealed' : ''}${d ? ' is-done' : ''}" data-id="${c.id}" data-bl="${c.blk}" tabindex="0" aria-label="${esc(c.k)}题：${esc(c.q)}">
+      <div class="qrow">
+        <span class="k k-${kcls(c.k)}">${esc(c.k)}</span>
+        <div class="qcol"><h3 class="qtext">${esc(c.q)}</h3><span class="qid">${c.id}</span></div>
+      </div>
+      <div class="peek"><span>${fill ? '✍ 先自己填，再看答案' : ' 先自己说 3 个关键词'}</span><em>${fill ? '点卡片看答案' : '点卡片看骨架'} <kbd>空格</kbd></em></div>
+      <div class="skel">
+        <p class="core">${esc(c.core)}</p>
+        ${c.kw && c.kw.length ? `<ul class="kw">${c.kw.map(k => `<li>${esc(k)}</li>`).join('')}</ul>` : ''}
+        ${c.why ? `<p class="why"><b>为什么</b>${esc(c.why)}</p>` : ''}
+        ${c.note ? `<p class="note"><b>注意</b>${esc(c.note)}</p>` : ''}
+        ${orig}
+      </div>
+      <div class="cact"><span class="st">${d ? '已背 ✓' : '未背'}</span><button class="gotbtn${d ? ' on' : ''}" data-got>${d ? '已背 ✓' : '背过了'}</button></div>
+    </article>`;
+  }
+
+  function sectionsHTML() {
+    return DATA.map(b => `<section class="block" id="blk-${b.id}" data-bl="${b.id}">
+      <div class="sechead">
+        <span class="sno">${b.no}</span>
+        <h2 class="stit">${esc(shortTitle(b.title))}</h2>
+        <span class="smeta">${esc(b.sub)}</span>
+        <button class="sfocus" data-focus-bl="${b.id}">▶ 练这组</button>
+      </div>
+      <p class="sintro">${esc(b.intro)}</p>
+      <div class="cards" data-bl="${b.id}">${b.cards.map(cardHTML).join('')}</div>
+    </section>`).join('');
+  }
+
+  elChips.innerHTML = chipHTML();
+  elSections.innerHTML = sectionsHTML();
+  const cardEls = [...elSections.querySelectorAll('.card')];
+  const cardElById = new Map(cardEls.map(el => [el.dataset.id, el]));
+  const cardEl = id => cardElById.get(id);
+  const hay = c => c._hay;
+
+  // ── filter / counts
+  function inScope(c) {
+    if (hideDef && c.k === '名词解释') return false;
+    if (curBlock !== 'all' && c.blk !== curBlock) return false;
+    if (qstr && hay(c).indexOf(qstr) === -1) return false;
+    return true;
+  }
+  function matches(c) {
+    if (!inScope(c)) return false;
+    if (curFilter === 'todo' && done.has(c.id)) return false;
+    if (curFilter === 'done' && !done.has(c.id)) return false;
+    return true;
+  }
+
+  function syncSeg() {
+    const sc = cards.filter(inScope);
+    const nDone = sc.filter(c => done.has(c.id)).length;
+    const nums = { all: sc.length, todo: sc.length - nDone, done: nDone };
+    elSeg.querySelectorAll('button').forEach(b => {
+      b.classList.toggle('on', b.dataset.f === curFilter);
+      let em = b.querySelector('em');
+      if (!em) { em = document.createElement('em'); b.appendChild(em); }
+      em.textContent = nums[b.dataset.f];
+    });
+  }
+
+  function paintCard(c) {
+    const el = cardEl(c.id);
+    if (!el) return;
+    const d = done.has(c.id);
+    el.classList.toggle('is-done', d);
+    el.querySelector('.st').textContent = d ? '已背 ✓' : '未背';
+    const btn = el.querySelector('[data-got]');
+    btn.classList.toggle('on', d);
+    btn.textContent = d ? '已背 ✓' : '背过了';
+  }
+
+  function updateProgress() {
+    const dn = cards.filter(c => true && done.has(c.id)).length;
+    const left = EXAM_TOTAL - dn, pct = EXAM_TOTAL ? Math.round(dn / EXAM_TOTAL * 100) : 0;
+    $('statDone').textContent = dn;
+    $('statLeft').textContent = left;
+    $('statPct').textContent = pct + '%';
+    if ($('statBlocks')) $('statBlocks').textContent = DATA.length;
+    $('progressFill').style.width = pct + '%';
+    document.querySelector('.pbar').setAttribute('aria-valuenow', pct);
+
+    DATA.forEach(b => {
+      const chip = elChips.querySelector('.bchip[data-bl="' + b.id + '"]');
+      if (!chip) return;
+      const dot = chip.querySelector('.dot');
+      const examCards = b.cards.filter(c => true);
+      if (dot) dot.classList.toggle('full', examCards.length > 0 && examCards.every(c => done.has(c.id)));
+    });
+  }
+
+  function applyFilter() {
+    let vis = 0;
+    DATA.forEach(b => {
+      const sec = document.getElementById('blk-' + b.id);
+      let secVis = 0;
+      sec.querySelectorAll('.card').forEach(el => {
+        const ok = matches(byId.get(el.dataset.id));
+        el.hidden = !ok;
+        if (ok) { vis++; secVis++; }
+      });
+      sec.hidden = secVis === 0;
+    });
+    syncSeg();
+    updateProgress();
+
+    const bits = [];
+    if (qstr) bits.push('搜「' + elSearch.value.trim() + '」→ ' + vis + ' 题');
+    if (curFilter === 'todo') bits.push('只看未背');
+    if (curFilter === 'done') bits.push('只看已背');
+    if (shuffleOn) bits.push('已打乱');
+    elHint.textContent = (bits.length ? bits.join(' · ') + ' · ' : '') + '点卡片看骨架 / 答案 · 点「▶ 专注背题」一题一题过';
+    elStart.textContent = '▶ 专注背题' + (vis ? '（' + vis + '）' : '');
+    syncExpandBtn();
+  }
+
+  // ── reveal
+  function setRevealed(id, on) {
+    if (on) revealed.add(id); else revealed.delete(id);
+    const el = cardEl(id);
+    if (el) {
+      el.classList.toggle('revealed', on);
+      if (!on) {
+        el.classList.remove('show-orig');
+        const b = el.querySelector('[data-orig]');
+        if (b) { b.setAttribute('aria-expanded', 'false'); b.textContent = '原文对照 ▾'; }
+      }
+    }
+  }
+  function toggleReveal(id) { setRevealed(id, !revealed.has(id)); syncExpandBtn(); }
+  function syncExpandBtn() {
+    const vis = cardEls.filter(el => !el.hidden);
+    const allRev = vis.length > 0 && vis.every(el => revealed.has(el.dataset.id));
+    elExpand.textContent = allRev ? '收起全部' : '展开全部';
+    elExpand.classList.toggle('on', allRev);
+  }
+
+  // ── order
+  function applyOrder() {
+    DATA.forEach(b => b.cards.forEach((c, i) => {
+      const el = cardEl(c.id);
+      if (!el) return;
+      if (shuffleOn) {
+        if (!rnd.has(c.id)) rnd.set(c.id, Math.floor(Math.random() * 1e6) + 1);
+        el.style.order = rnd.get(c.id);
+      } else {
+        el.style.order = i;
+      }
+    }));
+  }
+
+  // ── done toggle
+  function setDone(id, v) {
+    if (v) done.add(id); else done.delete(id);
+    save();
+    paintCard(byId.get(id));
+    if (curFilter !== 'all') { applyFilter(); return; }
+    updateProgress();
+    syncSeg();
+    syncExpandBtn();
+  }
+
+  // ── toast
+  let toastTimer;
+  function toast(msg) {
+    const t = $('toast');
+    t.textContent = msg; t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  // ── focus mode
+  function shuffleArr(a) {
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  function visibleIds() {
+    let ids = cardEls.filter(el => !el.hidden).map(el => el.dataset.id);
+    return shuffleOn ? shuffleArr(ids.slice()) : ids;
+  }
+
+  function startFocus(ids, label) {
+    if (!ids || !ids.length) { toast('这一组没有可背的题 —— 换个筛选或清空搜索试试'); return; }
+    F = { pool: ids.slice(), i: 0, revealed: false, got: 0, miss: 0, wrong: [], label: label || '' };
+    focusEl.hidden = false;
+    focusEl.setAttribute('role', 'dialog');
+    focusEl.setAttribute('aria-modal', 'true');
+    document.body.style.overflow = 'hidden';
+    $('fDone').hidden = true;
+    fbodyEl.hidden = false;
+    renderFocus();
+    try { $('fReveal').focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function renderFocus() {
+    if (!F) return;
+    if (F.i >= F.pool.length) { finishFocus(); return; }
+    const c = byId.get(F.pool[F.i]);
+    const fill = c.k === '填空';
+    focusEl.classList.remove('revealed');
+    focusEl.classList.toggle('is-fill', fill);
+    F.revealed = false;
+    $('fTitle').textContent = F.label || (c.bno + ' ' + shortTitle(c.btitle));
+    $('fCount').textContent = '第 ' + (F.i + 1) + ' / ' + F.pool.length + ' 题 · ' + F.got + '✓ ' + F.miss + '✗';
+    const ft = $('fType'); ft.textContent = c.k; ft.className = 'k k-' + kcls(c.k);
+    $('fId').textContent = c.id;
+    $('fQ').textContent = c.q;
+    $('fCore').textContent = c.core;
+    $('fKw').innerHTML = c.kw.map(k => '<li>' + esc(k) + '</li>').join('');
+    $('fKw').hidden = !c.kw.length;
+    const why = $('fWhy'); if (c.why) { why.hidden = false; why.textContent = ' ' + c.why; } else why.hidden = true;
+    const note = $('fNote'); if (c.note) { note.hidden = false; note.textContent = ' ' + c.note; } else note.hidden = true;
+    $('fActions').hidden = true;
+    $('fProg').style.width = Math.round((F.i / F.pool.length) * 100) + '%';
+    $('fReveal').innerHTML = (fill ? '先自己填，再看答案' : '自己先说 3 个关键词，再看骨架') + ' <kbd>空格</kbd>';
+    $('fKwPeek').hidden = true;
+    $('fKwPeek').innerHTML = '';
+    $('fKwBtn').hidden = fill || !c.kw.length;
+    $('fOrig').hidden = true;
+    $('fOrigBody').textContent = c.orig || '';
+    $('fOrigLen').textContent = c.origLen || 0;
+    $('fOrigBtn').hidden = true;
+    $('fOrigBtn').textContent = '原文对照 ▾';
+    $('fOrigBtn').setAttribute('aria-expanded', 'false');
+    $('fHint').textContent = fill ? '空格 看答案 · 1 忘了 · 2 记住了' : '空格 看骨架 · H 提示 · 1 忘了 · 2 记住了';
+    try { $('fReveal').focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function revealFocus() {
+    if (!F || F.revealed || F.i >= F.pool.length) return;
+    const c = byId.get(F.pool[F.i]);
+    F.revealed = true;
+    focusEl.classList.add('revealed');
+    $('fActions').hidden = false;
+    $('fKwPeek').hidden = true;
+    $('fOrigBtn').hidden = !c.orig;
+    $('fHint').textContent = (c.orig ? 'O 原文 · 1 忘了 · 2 记住了' : '1 忘了 · 2 记住了') + ' · Esc 退出';
+    try { $('fGot').focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function showKwHint() {
+    if (!F || F.revealed || F.i >= F.pool.length) return;
+    const c = byId.get(F.pool[F.i]);
+    if (!c.kw.length) return;
+    const el = $('fKwPeek');
+    el.innerHTML = c.kw.map(k => '<li>' + esc(k) + '</li>').join('');
+    el.hidden = false;
+    $('fKwBtn').hidden = true;
+    $('fHint').textContent = '空格 看骨架 · 1 忘了 · 2 记住了 · Esc 退出';
+    try { $('fReveal').focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function toggleFocusOrig() {
+    if (!F || !F.revealed || F.i >= F.pool.length) return;
+    const c = byId.get(F.pool[F.i]);
+    if (!c.orig) return;
+    const o = $('fOrig');
+    const on = o.hidden;
+    o.hidden = !on;
+    const btn = $('fOrigBtn');
+    btn.textContent = on ? '收起原文 ▴' : '原文对照 ▾';
+    btn.setAttribute('aria-expanded', String(on));
+  }
+
+  function answerFocus(good) {
+    if (!F || F.i >= F.pool.length) return;
+    if (!F.revealed) { toast(byId.get(F.pool[F.i]).k === '填空' ? '先看答案，再给自己打分' : '先看骨架，再给自己打分'); return; }
+    const id = F.pool[F.i];
+    if (good) { done.add(id); F.got++; } else { done.delete(id); F.miss++; F.wrong.push(id); }
+    save();
+    paintCard(byId.get(id));
+    updateProgress();
+    syncSeg();
+    F.i++;
+    renderFocus();
+  }
+
+  function finishFocus() {
+    fbodyEl.hidden = true;
+    $('fDone').hidden = false;
+    const wrongIds = [...new Set(F.wrong)];
+    $('fSummary').textContent = '记住 ' + F.got + ' · 还没 ' + F.miss + (wrongIds.length ? ' —— 没记住的再过一遍，别急着走。' : ' —— 全部拿下，收工。');
+    const again = $('fAgainWrong');
+    if (wrongIds.length) {
+      again.hidden = false;
+      again.textContent = '再过一遍没记住的（' + wrongIds.length + '）';
+      again.dataset.ids = wrongIds.join(',');
+    } else {
+      again.hidden = true; again.dataset.ids = '';
+    }
+    $('fProg').style.width = '100%';
+    $('fCount').textContent = '完成 · ' + F.got + '✓ ' + F.miss + '✗';
+    try { $('fAgainWrong').hidden ? $('fExit2').focus({ preventScroll: true }) : $('fAgainWrong').focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function exitFocus() {
+    if (!F) return;
+    F = null;
+    focusEl.hidden = true;
+    focusEl.classList.remove('revealed');
+    document.body.style.overflow = '';
+    $('fDone').hidden = true;
+    fbodyEl.hidden = false;
+    applyFilter();
+  }
+
+  function focusBlock(id) {
+    const b = DATA.find(x => x.id === id);
+    const sec = document.getElementById('blk-' + id);
+    const ids = [...sec.querySelectorAll('.card')].filter(el => !el.hidden).map(el => el.dataset.id);
+    startFocus(ids, b ? b.no + ' ' + shortTitle(b.title) : '');
+  }
+
+  // ── block select
+  function selectBlock(id, scroll) {
+    curBlock = id;
+    elChips.querySelectorAll('.bchip').forEach(x => x.classList.toggle('on', x.dataset.bl === id));
+    applyFilter();
+    if (scroll) {
+      if (id === 'all') window.scrollTo({ top: 0, behavior: 'smooth' });
+      else {
+        const sec = document.getElementById('blk-' + id);
+        if (sec && typeof sec.scrollIntoView === 'function') sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        else if (sec) window.scrollTo({ top: sec.offsetTop - 64, behavior: 'smooth' });
+      }
+    }
+  }
+
+  function syncDefUI() {
+    elDefBtn.textContent = hideDef ? '隐藏名词解释' : '显示名词解释';
+    elDefBtn.classList.toggle('on', hideDef);
+    elDefNote.textContent = hideDef
+      ? 'ℹ 名词解释（定义）' + DEF_TOTAL + ' 道期末不考：已默认隐藏，也不计入总进度 —— 要背的是 ' + EXAM_TOTAL + ' 张（简答 113 + 论述 24 + 填空 137）。想扫一眼可点「显示定义」，仍不计进度。'
+      : 'ℹ 定义 ' + DEF_TOTAL + ' 道正在显示：期末不考，仍不计入总进度。看完点「隐藏定义」收起来。';
+    elDefNote.classList.toggle('on', hideDef);
+  }
+
+  // ── events: chips / sections / toolbar
+  elChips.addEventListener('click', e => {
+    const b = e.target.closest('.bchip'); if (!b) return;
+    selectBlock(b.dataset.bl, true);
+  });
+
+  elSections.addEventListener('click', e => {
+    const og = e.target.closest('[data-orig]');
+    if (og) {
+      const c = og.closest('.card');
+      const on = !c.classList.contains('show-orig');
+      c.classList.toggle('show-orig', on);
+      og.setAttribute('aria-expanded', String(on));
+      og.textContent = on ? '收起原文 ▴' : '原文对照 ▾';
+      return;
+    }
+    const got = e.target.closest('[data-got]');
+    if (got) { const c = got.closest('.card'); setDone(c.dataset.id, !done.has(c.dataset.id)); return; }
+    const fx = e.target.closest('[data-focus-bl]');
+    if (fx) { focusBlock(fx.dataset.focusBl); return; }
+    const card = e.target.closest('.card');
+    if (card && !e.target.closest('button,a')) toggleReveal(card.dataset.id);
+  });
+
+  elSeg.addEventListener('click', e => {
+    const b = e.target.closest('button[data-f]'); if (!b) return;
+    curFilter = b.dataset.f;
+    applyFilter();
+  });
+
+  let searchTimer;
+  elSearch.addEventListener('input', () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => { qstr = elSearch.value.trim().toLowerCase(); applyFilter(); }, 90);
+  });
+
+  elExpand.addEventListener('click', () => {
+    const vis = cardEls.filter(el => !el.hidden);
+    if (!vis.length) return;
+    const allRev = vis.every(el => revealed.has(el.dataset.id));
+    vis.forEach(el => {
+      const id = el.dataset.id;
+      if (allRev) revealed.delete(id); else revealed.add(id);
+      el.classList.toggle('revealed', !allRev);
+    });
+    syncExpandBtn();
+  });
+
+  elShuffle.addEventListener('click', () => {
+    shuffleOn = !shuffleOn;
+    elShuffle.classList.toggle('on', shuffleOn);
+    applyOrder();
+    applyFilter();
+    toast(shuffleOn ? '已打乱顺序 · 交错练习记得更牢' : '已恢复原顺序');
+  });
+
+  elDefBtn.addEventListener('click', () => {
+    hideDef = !hideDef;
+    save();
+    syncDefUI();
+    applyFilter();
+    toast(hideDef ? '已隐藏名词解释' : '已显示名词解释');
+  });
+
+  $('btnStart').addEventListener('click', () => {
+    let label = '全部';
+    if (curBlock !== 'all') { const b = DATA.find(x => x.id === curBlock); label = b.no + ' ' + shortTitle(b.title); }
+    if (curFilter === 'todo') label += ' · 未背';
+    if (curFilter === 'done') label += ' · 已背';
+    if (qstr) label += ' · 搜索';
+    startFocus(visibleIds(), label);
+  });
+
+  $('btnReset').addEventListener('click', () => {
+    if (!window.confirm('确定清空全部背诵进度？')) return;
+    done.clear(); save(); revealed.clear();
+    cardEls.forEach(el => {
+      el.classList.remove('revealed');
+      const id = el.dataset.id;
+      if (byId.has(id)) paintCard(byId.get(id));
+    });
+    applyFilter();
+    toast('背诵进度已清空');
+  });
+
+  $('btnRoute').addEventListener('click', () => $('dlgRoute').showModal());
+  $('btnScience').addEventListener('click', () => $('dlgScience').showModal());
+  document.querySelectorAll('dialog [data-close]').forEach(b => {
+    b.addEventListener('click', () => b.closest('dialog').close());
+  });
+  document.querySelectorAll('.jump').forEach(b => {
+    b.addEventListener('click', () => {
+      const dlg = b.closest('dialog');
+      if (dlg) dlg.close();
+      const bl = b.dataset.jump;
+      if (b.dataset.filter) curFilter = b.dataset.filter; else curFilter = 'all';
+      setTimeout(() => selectBlock(bl, true), 60);
+    });
+  });
+
+  // ── focus buttons
+  $('fReveal').addEventListener('click', revealFocus);
+  $('fKwBtn').addEventListener('click', showKwHint);
+  $('fOrigBtn').addEventListener('click', toggleFocusOrig);
+  $('fGot').addEventListener('click', () => answerFocus(true));
+  $('fMiss').addEventListener('click', () => answerFocus(false));
+  $('fExit').addEventListener('click', exitFocus);
+  $('fExit2').addEventListener('click', exitFocus);
+  $('fAgainWrong').addEventListener('click', () => {
+    const ids = ($('fAgainWrong').dataset.ids || '').split(',').filter(Boolean);
+    if (ids.length) startFocus(ids, (F ? F.label : '') + ' · 重练');
+  });
+
+  // ── keyboard
+  document.addEventListener('keydown', e => {
+    if (document.querySelector('dialog[open]')) return;
+
+    if (F) {
+      if (e.key === 'Escape') { e.preventDefault(); exitFocus(); return; }
+      if (!F.revealed) {
+        if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); revealFocus(); }
+        else if (e.key === 'h' || e.key === 'H') { e.preventDefault(); showKwHint(); }
+      } else {
+        if (e.key === '1' || e.key === 'ArrowLeft') { e.preventDefault(); answerFocus(false); }
+        else if (e.key === '2' || e.key === 'ArrowRight') { e.preventDefault(); answerFocus(true); }
+        else if (e.key === 'o' || e.key === 'O') { e.preventDefault(); toggleFocusOrig(); }
+      }
+      return;
+    }
+
+    const tag = (e.target && e.target.tagName || '').toLowerCase();
+    const typing = tag === 'input' || tag === 'textarea' || tag === 'select' || (e.target && e.target.isContentEditable);
+    if (typing) return;
+
+    if (e.key === '/') { e.preventDefault(); elSearch.focus(); elSearch.select(); return; }
+
+    const card = e.target && e.target.closest ? e.target.closest('.card') : null;
+    if (card && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); toggleReveal(card.dataset.id); }
+  });
+
+  // ── init
+  syncDefUI();
+  applyOrder();
+  applyFilter();
+})();
+</script>
+<script src="../site-nav.js"></script>
+</body>
+</html>

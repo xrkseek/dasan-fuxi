@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<script src="../gate.js"></script>
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="mobile-web-app-capable" content="yes">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#123b2d">
+<title>分子生物学 · 主观题骨架（73 张）</title>
+<style>/* 分子生物学 · 骨架背诵 — UI */
+:root{
+  --paper:#f3efe3;
+  --paper2:#fbf9f1;
+  --card:#fffdf7;
+  --ink:#16241c;
+  --ink2:#3e4c42;
+  --muted:#7c867a;
+  --line:#ded8c6;
+  --line2:#c9c1aa;
+  --green:#123b2d;
+  --green2:#1c533b;
+  --deep:#0c2a20;
+  --lime:#c9ee67;
+  --lime2:#a9d349;
+  --amber:#e8b553;
+  --coral:#e3775c;
+  --serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  --maxw:980px;
+  --shadow:0 1px 2px rgba(22,36,28,.03),0 14px 34px -22px rgba(22,36,28,.32);
+}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+button{font:inherit;color:inherit}
+kbd{font-family:var(--mono);font-size:11px;padding:2px 6px;border:1px solid currentColor;border-bottom-width:2px;border-radius:5px;opacity:.72}
+::selection{background:#d7ed9b;color:#16301a}
+
+/* ── Hero ─────────────────────────────── */
+.hero{position:relative;overflow:hidden;padding:46px 22px 34px;color:#f2f0e3;background:radial-gradient(900px 440px at 88% -20%,rgba(201,238,103,.22),transparent 65%),linear-gradient(155deg,#0b2a20 0%,#14402e 58%,#103526 100%)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1.2px);background-size:22px 22px}
+.hero-in{position:relative;z-index:1;max-width:var(--maxw);margin:0 auto}
+.kicker{margin:0 0 12px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#9fd3a7}
+.kicker span{color:var(--lime);font-weight:800;letter-spacing:.12em}
+.hero h1{margin:0 0 12px;font-family:var(--serif);font-weight:800;font-size:clamp(34px,6vw,54px);line-height:1.06;letter-spacing:.02em}
+.lede{margin:0;max-width:640px;font-size:14.5px;line-height:1.85;color:rgba(242,240,227,.82)}
+.stats{display:flex;flex-wrap:wrap;gap:22px;margin:26px 0 12px}
+.stat{display:flex;align-items:baseline;gap:7px}
+.stat b{font:700 26px/1 var(--serif);font-variant-numeric:tabular-nums;color:#fff}
+.stat span{font-size:12px;color:#a9b8a7}
+.pbar{height:6px;max-width:520px;border-radius:99px;overflow:hidden;background:rgba(255,255,255,.14)}
+.pbar i{display:block;width:0;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--lime),#eaf99a);transition:width .35s ease}
+.hero-act{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+
+.btn{cursor:pointer;border:0;border-radius:999px;padding:11px 20px;font-weight:700;letter-spacing:.01em;transition:transform .12s,background .15s,box-shadow .15s;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.98)}
+.btn.cta{background:var(--lime);color:#16301a;box-shadow:0 6px 22px -8px rgba(201,238,103,.55)}
+.btn.cta:hover{background:#d8f57f}
+.btn.gline{background:rgba(255,255,255,.06);color:#f2f0e2;border:1px solid rgba(255,255,255,.28)}
+.btn.gline:hover{background:rgba(255,255,255,.15)}
+.btn.sm{padding:8px 14px;font-size:12.5px}
+
+/* ── Block chips (sticky) ─────────────── */
+.blockbar{position:sticky;top:0;z-index:60;border-bottom:1px solid var(--line);background:rgba(243,239,227,.94);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.blockbar-in{display:flex;gap:8px;max-width:var(--maxw);margin:0 auto;padding:9px 22px;overflow-x:auto;scrollbar-width:none}
+.blockbar-in::-webkit-scrollbar{display:none}
+.bchip{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink2);font-size:12.5px;font-weight:650;white-space:nowrap;cursor:pointer;transition:border-color .15s,background .15s,color .15s;-webkit-tap-highlight-color:transparent}
+.bchip:hover{border-color:#b7ad92}
+.bchip b{font-weight:800;opacity:.55;font-variant-numeric:tabular-nums}
+.bchip.on{background:var(--green);border-color:var(--green);color:#f1f0e2}
+.bchip.on b{opacity:.82}
+.bchip .dot{flex:none;width:6px;height:6px;border-radius:50%;background:var(--line2)}
+.bchip .dot.full{background:var(--lime2);box-shadow:0 0 0 3px rgba(169,211,73,.18)}
+.bchip.on .dot{background:rgba(255,255,255,.35)}
+.bchip.on .dot.full{background:var(--lime)}
+
+/* ── Layout & toolbar ─────────────────── */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px 56px}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-top:16px}
+.search{flex:1 1 260px;display:flex;align-items:center;gap:8px;min-width:220px;height:40px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.search:focus-within{border-color:var(--green2);box-shadow:0 0 0 3px rgba(28,83,59,.12)}
+.search .ico{color:var(--muted);font-size:16px}
+.search input{flex:1;min-width:0;padding:0;border:0;outline:0;background:transparent;font:inherit;font-size:13.5px;color:var(--ink)}
+.search input::placeholder{color:#9aa392}
+.seg{display:inline-flex;gap:2px;padding:3px;border-radius:999px;background:#e9e3d2}
+.seg button{border:0;background:transparent;border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:600;color:var(--ink2);white-space:nowrap;cursor:pointer}
+.seg button.on{background:var(--card);color:var(--green);box-shadow:0 1px 3px rgba(0,0,0,.09)}
+.seg button em{font-style:normal;opacity:.55;margin-left:4px;font-variant-numeric:tabular-nums}
+.tbtn{padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink2);font-size:12.5px;font-weight:600;white-space:nowrap;cursor:pointer}
+.tbtn:hover{border-color:#b7ad92}
+.tbtn.on{background:var(--green);border-color:var(--green);color:#fff}
+.tgroup{display:flex;gap:8px}
+.tgroup .tbtn{flex:1}
+.toolhint{margin:10px 0 0;min-height:18px;font-size:12.5px;color:var(--muted)}
+.defnote{margin:8px 0 0;padding:6px 10px;border:1px solid #e5d6a8;border-radius:8px;background:#fbf5e1;color:#7a5a13;font-size:12px;line-height:1.65}
+.defnote.on{background:#eef3e3;border-color:#d7e0c3;color:#3c5132}
+
+/* ── Sections ─────────────────────────── */
+.block{padding-top:32px;scroll-margin-top:72px}
+.sechead{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px}
+.sno{flex:none;font-family:var(--serif);font-size:32px;line-height:1;color:#b9b096;font-variant-numeric:tabular-nums}
+.stit{margin:0;font-size:21px;font-weight:800;letter-spacing:.01em}
+.smeta{font-size:12.5px;color:var(--muted)}
+.sfocus{margin-left:auto;padding:6px 14px;border:1px solid #b7c5a8;border-radius:999px;background:#eef4e2;color:#27523a;font-size:12.5px;font-weight:700;white-space:nowrap;cursor:pointer;transition:.15s}
+.sfocus:hover{background:var(--green);border-color:var(--green);color:#fff}
+.sintro{max-width:860px;margin:10px 0 16px;padding-left:12px;border-left:2px solid var(--line2);color:var(--ink2);font-size:13.5px;line-height:1.75}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+
+/* ── Card ─────────────────────────────── */
+.card{position:relative;padding:16px 18px 12px;border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:var(--shadow);cursor:pointer;transition:border-color .15s,box-shadow .15s;scroll-margin-top:80px;-webkit-tap-highlight-color:transparent}
+.card:hover{border-color:#c8bea3}
+.card:focus-visible{outline:3px solid rgba(28,83,59,.3);outline-offset:2px}
+.card.revealed{border-color:#cdc6b2}
+.card.is-done{border-color:#b8d489;background:linear-gradient(0deg,rgba(201,238,103,.10),rgba(201,238,103,.10)),var(--card)}
+.card.is-done::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:3px;border-radius:0 3px 3px 0;background:var(--lime2)}
+.qrow{display:flex;align-items:flex-start;gap:10px}
+.k{flex:none;margin-top:3px;padding:3px 8px;border-radius:6px;font-size:11.5px;font-weight:800;letter-spacing:.03em;white-space:nowrap}
+.k-def{background:#e2efe4;border:1px solid #c7e0ce;color:#1d5b3a}
+.k-qa{background:#faecd2;border:1px solid #efd6a6;color:#7a5410}
+.k-essay{background:#ece4fb;border:1px solid #d8c9f0;color:#4c2f7a}
+.k-fill{background:#e1ecf8;border:1px solid #c3d8ee;color:#1b4a72}
+.qcol{flex:1;min-width:0}
+.qtext{margin:0;font-size:16.5px;font-weight:650;line-height:1.5;letter-spacing:.005em}
+.qid{display:inline-block;margin-top:3px;font-family:var(--mono);font-size:11px;color:#a0a999}
+.peek{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);color:var(--muted);font-size:12.5px}
+.peek em{font-style:normal;color:#a7a18f}
+.card.revealed .peek{display:none}
+.card:not(.revealed) .skel{display:none}
+.skel{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.core{margin:0;padding-left:12px;border-left:3px solid var(--lime2);font-size:16px;font-weight:600;line-height:1.7}
+.card.fill .core{font-size:17px;font-weight:700;letter-spacing:.01em}
+.card.fill .core::before{content:"答案";display:inline-block;margin-right:9px;padding:1px 7px;border-radius:5px;background:#e1ecf8;border:1px solid #c3d8ee;color:#1b4a72;font-size:11.5px;font-weight:800;letter-spacing:.04em;vertical-align:2px}
+.kw{display:flex;flex-wrap:wrap;gap:6px;margin:11px 0 9px;padding:0;list-style:none}
+.kw li{padding:4px 9px;border:1px solid #d9e3c0;border-radius:8px;background:#f0f5e4;color:#30421f;font-size:12.5px;line-height:1.5}
+.why{margin:6px 0 0;color:#5a6a5f;font-size:13px;line-height:1.7}
+.why b,.note b{display:inline-block;margin-right:6px;padding:1px 6px;border-radius:4px;background:#e8f0d8;color:#3d5a24;font-size:11px;vertical-align:1px}
+.note{margin:8px 0 0;padding:5px 9px;border:1px solid #eddca9;border-radius:8px;background:#fbf1d9;color:#7a5a13;font-size:12.5px;line-height:1.65}
+.note b{background:#f3e2b5;color:#7a5a13}
+.cact{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px}
+.cact .st{font-size:11.5px;color:#a3ab9b}
+.gotbtn{padding:5px 12px;border:1px solid var(--line2);border-radius:999px;background:#fff;color:var(--ink2);font-size:12px;font-weight:700;cursor:pointer;transition:.15s}
+.gotbtn:hover{border-color:#9db874;background:#f2f8e2}
+.gotbtn.on{background:var(--lime);border-color:var(--lime2);color:#16301a}
+.origwrap{margin-top:10px}
+.origbtn{padding:4px 11px;border:1px solid var(--line2);border-radius:999px;background:#fff;color:var(--ink2);font-size:11.5px;font-weight:700;white-space:nowrap;cursor:pointer;transition:.15s}
+.origbtn:hover{border-color:#9aa37e;background:#f6f8ec}
+.orig{display:none;margin-top:10px;padding:11px 13px;border:1px dashed #c8bfa4;border-radius:10px;background:#f7f3e6}
+.card.show-orig .orig{display:block}
+.orighead{margin-bottom:5px;color:var(--muted);font-size:11.5px;letter-spacing:.02em}
+.origbody{white-space:pre-wrap;word-break:break-word;font-size:13.5px;line-height:1.8;color:#33443a}
+
+/* ── Footer ───────────────────────────── */
+.foot{margin-top:52px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;line-height:1.8}
+.foot p{margin:0 0 4px}
+.foot code{padding:1px 5px;border-radius:4px;background:#e9e3d3;font-family:var(--mono);font-size:11.5px}
+.linkbtn{padding:0;border:0;background:none;color:#4d6b54;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
+/* ── Focus（专注模式） ──────────────────── */
+.focus{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;overflow-y:auto;color:#f2f0e4;background:radial-gradient(900px 480px at 82% -10%,rgba(201,238,103,.16),transparent 60%),linear-gradient(165deg,#0b261d 0%,#123b2d 55%,#0e2c22 100%)}
+.fhead{display:flex;align-items:center;gap:12px;width:100%;max-width:980px;margin:0 auto;padding:14px 20px 10px}
+.ftitle{font-size:13.5px;font-weight:700;letter-spacing:.02em;color:#cfe0c7}
+.fcount{margin-left:auto;font-family:var(--mono);font-size:12.5px;color:#96b09a}
+.fprogress{width:100%;max-width:980px;height:3px;margin:0 auto;background:rgba(255,255,255,.12)}
+.fprogress i{display:block;width:0;height:100%;background:var(--lime);transition:width .25s}
+.fbody{flex:1;display:flex;flex-direction:column;align-items:center;padding:26px 18px 34px}
+.fcard{width:min(880px,100%);padding:26px 28px 24px;border-radius:22px;background:var(--card);color:var(--ink);box-shadow:0 24px 70px -26px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.08)}
+.fmeta{display:flex;align-items:center;gap:10px}
+.fmeta .k{margin-top:0}
+.fid{margin-left:auto;font-family:var(--mono);font-size:11.5px;color:#a0a999}
+.fmeta .origbtn{display:none;margin-left:8px;padding:3px 10px;font-size:11px}
+.focus.revealed .fmeta .origbtn{display:inline-block}
+.fpeekbtn{display:block;width:100%;margin-top:14px;padding:11px 14px;border:1px solid #cdc4a9;border-radius:12px;background:#f7f3e6;color:#5a655a;font:inherit;font-size:13px;font-weight:600;text-align:center;cursor:pointer;transition:.15s}
+.fpeekbtn:hover{background:#fbf8ec;border-color:#9aa37e}
+.focus.revealed .fpeekbtn{display:none}
+.fkwpeek{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0;padding:0;list-style:none}
+.fkwpeek li{padding:5px 10px;border:1px solid #d9e3c0;border-radius:8px;background:#f0f5e4;color:#30421f;font-size:13px;line-height:1.5}
+.forig{margin-top:16px;padding:13px 15px;border:1px dashed #c8bfa4;border-radius:12px;background:#f8f4e7}
+.fq{margin:14px 0 0;font-family:var(--serif);font-size:clamp(22px,3.4vw,31px);font-weight:700;line-height:1.45;letter-spacing:.01em}
+.freveal{display:block;width:100%;margin-top:18px;padding:13px 16px;border:1.5px dashed #bdb397;border-radius:12px;background:#f4f0e1;color:#5a655a;font:inherit;font-size:13.5px;font-weight:600;text-align:center;cursor:pointer;transition:.15s}
+.freveal:hover{background:#f9f6ea;border-color:#9aa37e}
+.freveal kbd{opacity:.6}
+.fskel{display:none;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.focus.revealed .fskel{display:block}
+.focus.revealed .freveal{display:none}
+.fcore{margin:0;padding-left:14px;border-left:3px solid var(--lime2);font-size:17px;font-weight:600;line-height:1.75}
+.focus.is-fill .fcore{font-size:19px;font-weight:700}
+.focus.is-fill .fcore::before{content:"答案";display:inline-block;margin-right:10px;padding:1px 8px;border-radius:5px;background:#e1ecf8;border:1px solid #c3d8ee;color:#1b4a72;font-size:12px;font-weight:800;letter-spacing:.04em;vertical-align:2px}
+.fkw{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 10px;padding:0;list-style:none}
+.fkw li{padding:5px 10px;border:1px solid #d9e3c0;border-radius:8px;background:#f0f5e4;color:#30421f;font-size:13px;line-height:1.5}
+.fwhy{margin:8px 0 0;color:#5a6a5f;font-size:13.5px;line-height:1.7}
+.fnote{margin:10px 0 0;padding:6px 10px;border:1px solid #eddca9;border-radius:8px;background:#fbf1d9;color:#7a5a13;font-size:12.5px;line-height:1.65}
+.factions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;width:min(880px,100%);margin-top:18px}
+.factions .btn{flex:1 1 200px;max-width:330px;padding:12px 22px;font-size:14.5px}
+.btn.good{background:var(--lime);color:#16301a}
+.btn.good:hover{background:#d6f57d}
+.btn.bad{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.3);color:#f1efe2}
+.btn.bad:hover{background:rgba(255,255,255,.1)}
+.fhint{margin:16px 0 0;font-size:12px;letter-spacing:.01em;color:#8fa691}
+.fdone{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 22px;text-align:center}
+.fcheck{display:flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:50%;background:var(--lime);color:#16301a;font-size:34px;font-weight:800}
+.fdone h2{margin:18px 0 8px;font-family:var(--serif);font-size:30px}
+.fdone p{margin:0 0 20px;color:#c3d4c1;font-size:14px;line-height:1.8}
+.fdonerow{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+
+/* ── Dialog ───────────────────────────── */
+dialog.dlg{width:min(620px,calc(100vw - 28px));max-height:86vh;overflow:auto;padding:22px 24px 20px;border:0;border-radius:20px;background:var(--paper2);color:var(--ink);box-shadow:0 40px 90px -30px rgba(0,0,0,.55)}
+dialog.dlg::backdrop{background:rgba(8,22,16,.6);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.dlg h3{margin:0 0 6px;font-family:var(--serif);font-size:22px;font-weight:800}
+.dlgsub{margin:0 0 14px;color:var(--ink2);font-size:13px;line-height:1.7}
+.xclose{position:absolute;right:12px;top:10px;border:0;background:transparent;color:var(--muted);font-size:24px;line-height:1;cursor:pointer}
+.xclose:hover{color:var(--ink)}
+.route-list{list-style:none;margin:0 0 14px;padding:0}
+.route-list li{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.route-list li>b{flex:none;width:38px;padding-top:3px;font-family:var(--mono);font-size:12px;color:var(--green2)}
+.route-list li>div{flex:1;min-width:0;font-size:13.5px;line-height:1.55}
+.route-list small{display:block;margin-top:2px;color:var(--muted);font-size:12px}
+.jump{flex:none;padding:5px 13px;border:1px solid var(--line2);border-radius:999px;background:var(--card);color:var(--green);font-size:12px;font-weight:700;cursor:pointer}
+.jump:hover{background:var(--green);border-color:var(--green);color:#fff}
+.jump[data-filter]{background:var(--green);border-color:var(--green);color:#fff}
+.sci{list-style:none;margin:0 0 14px;padding:0}
+.sci li{position:relative;padding:9px 0 9px 22px;border-top:1px solid var(--line);color:var(--ink2);font-size:13px;line-height:1.75}
+.sci li:first-child{border-top:0}
+.sci li::before{content:"✓";position:absolute;left:0;top:9px;color:#5c9a44;font-size:12px;font-weight:800}
+.sci li b{color:var(--ink);font-size:13.5px}
+.dlgsub2{margin:18px 0 4px;font-size:14px;font-weight:800;letter-spacing:.01em}
+.exam{margin:6px 0 8px;padding-left:20px;color:var(--ink2);font-size:13px;line-height:1.8}
+.exam li{margin:3px 0}
+.exam b{color:var(--ink)}
+.scinote{margin:0 0 14px;padding:9px 11px;border:1px solid #d7e0c3;border-radius:9px;background:#eef3e3;color:#3c5132;font-size:12.5px;line-height:1.75}
+.scinote b{color:#213b20}
+.btn.wide{display:block;width:100%}
+
+.toast{position:fixed;left:50%;bottom:26px;z-index:300;padding:10px 18px;border-radius:999px;background:#122a20;color:#f4f1e4;font-size:13px;font-weight:600;box-shadow:0 14px 40px -16px rgba(0,0,0,.5);opacity:0;pointer-events:none;transform:translate(-50%,16px);transition:opacity .2s,transform .2s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:640px){
+  .hero{padding:22px 16px 18px}
+  .kicker{margin-bottom:6px;font-size:11px}
+  .hero h1{font-size:29px;margin-bottom:8px}
+  .lede{font-size:12.5px;line-height:1.7}
+  .stats{gap:14px;margin:13px 0 8px}
+  .stat{gap:5px}
+  .stat b{font-size:21px}
+  .stat span{font-size:11px}
+  .pbar{height:5px}
+  .hero-act{gap:7px;margin-top:14px}
+  .hero-act .btn{padding:8px 12px;font-size:12.5px;flex:0 0 auto}
+  .blockbar-in{gap:6px;padding:6px 14px}
+  .bchip{gap:6px;padding:6px 10px;font-size:12px}
+  .wrap{padding:0 14px 36px}
+  .toolbar{gap:6px;padding-top:10px}
+  .search{flex:1 1 100%;height:36px;padding:0 10px;border-radius:10px}
+  .search input{font-size:13px}
+  .seg{padding:2px}
+  .seg button{padding:6px 9px;font-size:12px}
+  .tbtn{padding:6px 10px;font-size:12px;border-radius:9px}
+  .toolhint{margin-top:6px;font-size:11.5px;min-height:16px}
+  .defnote{margin-top:6px;padding:5px 8px;font-size:11px}
+  .block{padding-top:20px;scroll-margin-top:58px}
+  .sechead{gap:8px}
+  .sno{font-size:25px}
+  .stit{font-size:17.5px}
+  .smeta{font-size:11.5px}
+  .sfocus{margin-left:0;order:5;padding:4px 11px;font-size:11.5px}
+  .sintro{margin:8px 0 10px;padding-left:9px;font-size:12.5px;line-height:1.65}
+  .cards{gap:8px}
+  .card{padding:12px 12px 8px;border-radius:13px;scroll-margin-top:62px}
+  .qrow{gap:8px}
+  .k{margin-top:2px;padding:2px 6px;font-size:10.5px}
+  .qtext{font-size:15px;line-height:1.45}
+  .qid{margin-top:1px;font-size:10px}
+  .peek{margin-top:8px;padding-top:8px;font-size:11.5px}
+  .peek kbd{display:none}
+  .peek em{font-size:11.5px}
+  .skel{margin-top:8px;padding-top:8px}
+  .core{padding-left:10px;font-size:15px;line-height:1.65}
+  .card.fill .core{font-size:16px}
+  .card.fill .core::before{margin-right:7px;padding:0 6px;font-size:10.5px}
+  .focus.is-fill .fcore{font-size:17.5px}
+  .kw{gap:5px;margin:8px 0 6px}
+  .kw li{padding:3px 7px;font-size:11.5px}
+  .why{margin-top:4px;font-size:12.5px;line-height:1.65}
+  .note{margin-top:6px;padding:4px 8px;font-size:12px}
+  .cact{margin-top:8px}
+  .gotbtn{padding:4px 10px;font-size:11.5px}
+  .origbody{font-size:12.5px;line-height:1.75}
+  .orig{padding:9px 11px}
+  .origbtn{padding:3px 9px;font-size:11px}
+  .foot{margin-top:30px;padding-top:14px;font-size:11.5px}
+  .fhead{padding:10px 14px}
+  .ftitle{font-size:12px}
+  .fcard{padding:20px 18px;border-radius:18px}
+  .fpeekbtn{padding:10px 12px;font-size:12.5px}
+  .fkwpeek li{font-size:12px;padding:4px 8px}
+  .fhint{font-size:11px}
+  .factions .btn{flex:1 1 100%;max-width:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important}}
+
+/* ── 主观题骨架 · 五科互链导航条 ── */
+.skbar{position:sticky;top:0;z-index:32;background:#0e2a20;border-bottom:1px solid rgba(201,238,103,.18)}
+.skbar-in{max-width:var(--maxw);margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.skbar-in::-webkit-scrollbar{display:none}
+.skbar a{white-space:nowrap;text-decoration:none;font-size:12.5px;line-height:1;padding:7px 10px;border-radius:999px;color:#b9cdb9;border:1px solid transparent;flex:none}
+.skbar a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.skbar a.on{background:var(--lime);color:#16301a;font-weight:700}
+.skbar .sp{flex:1 0 6px}
+.skbar a.goquiz{color:var(--lime);border-color:rgba(201,238,103,.42)}
+.skbar a.goquiz:hover{background:rgba(201,238,103,.12)}
+@media (max-width:600px){.skbar-in{padding:6px 12px}.skbar a{font-size:12px;padding:6px 8px}}
+
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-in">
+    <p class="kicker"><span>分子生物学</span> · 期末冲刺 · 主观题骨架 73 张</p>
+    <h1>主观题 + 填空 骨架背诵</h1>
+    <p class="lede">要背 <b>73</b> 张：名词解释 22 + 简答 18 + 论述 2 + 填空 31。<br>完整版：主观题全部收录 —— 骨架 + 关键词 + 原文对照；同考点排在一起，背完可看原文。</p>
+    <div class="stats">
+      <div class="stat"><b id="statDone">0</b><span>已背</span></div>
+      <div class="stat"><b id="statLeft">73</b><span>还剩</span></div>
+      <div class="stat"><b id="statPct">0%</b><span>进度</span></div>
+      <div class="stat"><b id="statBlocks">4</b><span>组块</span></div>
+    </div>
+    <div class="pbar" role="progressbar" aria-label="总进度" aria-valuemin="0" aria-valuemax="100"><i id="progressFill"></i></div>
+    <div class="hero-act">
+      <button class="btn cta" id="btnStart">▶ 专注背题</button>
+      <button class="btn gline" id="btnRoute"> 今晚路线</button>
+      <button class="btn gline" id="btnScience"> 科学记忆法</button>
+    </div>
+  </div>
+</header>
+
+<nav class="skbar" aria-label="主观题骨架 · 五科互链"><div class="skbar-in"><a href="../sankao/skeleton.html">作物栽培学</a><a href="../sankao/skeleton_ent.html">农业昆虫学</a><a href="../sandao/skeleton_mol.html" class="on" aria-current="page">分子生物学</a><a href="../sandao/skeleton_nb.html">农业植物病理学</a><a href="../sandao/skeleton_weed.html">农田杂草学</a><span class="sp"></span><a class="goquiz" href="index.html">本科目刷题 →</a></div></nav>
+
+<nav class="blockbar" aria-label="组块导航"><div class="blockbar-in" id="blockChips"></div></nav>
+
+<main class="wrap">
+  <div class="toolbar">
+    <div class="search"><span class="ico">⌕</span><input id="search" type="search" placeholder="搜题干 / 答案 / 关键词 / 题号（按 / 聚焦）" autocomplete="off" spellcheck="false" aria-label="搜索"></div>
+    <div class="seg" id="filterSeg" role="group" aria-label="筛选">
+      <button class="on" data-f="all">全部</button>
+      <button data-f="todo">未背</button>
+      <button data-f="done">已背</button>
+    </div>
+    <div class="tgroup">
+      <button class="tbtn" id="btnExpand">展开全部</button>
+      <button class="tbtn" id="btnShuffle"> 打乱</button>
+      <button class="tbtn" id="btnDef" hidden>隐藏名词解释</button>
+    </div>
+  </div>
+  <p class="defnote" id="defNote" hidden></p>
+  <p class="toolhint" id="toolhint"></p>
+  <div id="sections"></div>
+  <footer class="foot">
+    <p>数据来自 <code>10_三科刷题_下</code>：分子生物学 主观题 <b>73</b> 张 —— 名词解释 22 + 简答 18 + 论述 2 + 填空 31。原题来自课件/复习题整理；主观题挂原答案（<b>原文对照</b>），填空点开就是答案；进度存在本机浏览器里，断网也能用。</p>
+    <p><a class="linkbtn" href="index.html">← 回三科刷题（原题库）</a> · <button class="linkbtn" id="btnReset">清空背诵进度</button> · 键盘：<kbd>/</kbd> 搜索 · 点击卡片翻面 · <kbd>O</kbd> 原文</p>
+  </footer>
+</main>
+
+<!-- 专注模式 -->
+<div class="focus" id="focus" hidden>
+  <div class="fhead">
+    <button class="btn gline sm" id="fExit">← 退出</button>
+    <div class="ftitle" id="fTitle"></div>
+    <span class="fcount" id="fCount"></span>
+  </div>
+  <div class="fprogress"><i id="fProg"></i></div>
+  <div class="fbody">
+    <div class="fcard">
+      <div class="fmeta"><span class="k" id="fType"></span><span class="fid" id="fId"></span><button class="origbtn" id="fOrigBtn" type="button" aria-expanded="false">原文对照 ▾</button></div>
+      <div class="fq" id="fQ"></div>
+      <button class="fpeekbtn" id="fKwBtn" type="button">想不起来？给点提示 · 只看关键词 <kbd>H</kbd></button>
+      <ul class="fkwpeek" id="fKwPeek" hidden></ul>
+      <button class="freveal" id="fReveal">先自己回忆，再看答案 <kbd>空格</kbd></button>
+      <div class="fskel" id="fSkel">
+        <p class="fcore" id="fCore"></p>
+        <ul class="fkw" id="fKw"></ul>
+        <p class="fwhy" id="fWhy"></p>
+        <p class="fnote" id="fNote"></p>
+      </div>
+      <div class="forig" id="fOrig" hidden>
+        <div class="orighead">原答案 · <span id="fOrigLen"></span> 字（题库原文）</div>
+        <div class="origbody" id="fOrigBody"></div>
+      </div>
+    </div>
+    <div class="factions" id="fActions" hidden>
+      <button class="btn bad" id="fMiss"><kbd>1</kbd> 还没记住，再来</button>
+      <button class="btn good" id="fGot"><kbd>2</kbd> 记住了 ✓</button>
+    </div>
+    <p class="fhint" id="fHint">空格 看骨架 · 1 忘了 · 2 记住了 · Esc 退出</p>
+  </div>
+  <div class="fdone" id="fDone" hidden>
+    <div class="fcheck">✓</div>
+    <h2>这一轮过完了</h2>
+    <p id="fSummary"></p>
+    <div class="fdonerow">
+      <button class="btn cta" id="fAgainWrong" hidden></button>
+      <button class="btn gline" id="fExit2">返回列表</button>
+    </div>
+  </div>
+</div>
+
+<dialog id="dlgRoute" class="dlg">
+  <button class="xclose" data-close aria-label="关闭">×</button>
+  <h3> 今晚路线 · 按组块过一遍</h3>
+  <p class="dlgsub">按「先回忆、再看」的节奏走：主观题说关键词，填空直接填（31 道填空）。点「专注背题」一次只看一题；一轮过完把「还没记住」的再过一遍。</p>
+  <ol class="route-list"><li><b>01</b><div><strong>名词解释</strong><small>22 题 · 约 13 分钟</small></div><button class="jump" data-jump="m1">去</button></li><li><b>02</b><div><strong>简答题</strong><small>18 题 · 约 11 分钟</small></div><button class="jump" data-jump="m2">去</button></li><li><b>03</b><div><strong>论述题</strong><small>2 题 · 约 1 分钟</small></div><button class="jump" data-jump="m3">去</button></li><li><b>04</b><div><strong>填空题</strong><small>31 题 · 约 19 分钟</small></div><button class="jump" data-jump="m4">去</button></li><li><b>↺</b><div><strong>睡前回扫</strong> · 只看「未背」的<small>睡觉本身就在帮你巩固</small></div><button class="jump" data-jump="all" data-filter="todo">去</button></li></ol>
+  <form method="dialog"><button class="btn cta wide">开始</button></form>
+</dialog>
+
+<dialog id="dlgScience" class="dlg">
+  <button class="xclose" data-close aria-label="关闭">×</button>
+  <h3> 科学记忆法 · 这张网页为什么这样设计</h3>
+  <ul class="sci">
+    <li><b>先检索，再看答案</b>（Active Recall）<br>看题干 → 闭卷说出 3 个关键词（填空就直接写出那个词）→ 再点卡片核对。研究反复证明：自己「掏」出来的记忆比再读一遍牢得多。所以卡片默认遮住答案。</li>
+    <li><b>组块化</b>（Chunking）<br>工作记忆一次只装 4±1 个块。你要背的不是 130 个字，而是 3~5 个关键词 —— 考场上再用它们连成句子。每张卡的核心句只有一句，其余是枝；填空更直接：一个空就是 1~2 个词。</li>
+    <li><b>追问为什么</b>（Elaborative interrogation）<br>每张卡那行  是钩子：有因果、有画面、有口诀的答案才记得住。看骨架前先问自己「为什么会这样」。</li>
+    <li><b>间隔重复</b>（Spaced Repetition）<br>今晚过完 → 明早只筛「未背」→ 第 3 天把「已背」随机抽 20 道 → 第 7 天再来一次。间隔拉长，遗忘就慢；别今晚一个劲儿背十遍。</li>
+    <li><b>交错练习</b>（Interleaving）<br>别按「名词解释→简答→论述」一路刷同型；点「 打乱」混着来。每次切换都在逼大脑先判断「这题用哪套模板」—— 这正是考场要做的。</li>
+    <li><b>睡眠巩固</b><br>睡觉时大脑在重放和加固白天的记忆。背到点就睡，比熬夜多背两小时划算；睡前最后一眼看过的东西，第二天最容易想起来。</li>
+  </ul>
+  <h3 class="dlgsub2"> 骨架 → 分数：考场三步</h3>
+  <ol class="exam">
+    <li><b>先写核心句</b> —— 名词解释题直接加冒号；简答、论述先总起一句。</li>
+    <li><b>分点踩关键词</b> —— ①②③ 每条「关键词 + 半句解释」，至少 3 条，宁多勿少。</li>
+    <li><b>收尾回扣</b> —— 「所以生产上要…」；只回答题干问的，不跑题。</li>
+  </ol>
+  <p class="scinote"><b>填空</b>：一个空就是 1~2 个词，填对就得分。　<b>主观题</b>判卷找的是关键词：<b>关键词</b> 是得分点，<b>核心句</b> 是段首，<b>为什么</b> 那行是把词连成句子的线索。忘了词就先写「为什么」——先有逻辑，词就回来了。不确定要点时点<b>原文对照</b>核对原答案。</p>
+  <form method="dialog"><button class="btn cta wide">懂了，去背</button></form>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>window.SK_DATA = [{"id":"m1","no":"01","title":"名词解释","sub":"22 题 · 约 13 分钟","intro":"名词解释：共 22 题","cards":[{"id":"mol-3","k":"名词解释","q":"分子生物学","core":"从分子水平研究生物大分子的结构与功能从而阐明生命现象本质的科学 ，主要指遗传信息的传递（复制）、保持（损伤和修复）、基因的表达（转录和翻译）与调控。","kw":["从分子水平研究生物大分子的…"],"why":"","orig":"从分子水平研究生物大分子的结构与功能从而阐明生命现象本质的科学 ，主要指遗传信息的传递（复制）、保持（损伤和修复）、基因的表达（转录和翻译）与调控。","origLen":74},{"id":"mol-20","k":"名词解释","q":"基因","core":"是遗传的基本单位，是具有遗传效应的核酸片段","kw":["是遗传的基本单位，是具有遗…"],"why":"","orig":"是遗传的基本单位，是具有遗传效应的核酸片段","origLen":21},{"id":"mol-21","k":"名词解释","q":"外显子","core":"在断裂基因及其初级转录产物上出现，并表达为成熟RNA的核酸序列","kw":["在断裂基因及其初级转录产物…"],"why":"","orig":"在断裂基因及其初级转录产物上出现，并表达为成熟RNA的核酸序列","origLen":31},{"id":"mol-22","k":"名词解释","q":"内含子","core":"在断裂基因及其初级转录产物上出现，而在剪接过程中被除去的核酸序列","kw":["在断裂基因及其初级转录产物…"],"why":"","orig":"在断裂基因及其初级转录产物上出现，而在剪接过程中被除去的核酸序列","origLen":32},{"id":"mol-23","k":"名词解释","q":"基因组","core":"细胞或生物体一套完整单倍体遗传物质的总称","kw":["细胞或生物体一套完整单倍体…"],"why":"","orig":"细胞或生物体一套完整单倍体遗传物质的总称","origLen":20},{"id":"mol-24","k":"名词解释","q":"C值矛盾","core":"生物基因组大小同生物在进化上所处地位的高低没有关系","kw":["生物基因组大小同生物在进化…"],"why":"","orig":"生物基因组大小同生物在进化上所处地位的高低没有关系","origLen":25},{"id":"mol-43","k":"名词解释","q":"DNA复制","core":"亲代DNA合成两个相同的子代DNA的过程。","kw":["亲代DNA合成两个相同的子…"],"why":"","orig":"亲代DNA合成两个相同的子代DNA的过程。","origLen":21},{"id":"mol-44","k":"名词解释","q":"DNA半保留复制","core":"由亲代DNA生成子代DNA时，每个新形成的子代DNA中，一条链来自亲代DNA，另一条链则是新合成的。","kw":["由亲代DNA生成子代DNA…"],"why":"","orig":"由亲代DNA生成子代DNA时，每个新形成的子代DNA中，一条链来自亲代DNA，另一条链则是新合成的。","origLen":50},{"id":"mol-45","k":"名词解释","q":"半不连续复制","core":"DNA复制时其中一条子链的合成是连续的，而另一条子链的合成是不连续的，故称半不连续复制","kw":["DNA复制时其中一条子链的…"],"why":"","orig":"DNA复制时其中一条子链的合成是连续的，而另一条子链的合成是不连续的，故称半不连续复制","origLen":43},{"id":"mol-46","k":"名词解释","q":"复制子","core":"从复制原点到复制终点组成一个复制单位","kw":["从复制原点到复制终点组成一…"],"why":"","orig":"从复制原点到复制终点组成一个复制单位","origLen":18},{"id":"mol-47","k":"名词解释","q":"突变","core":"基因内的遗传物质发生可遗传的结构和数量的变化","kw":["基因内的遗传物质发生可遗传…"],"why":"","orig":"基因内的遗传物质发生可遗传的结构和数量的变化","origLen":22},{"id":"mol-61","k":"名词解释","q":"转录","core":"生物体以DNA为模板合成RNA的过程 ，DNA的遗传信息传递给RNA的过程。","kw":["生物体以DNA为模板合成R…"],"why":"","orig":"生物体以DNA为模板合成RNA的过程 ，DNA的遗传信息传递给RNA的过程。","origLen":38},{"id":"mol-62","k":"名词解释","q":"启动子","core":"指能被RNA聚合酶识别，结合并启动基因转录的一段DNA序列","kw":["指能被RNA聚合酶识别，结…"],"why":"","orig":"指能被RNA聚合酶识别，结合并启动基因转录的一段DNA序列","origLen":29},{"id":"mol-63","k":"名词解释","q":"终止子","core":"在DNA分子上（基因末端）提供转录终止信号的DNA序列","kw":["在DNA分子上（基因末端）…"],"why":"","orig":"在DNA分子上（基因末端）提供转录终止信号的DNA序列","origLen":27},{"id":"mol-64","k":"名词解释","q":"转录因子","core":"能与顺式作用原件识别、结合和和调节基因转录的蛋白质","kw":["能与顺式作用原件识别、结合…"],"why":"","orig":"能与顺式作用原件识别、结合和和调节基因转录的蛋白质","origLen":25},{"id":"mol-65","k":"名词解释","q":"反转录","core":"生物体以RNA为模板，通过反转录酶，合成DNA的过程","kw":["生物体以RNA为模板，通过…"],"why":"","orig":"生物体以RNA为模板，通过反转录酶，合成DNA的过程","origLen":26},{"id":"mol-82","k":"名词解释","q":"翻译","core":"基因的遗传信息在转录过程从由DNA转移到mRNA，再由mRNA将这种遗传信息表达成为蛋白质中氨基酸顺序的过程","kw":["基因的遗传信息在转录过程从…"],"why":"","orig":"基因的遗传信息在转录过程从由DNA转移到mRNA，再由mRNA将这种遗传信息表达成为蛋白质中氨基酸顺序的过程","origLen":54},{"id":"mol-83","k":"名词解释","q":"遗传密码","core":"mRNA分子上5’到3’方向，从AUG开始，每三个核苷酸为一组，决定肽链上某个氨基酸或蛋白质合成的起始、终止信号","kw":["mRNA分子上5’到3’方…"],"why":"","orig":"mRNA分子上5’到3’方向，从AUG开始，每三个核苷酸为一组，决定肽链上某个氨基酸或蛋白质合成的起始、终止信号","origLen":56},{"id":"mol-99","k":"名词解释","q":"基因表达调控","core":"围绕基因表达过程中发生的各种各样的调节方式都通称为基因表达调控","kw":["围绕基因表达过程中发生的各…"],"why":"","orig":"围绕基因表达过程中发生的各种各样的调节方式都通称为基因表达调控","origLen":31},{"id":"mol-103","k":"名词解释","q":"质粒","core":"是真核细胞细胞核外或原核生物拟核区外能够进行自主复制的独立遗传单位，一般为双螺旋闭合环状结构。","kw":["是真核细胞细胞核外或原核生…"],"why":"","orig":"是真核细胞细胞核外或原核生物拟核区外能够进行自主复制的独立遗传单位，一般为双螺旋闭合环状结构。","origLen":47},{"id":"mol-104","k":"名词解释","q":"基因组学","core":"是指研究生物基因组的结构组成，组内各基因的精确结构、相互关系及表达调控的科学。","kw":["是指研究生物基因组的结构组…"],"why":"","orig":"是指研究生物基因组的结构组成，组内各基因的精确结构、相互关系及表达调控的科学。","origLen":39},{"id":"mol-105","k":"名词解释","q":"基因敲除","core":"是指通过一定的途径使机体特定的基因失活或缺失的技术。","kw":["是指通过一定的途径使机体特…"],"why":"","orig":"是指通过一定的途径使机体特定的基因失活或缺失的技术。","origLen":26}]},{"id":"m2","no":"02","title":"简答题","sub":"18 题 · 约 11 分钟","intro":"简答题：共 18 题","cards":[{"id":"mol-4","k":"简答","q":"什么是中心法则？为什么说朊病毒的提出是对中心法则的挑战？","core":"(1) 中心法则：DNA到RNA的过程为转录，RNA到蛋白质的过程为翻译，DNA到…；(2)：阮病毒是通过自身蛋白使细胞内正常蛋白变性生成自身蛋白达到所谓的“复制”的，…","kw":["(1) 中心法则","(2)"],"why":"","orig":"(1) 中心法则：DNA到RNA的过程为转录，RNA到蛋白质的过程为翻译，DNA到DNA的过程为复制，RNA到DNA的过程为反转录。\n(2)：阮病毒是通过自身蛋白使细胞内正常蛋白变性生成自身蛋白达到所谓的“复制”的，它不能产生相应的RNA，DNA，也不是以自身为模板复制出新的蛋白，因此它的这种“复制”方式与中心法则无关。","origLen":161},{"id":"mol-14","k":"简答","q":"DNA双螺旋模型是哪年由谁提出的?简述其基本内容.为什么说该模型的提出是分子生物学发展史上的里程碑,具有划时代的贡献?","core":"1.1953年由沃尔森和克里克提出；2.基本内容: 1)两条反向平行的多核苔酸链围绕同一条中心轴相互盘曲而成；两条链均…；3.4nm. 5)双螺旋表面有大沟(major groove)和小沟(minor…；3.是20世纪生物学最重要的成就之一，克里克与沃尔森等人的发现揭示了生物遗传基因密…","kw":["1.1953年由沃尔森和克…","2.基本内容","3.4nm. 5)双螺旋表…","3.是20世纪生物学最重要…"],"why":"","orig":"1.1953年由沃尔森和克里克提出；\n2.基本内容:\n1)两条反向平行的多核苔酸链围绕同一条中心轴相互盘曲而成；两条链均为右手螺旋\n2)链的外侧是核糖与磷酸，内侧是破基，碱基平面与螺旋轴垂直；\n3)螺旋的两条链具有互补序列；两条链由碱基对间的氢键加以稳定；其中G与C配对；A与T配对\n4)螺旋的直径约为2nm；沿螺旋轴方向每一圈有10个碱基对，相邻两个碱基对间的夹角为36℃，双螺旋螺距为3.4nm.\n5)双螺旋表面有大沟(major groove)和小沟(minor groove)之分；一般大沟较宽，而小沟较窄.由于大沟和小沟中暴露的碱基对可供利用来形成形成氢键的基团不同，所含有的化学信息不同，大沟一般为蛋白质与DNA相互作用的位点.\n6)双螺旋结构在不同条件下可以不同形式存在，如B-DNA，A-DNA及Z-DNA\n3.是20世纪生物学最重要的成就之一，克里克与沃尔森等人的发现揭示了生物遗传基因密码构成，为分子生物学开辟了新的研究领域，使人类在分子水平上进一步认识了声明的发生、遗传、发育、衰老、进化过程和本质，出色地说明了遗传物质的结构、生化特征，以及遗传信息传递过程。运用物理化学原理，在分子水平上研究生命现象充满了诱人前景，生命科学史上的一个黄金时期已经到来，标准分子生物学理论的成熟。最深刻的意义在于：确立了核酸作为信息分子的基础，提出了碱基互补配对是核酸复制、遗传信息传递的基本方式。从而最后确定核酸是遗传的物质基础，为认识核酸及蛋白质的关系及其在生命中的作用打下基础。","origLen":645},{"id":"mol-25","k":"简答","q":"真核生物基因组的结构特点。","core":"(1)真核生物基因组DNA与蛋白质结合形成染色体；(2)具有许多复制起点；(3)真核基因不连续，具有内含子；(4)真核生物的结构基因的转录为单顺反子；(5)存在大量重复序列","kw":["(1)真核生物基因组DNA…","(2)具有许多复制起点","(3)真核基因不连续，具有…","(4)真核生物的结构基因的…","(5)存在大量重复序列","(6)非编码区多于编码区"],"why":"","orig":"(1)真核生物基因组DNA与蛋白质结合形成染色体\n(2)具有许多复制起点\n(3)真核基因不连续，具有内含子\n(4)真核生物的结构基因的转录为单顺反子\n(5)存在大量重复序列\n(6)非编码区多于编码区\n(7)分为核基因组和细胞器基因组","origLen":116},{"id":"mol-26","k":"简答","q":"真核生物基因的结构复杂性。","core":"(1) 外显子和内含子具有相对性\n(2) 存在基因内基因\n(3)存在重叠基因\n(4)存在假基因\n(5)存在重复基因","kw":["(1) 外显子和内含子具有…","(2) 存在基因内基因","(3)存在重叠基因","(4)存在假基因","(5)存在重复基因"],"why":"","orig":"(1) 外显子和内含子具有相对性\n(2) 存在基因内基因\n(3)存在重叠基因\n(4)存在假基因\n(5)存在重复基因","origLen":57},{"id":"mol-48","k":"简答","q":"DNA复制的高度忠实性依赖的机制","core":"(1)遵守严格的碱基配对规律\n(2)DNA聚合酶在复制延长中对碱基的选择功能\n(3)复制出错时，DNA聚合酶的即时校读功能","kw":["(1)遵守严格的碱基配对规律","(2)DNA聚合酶在复制延…","(3)复制出错时，DNA聚…"],"why":"","orig":"(1)遵守严格的碱基配对规律\n(2)DNA聚合酶在复制延长中对碱基的选择功能\n(3)复制出错时，DNA聚合酶的即时校读功能","origLen":61},{"id":"mol-49","k":"简答","q":"原核生物复制起始的相关蛋白及功能","core":"(1) DnaA：辨认复制起始点；(2) DNA拓扑异构酶：理顺DNA链；(3) 解螺旋酶（DnaB）：解开DNA双链；(4) DnaC：运送和协同DnaB；(5) 单链结合蛋白：稳定已解开的单链","kw":["(1) DnaA","(2) DNA拓扑异构酶","(3) 解螺旋酶（DnaB）","(4) DnaC","(5) 单链结合蛋白","(6) 引物酶"],"why":"","orig":"(1) DnaA：辨认复制起始点\n(2) DNA拓扑异构酶：理顺DNA链\n(3) 解螺旋酶（DnaB）：解开DNA双链\n(4) DnaC：运送和协同DnaB\n(5) 单链结合蛋白：稳定已解开的单链\n(6) 引物酶：催化RNA引物生成","origLen":116},{"id":"mol-50","k":"简答","q":"原核生物复制起始的过程","core":"(1)DnaA蛋白辨认结合oriC的重复序列，并与DNA形成复合物，引起解链；(2)DnaB在DnaC的辅助下结合于初步打开的双链，并用其解螺旋酶活性开链；(3)拓扑酶通过切断、旋转和再连结的作用，实现DNA超螺旋的转型；(4)SSB结合在已开链的DNA模板上，使DNA在一定的范围内保持开链状态；(5)引发酶介入，形成引发体，可按照模板的配对序列，催化NTP的聚合，生成引物","kw":["(1)DnaA蛋白辨认结合…","(2)DnaB在DnaC的…","(3)拓扑酶通过切断、旋转…","(4)SSB结合在已开链的…","(5)引发酶介入，形成引发…"],"why":"","orig":"(1)DnaA蛋白辨认结合oriC的重复序列，并与DNA形成复合物，引起解链\n(2)DnaB在DnaC的辅助下结合于初步打开的双链，并用其解螺旋酶活性开链\n(3)拓扑酶通过切断、旋转和再连结的作用，实现DNA超螺旋的转型\n(4)SSB结合在已开链的DNA模板上，使DNA在一定的范围内保持开链状态\n(5)引发酶介入，形成引发体，可按照模板的配对序列，催化NTP的聚合，生成引物","origLen":188},{"id":"mol-51","k":"简答","q":"DNA修复系统有哪些及其功能","core":"(1) 直接修复：修复嘧啶二体或甲基化DNA 切除修复：切除突变的碱基，修复被破坏…","kw":["(1) 直接修复"],"why":"","orig":"(1) 直接修复：修复嘧啶二体或甲基化DNA\n切除修复：切除突变的碱基，修复被破坏的DNA\n错配修复：恢复错配的碱基\n重组修复：先复制再修复DNA损伤部位\nSOS修复：应急修复，提高其它系统修复能力","origLen":99},{"id":"mol-66","k":"简答","q":"真核生物RNA聚合酶的类型及其转录产物。","core":"(1) RNA聚合酶Ⅰ，转录产物为45SrRNA；\n(2) RNA聚合酶Ⅱ，转录产物为hnRNA；\n(3) RNA聚合酶Ⅲ，转录产物为5SrRNA、tRNA、snRNA。","kw":["(1) RNA聚合酶Ⅰ，转…","(2) RNA聚合酶Ⅱ，转…","(3) RNA聚合酶Ⅲ，转…"],"why":"","orig":"(1) RNA聚合酶Ⅰ，转录产物为45SrRNA；\n(2) RNA聚合酶Ⅱ，转录产物为hnRNA；\n(3) RNA聚合酶Ⅲ，转录产物为5SrRNA、tRNA、snRNA。","origLen":85},{"id":"mol-67","k":"简答","q":"简述原核生物转录起始复合物的形成过程。","core":"(1) 辨认起始位点：亚基辨认启动子的-35区，RNA聚合酶全酶与模板疏松结合，产…；(2) DNA双链解开：RNA聚合酶挤入DNA双链中，解链长度约20个核苷酸，形成…；(3) 在RNA聚合酶作用下发生第一次聚合反应，形成酶-启动子-NTP三元复合物","kw":["(1) 辨认起始位点","(2) DNA双链解开","(3) 在RNA聚合酶作用…"],"why":"","orig":"(1) 辨认起始位点：亚基辨认启动子的-35区，RNA聚合酶全酶与模板疏松结合，产生封闭的酶-启动子二元复合物，酶滑行到-10区，通过 亚基与模板牢固结合。\n(2) DNA双链解开：RNA聚合酶挤入DNA双链中，解链长度约20个核苷酸，形成开放的启动子二元复合体 (拓扑异构酶参与)。\n(3) 在RNA聚合酶作用下发生第一次聚合反应，形成酶-启动子-NTP三元复合物","origLen":183},{"id":"mol-68","k":"简答","q":"真核转录后加工的内容有哪些？","core":"(1) 5端形成帽子结构\n(2)3端加上多聚腺苷酸尾巴\n(3) RNA剪接\n(4) RNA编辑\n(5) 甲基化修饰","kw":["(1) 5端形成帽子结构","(2)3端加上多聚腺苷酸尾巴","(3) RNA剪接","(4) RNA编辑","(5) 甲基化修饰"],"why":"","orig":"(1) 5端形成帽子结构\n(2)3端加上多聚腺苷酸尾巴\n(3) RNA剪接\n(4) RNA编辑\n(5) 甲基化修饰","origLen":57},{"id":"mol-84","k":"简答","q":"简述遗传密码的性质或特点。","core":"(1)连续性：遗传密码在mRNA分上是连续排列的，要正确地阅读必须从一个正确的起点…；(2)简并性：遗传密码一共64个，61个氨基酸密码，三个终止密码，一个氨基酸可对应…；(3)摆动性：在密码子与反密码子的配对中，前两对严格遵守碱基配对原则，第三对碱基有…；(4)通用性：几乎所有生物共用一套遗传密码子；(5)起始密码和终止密码。AUG既是起始密码，又是 甲硫氨酸的密码子。终止密码UA…","kw":["(1)连续性","(2)简并性","(3)摆动性","(4)通用性","(5)起始密码和终止密码。…"],"why":"","orig":"(1)连续性：遗传密码在mRNA分上是连续排列的，要正确地阅读必须从一个正确的起点开始直到终止信号。书写时不能加标点符号。\n(2)简并性：遗传密码一共64个，61个氨基酸密码，三个终止密码，一个氨基酸可对应多种密码子。\n(3)摆动性：在密码子与反密码子的配对中，前两对严格遵守碱基配对原则，第三对碱基有一定的自由度，可以“摆动”，这种现象称为密码子的摆动性。\n(4)通用性：几乎所有生物共用一套遗传密码子。\n(5)起始密码和终止密码。AUG既是起始密码，又是 甲硫氨酸的密码子。终止密码UAG、UAA、UGA不编码任何氨基酸，是肽链合成的 终止密码子。","origLen":276},{"id":"mol-100","k":"简答","q":"乳糖操纵子模型的主要内容是什么？","core":"（原卷未给答案；可参考下一题「简述乳糖操纵子的正负调控机制？」）","kw":["（原卷未给答案","可参考下一题「简述乳糖操纵…"],"why":"","orig":"（原卷未给答案；可参考下一题「简述乳糖操纵子的正负调控机制？」）","origLen":32},{"id":"mol-101","k":"简答","q":"简述乳糖操纵子的正负调控机制？","core":"(1)阻遏蛋白的负调控机制：当没有乳糖时，如乳糖操纵子处于阻遏状态，此时，LacI…；(2)CAP的正调控机制：当有葡萄糖存在时，cAMP生成少而分解多，cAMP含量低…","kw":["(1)阻遏蛋白的负调控机制","(2)CAP的正调控机制"],"why":"","orig":"(1)阻遏蛋白的负调控机制：当没有乳糖时，如乳糖操纵子处于阻遏状态，此时，LacI基因表达的阻遏蛋白与操纵子O序列结合，阻断转录启动；当有乳糖存在时，乳糖操纵子即可被诱导，阻遏蛋白与诱导物结合后形成无活性阻遏蛋白离开操纵子O序列。由于乳糖操纵子是弱启动子，即使有诱导物存在将阻遏蛋白中和，操纵子的正常表达还必须有一个蛋白质介导的正调控信号\n(2)CAP的正调控机制：当有葡萄糖存在时，cAMP生成少而分解多，cAMP含量低，CAP无活性，不能与CAP结合位点结合，从而降低转录活性；当无葡萄糖时，cAMP含量升高，CAP与cAMP结合并发生空间构象的变化而活化，从而能与CAP结合位点结合，大大增强转录活性。","origLen":304},{"id":"mol-106","k":"简答","q":"植物基因组DNA提取时的注意事项。","core":"参考答案：；(1)由于植物细胞匀浆含有多种酶类(尤其是氧化酶类)对DNA的抽提产生不利的影响，…；(2)叶片磨得越细越好，此步骤直接关系到DNA产率；(3)移液器要正确使用，试剂用量的误差对实验结果有较大影响；(4)由于植物细胞中含有大量的DNA酶，因此，除在抽提液中加入EDTA抑制酶的活性…","kw":["参考答案","(1)由于植物细胞匀浆含有…","(2)叶片磨得越细越好，此…","(3)移液器要正确使用，试…","(4)由于植物细胞中含有大…","(5)尽量使用幼嫩的植物材料"],"why":"","orig":"参考答案：(1)由于植物细胞匀浆含有多种酶类(尤其是氧化酶类)对DNA的抽提产生不利的影响，在抽提缓冲液中需加入抗氧化剂或强还原剂(如巯基乙醇)可以降低这些酶类的活性。\n(2)叶片磨得越细越好，此步骤直接关系到DNA产率。\n(3)移液器要正确使用，试剂用量的误差对实验结果有较大影响。\n(4)由于植物细胞中含有大量的DNA酶，因此，除在抽提液中加入EDTA抑制酶的活性外，第一步的操作应迅速，以免组织解冻，导致细胞裂解，释放出DNA酶，使DNA降解。\n(5)尽量使用幼嫩的植物材料。","origLen":241},{"id":"mol-107","k":"简答","q":"阐述PCR技术原理及反应步骤。","core":"参考答案：PCR的原理与体内DNA复制的过程相似，是由三个基本反应组成的循环性过程；(1)变性：将所要扩增的双链DNA加热，解链成单链DNA；(2)退火：使温度下降，寡聚核苷酸引物与所要扩增基因两侧DNA按碱基配对原则结合；(3)延伸：在适当的缓冲液中，Mg2+及4种dNTP存在下，DNA聚合酶能忠实地按…","kw":["参考答案","(1)变性","(2)退火","(3)延伸"],"why":"","orig":"参考答案：PCR的原理与体内DNA复制的过程相似，是由三个基本反应组成的循环性过程。 (1)变性：将所要扩增的双链DNA加热，解链成单链DNA；(2)退火：使温度下降，寡聚核苷酸引物与所要扩增基因两侧DNA按碱基配对原则结合；(3)延伸：在适当的缓冲液中，Mg2+及4种dNTP存在下，DNA聚合酶能忠实地按模板的碱基顺序合成互补链，即从引物的3’-OH延伸，方向为5’→3'。可合成二分子与模板顺序完全相同的DNA。变性、退火、延伸三步反应反复循环，每循环一次所生产的DNA均能成为下一次循环的模板。因此若干次循环后理论上将产生指数性扩增的PCR产物。","origLen":277},{"id":"mol-108","k":"简答","q":"简述大肠杆菌转化操作流程。","core":"参考答案：；(1)将大肠杆菌感受态细胞放于冰上冻融；(2)在超净台中，将含有外源基因与载体的连接液加入到感受态细胞中，拍打混匀；(3)冰浴30分钟；(4)42度热激1分钟，然后迅速冰上冷却2-5分钟","kw":["参考答案","(1)将大肠杆菌感受态细胞…","(2)在超净台中，将含有外…","(3)冰浴30分钟","(4)42度热激1分钟，然…","(5)加入400微升LB液…"],"why":"","orig":"参考答案：(1)将大肠杆菌感受态细胞放于冰上冻融\n(2)在超净台中，将含有外源基因与载体的连接液加入到感受态细胞中，拍打混匀\n(3)冰浴30分钟\n(4)42度热激1分钟，然后迅速冰上冷却2-5分钟\n(5)加入400微升LB液体培养基，37度摇床180转震荡50分钟\n(6)取活化后的液体200微升，用涂布棒涂到含有载体抗生素的LB固体培养基平板上，37度倒置培养12h。","origLen":185},{"id":"mol-109","k":"简答","q":"基因工程载体的特点有哪些?","core":"参考答案：(1) 在宿主细胞内能独立复制。\n(2)有选择性标记。\n(3)有一段多克隆位点。外源DNA插入其中不影响载体的复制。\n(4)分子量小，拷贝数多。","kw":["参考答案","(1) 在宿主细胞内能独立…","(2)有选择性标记","(3)有一段多克隆位点。外…","(4)分子量小，拷贝数多"],"why":"","orig":"参考答案：(1) 在宿主细胞内能独立复制。\n(2)有选择性标记。\n(3)有一段多克隆位点。外源DNA插入其中不影响载体的复制。\n(4)分子量小，拷贝数多。","origLen":77}]},{"id":"m3","no":"03","title":"论述题","sub":"2 题 · 约 1 分钟","intro":"论述题：共 2 题","cards":[{"id":"mol-110","k":"论述","q":"试从基因工程本身的性质分析基因工程中存在的安全性问题？","core":"参考答案：；(1)转基因生物对人类产生的影响：“异源重组”或“异源包装”可能产生有害“突变体”…；(2)转基因生物可能对农业产生的影响：对生物种类的影响；标识基因毒性问题；对生物抗…；(3)对生态平衡的影响：对野生生物的影响（基因漂流到近缘野生种的可能性）；转基因植…；(4) 转基因产品可能引起的社会问题：人们对转基因产品的恐慌以及由此引发的争议或矛…","kw":["参考答案","(1)转基因生物对人类产生…","(2)转基因生物可能对农业…","(3)对生态平衡的影响","(4) 转基因产品可能引起…","(5) 转基因食品的安全性…"],"why":"","orig":"参考答案：(1)转基因生物对人类产生的影响：“异源重组”或“异源包装”可能产生有害“突变体”；转基因食品可能带来的毒性；转基因药物“毒性”和“人兽共患”疾病传播。\n(2)转基因生物可能对农业产生的影响：对生物种类的影响；标识基因毒性问题；对生物抗性的影响；对环境的适应性；转移基因植物基因组的安全性。\n(3)对生态平衡的影响：对野生生物的影响（基因漂流到近缘野生种的可能性）；转基因植物演变成农田杂草的可能性；对非靶标生物的影响（很多植物分泌化合物到土壤中，从而可能影响土壤中的根际微生物群落）；破环生态环境的可能性。\n(4) 转基因产品可能引起的社会问题：人们对转基因产品的恐慌以及由此引发的争议或矛盾冲突。\n(5) 转基因食品的安全性问题：过敏性问题；抗生素抗性的水平转移；营养水平的改变。","origLen":347},{"id":"mol-111","k":"论述","q":"请结合基因工程的步骤阐述如何获得转基因植株及其应用。","core":"参考答案：步骤：；(1) 目的基因的分离和鉴定；(2) 植物表达载体的构建；(3) 植物细胞的遗传转化；(4) 转化植物细胞的筛选","kw":["参考答案","(1) 目的基因的分离和鉴定","(2) 植物表达载体的构建","(3) 植物细胞的遗传转化","(4) 转化植物细胞的筛选","(5) 转基因植物的鉴定与…"],"why":"","orig":"参考答案：步骤：\n(1) 目的基因的分离和鉴定；\n(2) 植物表达载体的构建；\n(3) 植物细胞的遗传转化；\n(4) 转化植物细胞的筛选；\n(5) 转基因植物的鉴定与外源基因表达的检测。\n应用：\n(1) 抗虫基因工程；\n(2) 抗病基因工程；\n(3) 抗旱和耐盐碱基因工程；\n(4) 抗寒基因工程；\n(5) 与材性改良有关的基因工程。","origLen":167}]},{"id":"m4","no":"04","title":"填空题","sub":"31 题 · 约 19 分钟","intro":"填空题：共 31 题","cards":[{"id":"mol-1","k":"填空","q":"有些基因在染色体上的位置是可以移动的，这类基因称为（　　）。","core":"转座因子","kw":[],"why":"","orig":"转座因子","origLen":4},{"id":"mol-2","k":"填空","q":"转座类型包括复制转座、非复制转座和保守转座。","core":"复制转座、非复制转座、保守转座","kw":[],"why":"","orig":"复制转座、非复制转座、保守转座","origLen":15},{"id":"mol-5","k":"填空","q":"核酸的基本组成单位是（　　）。","core":"核苷酸","kw":[],"why":"","orig":"核苷酸","origLen":3},{"id":"mol-6","k":"填空","q":"核酸的分子组成包括（　　） 、（　　）和（　　）。","core":"碱基；戊糖；磷酸","kw":[],"why":"","orig":"碱基；戊糖；磷酸","origLen":8},{"id":"mol-7","k":"填空","q":"DNA是脱氧核苷酸通过3’,5’-（　　）连接形成的大分子。","core":"磷酸二酯键","kw":[],"why":"","orig":"磷酸二酯键","origLen":5},{"id":"mol-8","k":"填空","q":"DNA二级结构中属于右手螺旋的是（　　）和（　　）。","core":"A-DNA；B-DNA","kw":[],"why":"","orig":"A-DNA；B-DNA","origLen":11},{"id":"mol-9","k":"填空","q":"在DNA（　　）过程中，260nm紫外线吸收值缓慢上升，称为（　　）效应。","core":"变性；增色","kw":[],"why":"","orig":"变性；增色","origLen":5},{"id":"mol-10","k":"填空","q":"在DNA（　　）过程中，260nm紫外线吸收值缓慢下降，称为（　　）效应。","core":"复性；减色","kw":[],"why":"","orig":"复性；减色","origLen":5},{"id":"mol-11","k":"填空","q":"核小体由DNA和组蛋白（　　）、（　　）、（　　）、（　　）和（　　）组成。","core":"H1；H2A；H2B；H3；H4","kw":[],"why":"","orig":"H1；H2A；H2B；H3；H4","origLen":16},{"id":"mol-27","k":"填空","q":"大肠杆菌中有3种DNA聚合酶，其中（　　）是复制中链延长反应中的主导聚合酶。","core":"DNA聚合酶3（罗马数字）","kw":[],"why":"","orig":"DNA聚合酶3（罗马数字）","origLen":13},{"id":"mol-28","k":"填空","q":"大肠杆菌DNA复制终止后，在（　　）催化下切除RNA引物；留下的空隙由（　　）催化合成一段DNA填补上；在（　　）作用下，连接相邻的DNA链。","core":"DNA聚合酶1；DNA聚合酶1（罗马）；DNA连接酶","kw":[],"why":"","orig":"DNA聚合酶1；DNA聚合酶1（罗马）；DNA连接酶","origLen":26},{"id":"mol-29","k":"填空","q":"在DNA复制过程中，连续合成的子链称为（　　），另一条非连续合成的子链称为（　　）。","core":"前导链；后滞链","kw":[],"why":"","orig":"前导链；后滞链","origLen":7},{"id":"mol-30","k":"填空","q":"许多生物的复制原点都是双螺旋DNA呼吸作用强烈的区段，即经常开放的区段，亦即富含（　　）的区段。","core":"AT","kw":[],"why":"","orig":"AT","origLen":2},{"id":"mol-31","k":"填空","q":"DNA复制时需要（　　）将DNA双链解开，靠（　　）维持单链结构。","core":"解旋酶；单链DNA结合蛋白","kw":[],"why":"","orig":"解旋酶；单链DNA结合蛋白","origLen":13},{"id":"mol-32","k":"填空","q":"DNA后随链合成的起始要一段短的（　　），它是由（　　）以核糖核苷酸为底物合成的（　　）。","core":"RNA引物；DNA引发酶；RNA","kw":[],"why":"","orig":"RNA引物；DNA引发酶；RNA","origLen":16},{"id":"mol-33","k":"填空","q":"端粒酶是端粒复制所必须的一种特殊的DNA聚合酶，具有（　　）活性, 能以 （　　）为模板，向染色体末端添加重复序列。","core":"逆转录酶；RNA","kw":[],"why":"","orig":"逆转录酶；RNA","origLen":8},{"id":"mol-34","k":"填空","q":"DNA修复系统包括直接修复、（　　）、错配修复、（　　）、 和（　　）。","core":"切除修复；重组修复；SOS修复","kw":[],"why":"","orig":"切除修复；重组修复；SOS修复","origLen":15},{"id":"mol-69","k":"填空","q":"遗传密码的特点有（　　）、（　　）、（　　）和（　　）。","core":"连续性；简并性；摆动性；通用性","kw":[],"why":"","orig":"连续性；简并性；摆动性；通用性","origLen":15},{"id":"mol-70","k":"填空","q":"常见的翻译起始密码子是（　　），终止密码子是（　　）、（　　）和（　　）。","core":"AUG；UAA；UAG；UGA","kw":[],"why":"","orig":"AUG；UAA；UAG；UGA","origLen":15},{"id":"mol-71","k":"填空","q":"原核生物中有三种翻译起始因子，分别是（　　）、（　　）和（　　）。","core":"IF-1；IF-2；IF-3","kw":[],"why":"","orig":"IF-1；IF-2；IF-3","origLen":14},{"id":"mol-72","k":"填空","q":"真核生物起始AA-tRNA为（　　）；原核生物起始AA-tRNA为 （　　）。","core":"Met-tRNA；fMet-tRNA","kw":[],"why":"","orig":"Met-tRNA；fMet-tRNA","origLen":18},{"id":"mol-73","k":"填空","q":"释放因子蛋白与核糖体上 A位点的（　　）密码结合，导致肽基转移酶水解连接新生多肽与tRNA分子的化学键。","core":"终止","kw":[],"why":"","orig":"终止","origLen":2},{"id":"mol-74","k":"填空","q":"肽链延长在核糖体上连续性循环式进行，每次循环增加一个氨基酸，包括以下三步：（　　）、（　　）和（　　）。","core":"进位；成肽；转位","kw":[],"why":"","orig":"进位；成肽；转位","origLen":8},{"id":"mol-75","k":"填空","q":"氨基酰-tRNA合成酶对底物（　　）和（　　）都有高度特异性。","core":"氨基酸；tRNA","kw":[],"why":"","orig":"氨基酸；tRNA","origLen":8},{"id":"mol-76","k":"填空","q":"蛋白质的合成后加工包括N端fMet或Met的切除、（　　）的形成 、特定（　　）的修饰、切除新生肽链中的非功能片段。","core":"二硫键；氨基酸","kw":[],"why":"","orig":"二硫键；氨基酸","origLen":7},{"id":"mol-85","k":"填空","q":"在负转录调控系统中，调节基因的产物是（　　）；在正转录调控系统中，调节基因的产物是（　　） 。","core":"阻遏蛋白；激活蛋白","kw":[],"why":"","orig":"阻遏蛋白；激活蛋白","origLen":9},{"id":"mol-86","k":"填空","q":"Trp 操纵子的精细调节包括（　　）及（　　）两种机制。","core":"阻遏（阻遏蛋白）及 弱化（弱化子）","kw":[],"why":"","orig":"阻遏（阻遏蛋白）及 弱化（弱化子）","origLen":17},{"id":"mol-87","k":"填空","q":"应环境条件变化基因表达水平增高的现象称为（　　），随环境条件变化而基因表达水平降低的现象称为（　　）。","core":"诱导；阻遏","kw":[],"why":"","orig":"诱导；阻遏","origLen":5},{"id":"mol-88","k":"填空","q":"转录因子的结构分为（　　）结构域、（　　）结构域和（　　）结构域三部分。","core":"DNA结合；转录激活；二聚化","kw":[],"why":"","orig":"DNA结合；转录激活；二聚化","origLen":14},{"id":"mol-89","k":"填空","q":"根据真核生物基因调控在同一事件中发生的先后次序又可分为（　　）水平调控、（　　）水平调控、（　　）水平调控、（　　）水平调控和蛋白质加工水平的调控。","core":"转录；转录后；翻译；翻译后","kw":[],"why":"","orig":"转录；转录后；翻译；翻译后","origLen":13},{"id":"mol-102","k":"填空","q":"PCR包括三个步骤（　　），（　　），（　　）。","core":"变性；退火；延伸","kw":[],"why":"","orig":"变性；退火；延伸","origLen":8}]}];
+</script>
+<script>(function () {
+  'use strict';
+  const DATA = window.SK_DATA || [];
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+  const kcls = k => k === '论述' ? 'essay' : (k === '简答' ? 'qa' : (k === '填空' ? 'fill' : 'def'));
+  const shortTitle = t => t.replace(/（.*$/, '');
+
+  // ── flatten cards
+  const cards = [];
+  DATA.forEach(b => b.cards.forEach(c => {
+    c.blk = b.id; c.bno = b.no; c.btitle = b.title;
+    c._hay = (c.q + ' ' + c.core + ' ' + c.kw.join(' ') + ' ' + (c.why || '') + ' ' + (c.note || '') + ' ' + c.id).toLowerCase();
+    cards.push(c);
+  }));
+  const byId = new Map(cards.map(c => [c.id, c]));
+  const TOTAL = cards.length;
+  const DEF_TOTAL = cards.filter(c => c.k === '名词解释').length;
+  const EXAM_TOTAL = TOTAL;   // 要考的可背总数（不含定义）
+
+  // ── persisted progress
+  const LS = 'mol_skel_v1';
+  let done = new Set();
+  let hideDef = false;   // 名词解释（定义）期末不考：默认隐藏、不计进度
+  try {
+    const raw = JSON.parse(localStorage.getItem(LS) || '{}');
+    if (raw && Array.isArray(raw.done)) raw.done.forEach(id => { if (byId.has(id)) done.add(id); });
+    if (raw && raw.hideDef === false) hideDef = false;
+  } catch (e) {}
+  const save = () => { try { localStorage.setItem(LS, JSON.stringify({ done: [...done], hideDef })); } catch (e) {} };
+
+  // ── state
+  let curBlock = 'all';
+  let curFilter = 'all';   // all | todo | done
+  let qstr = '';
+  let shuffleOn = false;
+  let revealed = new Set();
+  let rnd = new Map();
+  let F = null;            // focus session
+
+  const elChips = $('blockChips'), elSections = $('sections'), elSearch = $('search');
+  const elSeg = $('filterSeg'), elHint = $('toolhint'), elExpand = $('btnExpand');
+  const elShuffle = $('btnShuffle'), elStart = $('btnStart'), focusEl = $('focus');
+  const elDefBtn = $('btnDef'), elDefNote = $('defNote');
+  const fbodyEl = document.querySelector('.fbody');
+
+  // ── build DOM
+  function chipHTML() {
+    let h = `<button class="bchip${curBlock === 'all' ? ' on' : ''}" data-bl="all">全部 <b>${EXAM_TOTAL}</b></button>`;
+    DATA.forEach(b => {
+      const n = b.cards.filter(c => true).length;
+      h += `<button class="bchip${curBlock === b.id ? ' on' : ''}" data-bl="${b.id}" title="${esc(b.title)} · 可考 ${n} 题"><i class="dot"></i>${b.no} ${esc(shortTitle(b.title))} <b>${n}</b></button>`;
+    });
+    return h;
+  }
+
+  function cardHTML(c) {
+    const d = done.has(c.id);
+    const fill = c.k === '填空';
+    const orig = c.orig
+      ? `<div class="origwrap"><button class="origbtn" type="button" data-orig aria-expanded="false">原文对照 ▾</button><div class="orig"><div class="orighead">原答案 · ${c.origLen || 0} 字（题库原文）</div><div class="origbody">${esc(c.orig)}</div></div></div>`
+      : '';
+    return `<article class="card${fill ? ' fill' : ''}${revealed.has(c.id) ? ' revealed' : ''}${d ? ' is-done' : ''}" data-id="${c.id}" data-bl="${c.blk}" tabindex="0" aria-label="${esc(c.k)}题：${esc(c.q)}">
+      <div class="qrow">
+        <span class="k k-${kcls(c.k)}">${esc(c.k)}</span>
+        <div class="qcol"><h3 class="qtext">${esc(c.q)}</h3><span class="qid">${c.id}</span></div>
+      </div>
+      <div class="peek"><span>${fill ? '✍ 先自己填，再看答案' : ' 先自己说 3 个关键词'}</span><em>${fill ? '点卡片看答案' : '点卡片看骨架'} <kbd>空格</kbd></em></div>
+      <div class="skel">
+        <p class="core">${esc(c.core)}</p>
+        ${c.kw && c.kw.length ? `<ul class="kw">${c.kw.map(k => `<li>${esc(k)}</li>`).join('')}</ul>` : ''}
+        ${c.why ? `<p class="why"><b>为什么</b>${esc(c.why)}</p>` : ''}
+        ${c.note ? `<p class="note"><b>注意</b>${esc(c.note)}</p>` : ''}
+        ${orig}
+      </div>
+      <div class="cact"><span class="st">${d ? '已背 ✓' : '未背'}</span><button class="gotbtn${d ? ' on' : ''}" data-got>${d ? '已背 ✓' : '背过了'}</button></div>
+    </article>`;
+  }
+
+  function sectionsHTML() {
+    return DATA.map(b => `<section class="block" id="blk-${b.id}" data-bl="${b.id}">
+      <div class="sechead">
+        <span class="sno">${b.no}</span>
+        <h2 class="stit">${esc(shortTitle(b.title))}</h2>
+        <span class="smeta">${esc(b.sub)}</span>
+        <button class="sfocus" data-focus-bl="${b.id}">▶ 练这组</button>
+      </div>
+      <p class="sintro">${esc(b.intro)}</p>
+      <div class="cards" data-bl="${b.id}">${b.cards.map(cardHTML).join('')}</div>
+    </section>`).join('');
+  }
+
+  elChips.innerHTML = chipHTML();
+  elSections.innerHTML = sectionsHTML();
+  const cardEls = [...elSections.querySelectorAll('.card')];
+  const cardElById = new Map(cardEls.map(el => [el.dataset.id, el]));
+  const cardEl = id => cardElById.get(id);
+  const hay = c => c._hay;
+
+  // ── filter / counts
+  function inScope(c) {
+    if (hideDef && c.k === '名词解释') return false;
+    if (curBlock !== 'all' && c.blk !== curBlock) return false;
+    if (qstr && hay(c).indexOf(qstr) === -1) return false;
+    return true;
+  }
+  function matches(c) {
+    if (!inScope(c)) return false;
+    if (curFilter === 'todo' && done.has(c.id)) return false;
+    if (curFilter === 'done' && !done.has(c.id)) return false;
+    return true;
+  }
+
+  function syncSeg() {
+    const sc = cards.filter(inScope);
+    const nDone = sc.filter(c => done.has(c.id)).length;
+    const nums = { all: sc.length, todo: sc.length - nDone, done: nDone };
+    elSeg.querySelectorAll('button').forEach(b => {
+      b.classList.toggle('on', b.dataset.f === curFilter);
+      let em = b.querySelector('em');
+      if (!em) { em = document.createElement('em'); b.appendChild(em); }
+      em.textContent = nums[b.dataset.f];
+    });
+  }
+
+  function paintCard(c) {
+    const el = cardEl(c.id);
+    if (!el) return;
+    const d = done.has(c.id);
+    el.classList.toggle('is-done', d);
+    el.querySelector('.st').textContent = d ? '已背 ✓' : '未背';
+    const btn = el.querySelector('[data-got]');
+    btn.classList.toggle('on', d);
+    btn.textContent = d ? '已背 ✓' : '背过了';
+  }
+
+  function updateProgress() {
+    const dn = cards.filter(c => true && done.has(c.id)).length;
+    const left = EXAM_TOTAL - dn, pct = EXAM_TOTAL ? Math.round(dn / EXAM_TOTAL * 100) : 0;
+    $('statDone').textContent = dn;
+    $('statLeft').textContent = left;
+    $('statPct').textContent = pct + '%';
+    if ($('statBlocks')) $('statBlocks').textContent = DATA.length;
+    $('progressFill').style.width = pct + '%';
+    document.querySelector('.pbar').setAttribute('aria-valuenow', pct);
+
+    DATA.forEach(b => {
+      const chip = elChips.querySelector('.bchip[data-bl="' + b.id + '"]');
+      if (!chip) return;
+      const dot = chip.querySelector('.dot');
+      const examCards = b.cards.filter(c => true);
+      if (dot) dot.classList.toggle('full', examCards.length > 0 && examCards.every(c => done.has(c.id)));
+    });
+  }
+
+  function applyFilter() {
+    let vis = 0;
+    DATA.forEach(b => {
+      const sec = document.getElementById('blk-' + b.id);
+      let secVis = 0;
+      sec.querySelectorAll('.card').forEach(el => {
+        const ok = matches(byId.get(el.dataset.id));
+        el.hidden = !ok;
+        if (ok) { vis++; secVis++; }
+      });
+      sec.hidden = secVis === 0;
+    });
+    syncSeg();
+    updateProgress();
+
+    const bits = [];
+    if (qstr) bits.push('搜「' + elSearch.value.trim() + '」→ ' + vis + ' 题');
+    if (curFilter === 'todo') bits.push('只看未背');
+    if (curFilter === 'done') bits.push('只看已背');
+    if (shuffleOn) bits.push('已打乱');
+    elHint.textContent = (bits.length ? bits.join(' · ') + ' · ' : '') + '点卡片看骨架 / 答案 · 点「▶ 专注背题」一题一题过';
+    elStart.textContent = '▶ 专注背题' + (vis ? '（' + vis + '）' : '');
+    syncExpandBtn();
+  }
+
+  // ── reveal
+  function setRevealed(id, on) {
+    if (on) revealed.add(id); else revealed.delete(id);
+    const el = cardEl(id);
+    if (el) {
+      el.classList.toggle('revealed', on);
+      if (!on) {
+        el.classList.remove('show-orig');
+        const b = el.querySelector('[data-orig]');
+        if (b) { b.setAttribute('aria-expanded', 'false'); b.textContent = '原文对照 ▾'; }
+      }
+    }
+  }
+  function toggleReveal(id) { setRevealed(id, !revealed.has(id)); syncExpandBtn(); }
+  function syncExpandBtn() {
+    const vis = cardEls.filter(el => !el.hidden);
+    const allRev = vis.length > 0 && vis.every(el => revealed.has(el.dataset.id));
+    elExpand.textContent = allRev ? '收起全部' : '展开全部';
+    elExpand.classList.toggle('on', allRev);
+  }
+
+  // ── order
+  function applyOrder() {
+    DATA.forEach(b => b.cards.forEach((c, i) => {
+      const el = cardEl(c.id);
+      if (!el) return;
+      if (shuffleOn) {
+        if (!rnd.has(c.id)) rnd.set(c.id, Math.floor(Math.random() * 1e6) + 1);
+        el.style.order = rnd.get(c.id);
+      } else {
+        el.style.order = i;
+      }
+    }));
+  }
+
+  // ── done toggle
+  function setDone(id, v) {
+    if (v) done.add(id); else done.delete(id);
+    save();
+    paintCard(byId.get(id));
+    if (curFilter !== 'all') { applyFilter(); return; }
+    updateProgress();
+    syncSeg();
+    syncExpandBtn();
+  }
+
+  // ── toast
+  let toastTimer;
+  function toast(msg) {
+    const t = $('toast');
+    t.textContent = msg; t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  // ── focus mode
+  function shuffleArr(a) {
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  function visibleIds() {
+    let ids = cardEls.filter(el => !el.hidden).map(el => el.dataset.id);
+    return shuffleOn ? shuffleArr(ids.slice()) : ids;
+  }
+
+  function startFocus(ids, label) {
+    if (!ids || !ids.length) { toast('这一组没有可背的题 —— 换个筛选或清空搜索试试'); return; }
+    F = { pool: ids.slice(), i: 0, revealed: false, got: 0, miss: 0, wrong: [], label: label || '' };
+    focusEl.hidden = false;
+    focusEl.setAttribute('role', 'dialog');
+    focusEl.setAttribute('aria-modal', 'true');
+    document.body.style.overflow = 'hidden';
+    $('fDone').hidden = true;
+    fbodyEl.hidden = false;
+    renderFocus();
+    try { $('fReveal').focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function renderFocus() {
+    if (!F) return;
+    if (F.i >= F.pool.length) { finishFocus(); return; }
+    const c = byId.get(F.pool[F.i]);
+    const fill = c.k === '填空';
+    focusEl.classList.remove('revealed');
+    focusEl.classList.toggle('is-fill', fill);
+    F.revealed = false;
+    $('fTitle').textContent = F.label || (c.bno + ' ' + shortTitle(c.btitle));
+    $('fCount').textContent = '第 ' + (F.i + 1) + ' / ' + F.pool.length + ' 题 · ' + F.got + '✓ ' + F.miss + '✗';
+    const ft = $('fType'); ft.textContent = c.k; ft.className = 'k k-' + kcls(c.k);
+    $('fId').textContent = c.id;
+    $('fQ').textContent = c.q;
+    $('fCore').textContent = c.core;
+    $('fKw').innerHTML = c.kw.map(k => '<li>' + esc(k) + '</li>').join('');
+    $('fKw').hidden = !c.kw.length;
+    const why = $('fWhy'); if (c.why) { why.hidden = false; why.textContent = ' ' + c.why; } else why.hidden = true;
+    const note = $('fNote'); if (c.note) { note.hidden = false; note.textContent = ' ' + c.note; } else note.hidden = true;
+    $('fActions').hidden = true;
+    $('fProg').style.width = Math.round((F.i / F.pool.length) * 100) + '%';
+    $('fReveal').innerHTML = (fill ? '先自己填，再看答案' : '自己先说 3 个关键词，再看骨架') + ' <kbd>空格</kbd>';
+    $('fKwPeek').hidden = true;
+    $('fKwPeek').innerHTML = '';
+    $('fKwBtn').hidden = fill || !c.kw.length;
+    $('fOrig').hidden = true;
+    $('fOrigBody').textContent = c.orig || '';
+    $('fOrigLen').textContent = c.origLen || 0;
+    $('fOrigBtn').hidden = true;
+    $('fOrigBtn').textContent = '原文对照 ▾';
+    $('fOrigBtn').setAttribute('aria-expanded', 'false');
+    $('fHint').textContent = fill ? '空格 看答案 · 1 忘了 · 2 记住了' : '空格 看骨架 · H 提示 · 1 忘了 · 2 记住了';
+    try { $('fReveal').focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function revealFocus() {
+    if (!F || F.revealed || F.i >= F.pool.length) return;
+    const c = byId.get(F.pool[F.i]);
+    F.revealed = true;
+    focusEl.classList.add('revealed');
+    $('fActions').hidden = false;
+    $('fKwPeek').hidden = true;
+    $('fOrigBtn').hidden = !c.orig;
+    $('fHint').textContent = (c.orig ? 'O 原文 · 1 忘了 · 2 记住了' : '1 忘了 · 2 记住了') + ' · Esc 退出';
+    try { $('fGot').focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function showKwHint() {
+    if (!F || F.revealed || F.i >= F.pool.length) return;
+    const c = byId.get(F.pool[F.i]);
+    if (!c.kw.length) return;
+    const el = $('fKwPeek');
+    el.innerHTML = c.kw.map(k => '<li>' + esc(k) + '</li>').join('');
+    el.hidden = false;
+    $('fKwBtn').hidden = true;
+    $('fHint').textContent = '空格 看骨架 · 1 忘了 · 2 记住了 · Esc 退出';
+    try { $('fReveal').focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function toggleFocusOrig() {
+    if (!F || !F.revealed || F.i >= F.pool.length) return;
+    const c = byId.get(F.pool[F.i]);
+    if (!c.orig) return;
+    const o = $('fOrig');
+    const on = o.hidden;
+    o.hidden = !on;
+    const btn = $('fOrigBtn');
+    btn.textContent = on ? '收起原文 ▴' : '原文对照 ▾';
+    btn.setAttribute('aria-expanded', String(on));
+  }
+
+  function answerFocus(good) {
+    if (!F || F.i >= F.pool.length) return;
+    if (!F.revealed) { toast(byId.get(F.pool[F.i]).k === '填空' ? '先看答案，再给自己打分' : '先看骨架，再给自己打分'); return; }
+    const id = F.pool[F.i];
+    if (good) { done.add(id); F.got++; } else { done.delete(id); F.miss++; F.wrong.push(id); }
+    save();
+    paintCard(byId.get(id));
+    updateProgress();
+    syncSeg();
+    F.i++;
+    renderFocus();
+  }
+
+  function finishFocus() {
+    fbodyEl.hidden = true;
+    $('fDone').hidden = false;
+    const wrongIds = [...new Set(F.wrong)];
+    $('fSummary').textContent = '记住 ' + F.got + ' · 还没 ' + F.miss + (wrongIds.length ? ' —— 没记住的再过一遍，别急着走。' : ' —— 全部拿下，收工。');
+    const again = $('fAgainWrong');
+    if (wrongIds.length) {
+      again.hidden = false;
+      again.textContent = '再过一遍没记住的（' + wrongIds.length + '）';
+      again.dataset.ids = wrongIds.join(',');
+    } else {
+      again.hidden = true; again.dataset.ids = '';
+    }
+    $('fProg').style.width = '100%';
+    $('fCount').textContent = '完成 · ' + F.got + '✓ ' + F.miss + '✗';
+    try { $('fAgainWrong').hidden ? $('fExit2').focus({ preventScroll: true }) : $('fAgainWrong').focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  function exitFocus() {
+    if (!F) return;
+    F = null;
+    focusEl.hidden = true;
+    focusEl.classList.remove('revealed');
+    document.body.style.overflow = '';
+    $('fDone').hidden = true;
+    fbodyEl.hidden = false;
+    applyFilter();
+  }
+
+  function focusBlock(id) {
+    const b = DATA.find(x => x.id === id);
+    const sec = document.getElementById('blk-' + id);
+    const ids = [...sec.querySelectorAll('.card')].filter(el => !el.hidden).map(el => el.dataset.id);
+    startFocus(ids, b ? b.no + ' ' + shortTitle(b.title) : '');
+  }
+
+  // ── block select
+  function selectBlock(id, scroll) {
+    curBlock = id;
+    elChips.querySelectorAll('.bchip').forEach(x => x.classList.toggle('on', x.dataset.bl === id));
+    applyFilter();
+    if (scroll) {
+      if (id === 'all') window.scrollTo({ top: 0, behavior: 'smooth' });
+      else {
+        const sec = document.getElementById('blk-' + id);
+        if (sec && typeof sec.scrollIntoView === 'function') sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        else if (sec) window.scrollTo({ top: sec.offsetTop - 64, behavior: 'smooth' });
+      }
+    }
+  }
+
+  function syncDefUI() {
+    elDefBtn.textContent = hideDef ? '隐藏名词解释' : '显示名词解释';
+    elDefBtn.classList.toggle('on', hideDef);
+    elDefNote.textContent = hideDef
+      ? 'ℹ 名词解释（定义）' + DEF_TOTAL + ' 道期末不考：已默认隐藏，也不计入总进度 —— 要背的是 ' + EXAM_TOTAL + ' 张（简答 113 + 论述 24 + 填空 137）。想扫一眼可点「显示定义」，仍不计进度。'
+      : 'ℹ 定义 ' + DEF_TOTAL + ' 道正在显示：期末不考，仍不计入总进度。看完点「隐藏定义」收起来。';
+    elDefNote.classList.toggle('on', hideDef);
+  }
+
+  // ── events: chips / sections / toolbar
+  elChips.addEventListener('click', e => {
+    const b = e.target.closest('.bchip'); if (!b) return;
+    selectBlock(b.dataset.bl, true);
+  });
+
+  elSections.addEventListener('click', e => {
+    const og = e.target.closest('[data-orig]');
+    if (og) {
+      const c = og.closest('.card');
+      const on = !c.classList.contains('show-orig');
+      c.classList.toggle('show-orig', on);
+      og.setAttribute('aria-expanded', String(on));
+      og.textContent = on ? '收起原文 ▴' : '原文对照 ▾';
+      return;
+    }
+    const got = e.target.closest('[data-got]');
+    if (got) { const c = got.closest('.card'); setDone(c.dataset.id, !done.has(c.dataset.id)); return; }
+    const fx = e.target.closest('[data-focus-bl]');
+    if (fx) { focusBlock(fx.dataset.focusBl); return; }
+    const card = e.target.closest('.card');
+    if (card && !e.target.closest('button,a')) toggleReveal(card.dataset.id);
+  });
+
+  elSeg.addEventListener('click', e => {
+    const b = e.target.closest('button[data-f]'); if (!b) return;
+    curFilter = b.dataset.f;
+    applyFilter();
+  });
+
+  let searchTimer;
+  elSearch.addEventListener('input', () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => { qstr = elSearch.value.trim().toLowerCase(); applyFilter(); }, 90);
+  });
+
+  elExpand.addEventListener('click', () => {
+    const vis = cardEls.filter(el => !el.hidden);
+    if (!vis.length) return;
+    const allRev = vis.every(el => revealed.has(el.dataset.id));
+    vis.forEach(el => {
+      const id = el.dataset.id;
+      if (allRev) revealed.delete(id); else revealed.add(id);
+      el.classList.toggle('revealed', !allRev);
+    });
+    syncExpandBtn();
+  });
+
+  elShuffle.addEventListener('click', () => {
+    shuffleOn = !shuffleOn;
+    elShuffle.classList.toggle('on', shuffleOn);
+    applyOrder();
+    applyFilter();
+    toast(shuffleOn ? '已打乱顺序 · 交错练习记得更牢' : '已恢复原顺序');
+  });
+
+  elDefBtn.addEventListener('click', () => {
+    hideDef = !hideDef;
+    save();
+    syncDefUI();
+    applyFilter();
+    toast(hideDef ? '已隐藏名词解释' : '已显示名词解释');
+  });
+
+  $('btnStart').addEventListener('click', () => {
+    let label = '全部';
+    if (curBlock !== 'all') { const b = DATA.find(x => x.id === curBlock); label = b.no + ' ' + shortTitle(b.title); }
+    if (curFilter === 'todo') label += ' · 未背';
+    if (curFilter === 'done') label += ' · 已背';
+    if (qstr) label += ' · 搜索';
+    startFocus(visibleIds(), label);
+  });
+
+  $('btnReset').addEventListener('click', () => {
+    if (!window.confirm('确定清空全部背诵进度？')) return;
+    done.clear(); save(); revealed.clear();
+    cardEls.forEach(el => {
+      el.classList.remove('revealed');
+      const id = el.dataset.id;
+      if (byId.has(id)) paintCard(byId.get(id));
+    });
+    applyFilter();
+    toast('背诵进度已清空');
+  });
+
+  $('btnRoute').addEventListener('click', () => $('dlgRoute').showModal());
+  $('btnScience').addEventListener('click', () => $('dlgScience').showModal());
+  document.querySelectorAll('dialog [data-close]').forEach(b => {
+    b.addEventListener('click', () => b.closest('dialog').close());
+  });
+  document.querySelectorAll('.jump').forEach(b => {
+    b.addEventListener('click', () => {
+      const dlg = b.closest('dialog');
+      if (dlg) dlg.close();
+      const bl = b.dataset.jump;
+      if (b.dataset.filter) curFilter = b.dataset.filter; else curFilter = 'all';
+      setTimeout(() => selectBlock(bl, true), 60);
+    });
+  });
+
+  // ── focus buttons
+  $('fReveal').addEventListener('click', revealFocus);
+  $('fKwBtn').addEventListener('click', showKwHint);
+  $('fOrigBtn').addEventListener('click', toggleFocusOrig);
+  $('fGot').addEventListener('click', () => answerFocus(true));
+  $('fMiss').addEventListener('click', () => answerFocus(false));
+  $('fExit').addEventListener('click', exitFocus);
+  $('fExit2').addEventListener('click', exitFocus);
+  $('fAgainWrong').addEventListener('click', () => {
+    const ids = ($('fAgainWrong').dataset.ids || '').split(',').filter(Boolean);
+    if (ids.length) startFocus(ids, (F ? F.label : '') + ' · 重练');
+  });
+
+  // ── keyboard
+  document.addEventListener('keydown', e => {
+    if (document.querySelector('dialog[open]')) return;
+
+    if (F) {
+      if (e.key === 'Escape') { e.preventDefault(); exitFocus(); return; }
+      if (!F.revealed) {
+        if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); revealFocus(); }
+        else if (e.key === 'h' || e.key === 'H') { e.preventDefault(); showKwHint(); }
+      } else {
+        if (e.key === '1' || e.key === 'ArrowLeft') { e.preventDefault(); answerFocus(false); }
+        else if (e.key === '2' || e.key === 'ArrowRight') { e.preventDefault(); answerFocus(true); }
+        else if (e.key === 'o' || e.key === 'O') { e.preventDefault(); toggleFocusOrig(); }
+      }
+      return;
+    }
+
+    const tag = (e.target && e.target.tagName || '').toLowerCase();
+    const typing = tag === 'input' || tag === 'textarea' || tag === 'select' || (e.target && e.target.isContentEditable);
+    if (typing) return;
+
+    if (e.key === '/') { e.preventDefault(); elSearch.focus(); elSearch.select(); return; }
+
+    const card = e.target && e.target.closest ? e.target.closest('.card') : null;
+    if (card && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); toggleReveal(card.dataset.id); }
+  });
+
+  // ── init
+  syncDefUI();
+  applyOrder();
+  applyFilter();
+})();
+</script>
+<script src="../site-nav.js"></script>
+</body>
+</html>
