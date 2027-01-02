@@ -9,7 +9,7 @@ GitHub Pages：https://xrkseek.github.io/dasanfuxi/
 | 路径 | 站点 |
 |---|---|
 | `sankao/` | 三科刷题 · 植物生理学 / 作物栽培学 / 农业昆虫学 |
-| `sandao/` | 三科刷题 · 下 · 分子生物学 / 农业植物病理学 / 农田杂草学（111 + 397 + 492 = 1000 题 + 雨课堂习题 101） |
+| `sandao/` | 三科刷题 · 下 · 分子生物学 / 农业植物病理学 / 农田杂草学（111 + 244 + 492 = 847 题 + 向日葵 153 题 + 雨课堂习题 101） |
 
 ### 🔬 实验
 | 路径 | 站点 |
@@ -23,7 +23,7 @@ GitHub Pages：https://xrkseek.github.io/dasanfuxi/
 | `sankao/skeleton.html` | 作物栽培学 · 主观题骨架（274 张） |
 | `sankao/skeleton_ent.html` | 农业昆虫学 · 主观题骨架（131 张） |
 | `sandao/skeleton_mol.html` | 分子生物学 · 主观题骨架（73 张，完整版） |
-| `sandao/skeleton_nb.html` | 农业植物病理学 · 主观题骨架（55 张，完整版） |
+| `sandao/skeleton_nb.html` | 农业植物病理学 · 主观题骨架（65 张，完整版） |
 | `sandao/skeleton_weed.html` | 农田杂草学 · 主观题骨架（228 张，完整版） |
 | `toulu/` | 分子生物学 · 老师透题（20 张 PPT 照片 + 文字版） |
 | `zaocao/` | 农田杂草学 · 第五章 化学除草剂 PPT（146 页，可离线缓存） |
