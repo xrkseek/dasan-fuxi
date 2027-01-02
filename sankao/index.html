@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<script src="../gate.js"></script>
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="mobile-web-app-capable" content="yes">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>三科刷题 · 期末</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>三科刷题<small>植物生理 · 作物栽培 · 农业昆虫</small></h1>
+  <div class="tabs" id="subtabs" role="tablist" aria-label="科目"></div>
+  <span class="spacer"></span>
+  <span class="score" id="score"></span>
+</header>
+<main class="narrow">
+  <div class="skelbar" id="skelbar" hidden>
+    <span class="sb-t">本科目还有背诵页</span>
+    <a class="skel-link" id="skelLink" href="#">骨架背诵</a>
+  </div>
+  <div id="quizarea">
+    <div class="qsearch">
+      <input type="search" id="qsearch" placeholder="搜题：输入关键词（如 光敏色素 / 糖酵解 / IAA）" autocomplete="off" spellcheck="false" aria-label="搜题">
+      <button type="button" class="btn sm" id="qsearchGo">搜索</button>
+    </div>
+    <div class="qrlist" id="qrlist" hidden></div>
+    <div class="qmeta">
+      <span id="qpos"></span>
+      <span id="qtags"></span>
+      <span id="streak"></span>
+    </div>
+    <div class="qjump" id="qjump">
+      <input type="range" id="qslider" min="0" max="0" step="1" value="0" aria-label="题目进度条，拖动或点击跳题">
+      <span class="jnum" id="jnum"></span>
+      <button type="button" class="btn sm" id="fsbtn" style="display:none" title="全屏背题（Esc 退出）">全屏</button>
+    </div>
+    <div class="qcard" id="qcard">
+      <div class="qtext" id="qtext"></div>
+      <div class="opts" id="opts"></div>
+      <div class="rowbtn" id="mrow" style="display:none">
+        <button class="btn" id="submitm" disabled>提交答案</button>
+      </div>
+      <div class="fb" id="fb"></div>
+      <div class="rowbtn" id="cardrow" style="display:none">
+        <button class="btn" id="showans">显示答案</button>
+      </div>
+      <div class="rowbtn pnav">
+        <button class="btn ghost" id="prev">← 上一题</button>
+        <button class="btn ghost" id="markRight">标为对题</button>
+        <button class="btn" id="next">下一题 →</button>
+      </div>
+    </div>
+    <div class="qcard" id="empty" style="display:none">
+      <div class="endh">这里没题</div>
+      <div class="acc" id="emptytxt"></div>
+    </div>
+    <div class="rowbtn" id="asubrow" style="margin-top:10px;display:none">
+      <div class="chips" id="asubs"></div>
+    </div>
+    <div class="rowbtn" id="scoperow" style="margin-top:10px">
+      <span class="sbl">范围</span>
+      <div class="chips" id="scopes"></div>
+    </div>
+    <div class="rowbtn" style="margin-top:10px">
+      <div class="chips" id="filters"></div>
+    </div>
+    <div class="rowbtn">
+      <span class="sbl">顺序</span>
+      <span class="seg">
+        <button class="btn sm on" id="ordSeq">顺序</button>
+        <button class="btn sm" id="ordShuf">打乱</button>
+      </span>
+      <button class="btn sm" id="resetBtn">重置</button>
+    </div>
+    <div class="rowbtn hiderow">
+      <span class="sbl">隐藏</span>
+      <button class="btn sm" id="hideNoans">隐藏原卷无答案</button>
+      <button class="btn sm" id="hideRight">隐藏对题</button>
+      <button class="btn sm" id="hideAi">隐藏AI答</button>
+    </div>
+  </div>
+  <div id="wrongarea" style="display:none">
+    <div class="qcard">
+      <div class="endh" id="wtitle">错题本</div>
+      <div class="acc" id="wsum"></div>
+      <div class="chips" id="wfl" style="margin-top:8px"></div>
+      <div class="rowbtn">
+        <button class="btn" id="wgo">开始错题自测</button>
+        <span class="spacer"></span>
+        <button class="btn ghost" id="wclear">清空错题本</button>
+      </div>
+    </div>
+    <div id="wlist"></div>
+  </div>
+</main>
+<div id="fshead" aria-hidden="true"></div>
+<div id="fslist" aria-label="全屏卷子"></div>
+<div id="fsbar" aria-label="全屏卷子导航">
+  <span class="fnum" id="fsNum"></span>
+  <input type="range" id="fsSlider" min="0" max="1000" step="1" value="0" aria-label="横向进度条：拖动调整竖向滚动位置">
+  <button type="button" class="btn sm" id="fsExit">退出 (Esc)</button>
+  <span class="fhint">滚动 / ← → 翻屏 · Esc 退出</span>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="../site-nav.js"></script>
+</body>
+</html>
